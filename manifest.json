@@ -1,9 +1,8 @@
 {
-"ver": "202612171841",
+"ver": "202612171923",
 "notes": [
-"Kendi bilgisayarın kasa gibi açılıyor: sağ panel senin parçalarınla dolar",
-"Yükseltirsen kaç FPS kazanırsın tablosu",
-"Benim PC'm: zayıf halka ve parça durumu"
+"Yeni uygulama simgesi (pencere ve görev çubuğu)",
+"Kendi bilgisayarın kasa gibi açılıyor; yükseltirsen kaç FPS kazanırsın tablosu"
 ],
 "files": {
 "app.js": [
@@ -53,6 +52,10 @@
 "engine.js": [
 "7df98d6899173abb4cca2646834fd18ad0ed7038af1ea8a0b64e2c2ad5e55107",
 32307
+],
+"favicon.png": [
+"6916a6e841488e4ec6357d67005fcf9a1cfe63c4797ba28b336356189f31db1b",
+10249
 ],
 "images.js": [
 "004ea018b33664ae6eb5a43954f6553916c95807693357342125828fcb2cacc2",
@@ -287,8 +290,8 @@
 9932
 ],
 "index.html": [
-"421f27a030befce68d5acc0dc9912fb408a2ec87ede90b731680a06a81128af8",
-28970
+"fbc68fc680c51d6ec2c7d200b2ad4867e305cbef5d5d6f95397c9217d2498fe2",
+29023
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
