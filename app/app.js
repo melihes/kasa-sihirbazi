@@ -179,17 +179,24 @@
     const g = S.goal, by = {}; DB.game.forEach(x => { if (!g.games.includes(x.id)) (by[x.genre] = by[x.genre] || []).push(x); });
     const selG = g.games.map(id => DB.gameBy[id]).filter(Boolean);
     const PT = { oyun: 'Ölçüt seçtiğin oyunlardaki FPS\'tir; Hedef FPS seçtiysen her oyunda onu tutturan kasa aranır.', yayin: 'Oyun FPS\'i ile birlikte yayını kaldıracak çekirdek sayısına bakılır.', yazilim: 'Derleme ve sanal makineler için çekirdek sayısı ve bellek öne alınır; ekran kartı ikinci plandadır.', render: 'Çok çekirdekli işlemci, bol VRAM ve NVIDIA kart öne alınır; bellek 64 GB hedeflenir.', kurgu: 'Çekirdek sayısı, VRAM ve bellek birlikte tartılır; depolama 2 TB hedeflenir.', ai: 'Belirleyici olan VRAM\'dir ve NVIDIA kartlar öne alınır.', ofis: 'İşlemci ve bellek öne alınır; ekran kartına para ayrılmaz.' };
-    return `<div class="head"><h2>Hedef</h2></div>
-    <div class="ggrid">
-    <div class="blk"><h3><i class="no">1</i>Ne için?</h3>${seg('purpose', Object.entries(PURP), g.purpose)}<div class="sub"><span>Öncelik</span>${seg('prio', Object.entries(PRIO), g.prio)}</div><p class="ex">${PT[g.purpose] || ''} “Ekran kartı güçlü olsun” dersen bütçenin daha büyük kısmı karta gider; yanına yine o karta yakışan anakart, bellek ve güç kaynağı konur.</p></div>
-    <div class="blk"><h3><i class="no">2</i>Bütçe (TL)</h3><div class="tools" style="margin:0"><input type="text" id="bmin" inputmode="numeric" autocomplete="off" placeholder="en az" value="${fmtN(g.bmin)}" aria-label="En az bütçe"><span class="fine">–</span><input type="text" id="budget" inputmode="numeric" autocomplete="off" placeholder="en çok" value="${fmtN(g.budget)}" aria-label="En çok bütçe"></div><p class="ex">“En çok” toplam tutarın üst sınırıdır. “En az” girersen kasa o aralığa yakın toplanır. Boş bırakırsan seçtiğin amaç için en güçlü kasa toplanır; fiyatı çok yüksek çıkabilir.</p></div>
-    <div class="blk"><h3><i class="no">3</i>Ekran</h3>${optsBlock(true, ['res', 'preset', 'target'])}</div>
-    <div class="blk"><h3><i class="no">4</i>Oyunlar · ${selG.length}</h3><div class="seg" data-games>${selG.map(x => `<button type="button" data-v="${x.id}" aria-pressed="true">${esc(x.name)} ×</button>`).join('') || '<span class="fine">Oyun seçilmedi</span>'}</div>
+    const game = g.purpose === 'oyun' || g.purpose === 'yayin', mode = !game && g.mode === 'fps' ? 'butce' : g.mode || (g.target && game ? 'fps' : 'butce');
+    const R3 = { 1080: '1080p', 1440: '1440p', 2160: '4K' }, hi = t => `<b class="hl">${t}</b>`;
+    const sum = `${hi(esc(PURP[g.purpose]))} için, ${hi(R3[g.res] + ' · ' + g.hz + ' Hz')} monitörde${game ? `, ${hi(PRESET[g.preset].n)} ayarda${selG.length ? `, seçtiğin ${hi(selG.length + ' oyunda')}` : ''}` : ''} ${mode === 'fps' ? `${hi('en az ' + (g.target || 60) + ' FPS')} veren en ucuz kasa${g.budget ? `; ${hi(fmtTL(g.budget))} geçilmez` : ''}` : mode === 'max' ? hi('para sınırı olmadan en güçlü kasa') : g.budget ? `${hi((g.bmin ? fmtTL(g.bmin) + ' – ' : '') + fmtTL(g.budget))} bütçeyle en iyi kasa` : 'en güçlü kasa ' + hi('(bütçe yazmadın)')}.`;
+    const cta = mode === 'fps' ? `${g.target || 60} FPS veren kasayı topla` : mode === 'butce' && g.budget ? `${fmtTL(g.budget)} bütçeyle kasayı topla` : 'En güçlü kasayı topla';
+    const MODES = [['butce', 'Bütçeme göre']].concat(game ? [['fps', 'FPS hedefime göre']] : [], [['max', 'En güçlüsü olsun']]);
+    return `<div class="head"><h2>Hedef</h2></div>${UI.hwNew ? `<div class="blk adv"><p style="margin:0"><b>Bilgisayarın tanındı:</b> ${esc(UI.hwNew)}. Parçaları, oyunlardaki FPS'i ve yükseltme önerilerini görmek için <button type="button" class="lnk" id="gopc">kendi bilgisayarına bak</button>.</p></div>` : ''}
+    <div class="blk gsum"><small>Toplanacak kasa</small><p>${sum}</p><div class="cta in"><button type="button" class="btn big" id="smart">${cta}</button><button type="button" class="btn sec" data-step="1">Parçaları kendim seçeceğim</button><button type="button" class="btn sec" id="gopc">Kendi bilgisayarım</button><p class="fine" id="smartmsg"></p></div></div>
+    <div class="blk grow"><h3><i class="no">1</i>Neye göre toplansın?</h3>${seg('mode', MODES, mode)}
+      ${mode === 'butce' ? `<div class="gfld"><span>Bütçen (TL)</span><div class="tools" style="margin:0"><input type="text" id="budget" inputmode="numeric" autocomplete="off" placeholder="en çok, ör. 100.000" value="${fmtN(g.budget)}" aria-label="En çok bütçe"><div class="seg">${[50000, 75000, 100000, 150000, 200000].map(v => `<button type="button" data-bq="${v}" aria-pressed="${g.budget === v}">${v / 1000} bin</button>`).join('')}</div></div><details data-ui="bmin" ${UI.bmin || g.bmin ? 'open' : ''}><summary>Alt sınır da koy</summary><div class="tools" style="margin:6px 0 0"><input type="text" id="bmin" inputmode="numeric" autocomplete="off" placeholder="en az" value="${fmtN(g.bmin)}" aria-label="En az bütçe"><span class="fine">Kasa bu tutarın altına inmez.</span></div></details></div>` : ''}
+      ${mode === 'fps' ? `<div class="gfld"><span>Her oyunda en az</span>${seg('target', [[60, '60 FPS'], [100, '100 FPS'], [144, '144 FPS'], [240, '240 FPS']], g.target || 60)}${(g.target || 60) > g.hz ? `<p class="fine keep warn">Monitörün ${g.hz} Hz; ${g.hz} FPS'in üstünü ekranda göremezsin.</p>` : ''}</div><div class="gfld"><span>En çok şu kadar harcarım (isteğe bağlı)</span><div class="tools" style="margin:0"><input type="text" id="budget" inputmode="numeric" autocomplete="off" placeholder="sınır yok" value="${fmtN(g.budget)}" aria-label="En çok bütçe"></div></div>` : ''}
+      ${mode === 'max' ? '<p class="fine keep">Para sınırı yok; seçtiğin amaç için en güçlü uyumlu kasa toplanır. Tutarı çok yüksek çıkabilir.</p>' : ''}</div>
+    <div class="blk grow"><h3><i class="no">2</i>Monitörün</h3><div class="gtwo"><div class="gfld"><span>Çözünürlük</span>${seg('res', [[1080, '1080p'], [1440, '1440p'], [2160, '4K']], g.res)}</div><div class="gfld"><span>Yenileme hızı</span>${seg('hz', [60, 75, 120, 144, 165, 240, 360].map(h => [h, h + ' Hz']), g.hz)}</div></div>${UI.monNote ? `<p class="fine keep">${esc(UI.monNote)}</p>` : ''}</div>
+    ${game ? `<div class="blk grow"><h3><i class="no">3</i>Oyunlar ve grafik ayarı</h3><div class="gfld"><span>Oyunların · ${selG.length}</span><div class="seg" data-games>${selG.map(x => `<button type="button" data-v="${x.id}" aria-pressed="true">${esc(x.name)} ×</button>`).join('') || '<span class="fine">Oyun seçilmedi</span>'}</div>
     <details data-ui="games" ${UI.games ? 'open' : ''}><summary>Oyun ekle</summary>${Object.entries(by).map(([k, l]) => `<p class="count">${k}</p><div class="seg" data-games style="margin-bottom:10px">${l.map(x => `<button type="button" data-v="${x.id}" aria-pressed="false">${esc(x.name)}</button>`).join('')}</div>`).join('')}</details></div>
-    </div>
-    <div class="cta"><button type="button" class="btn big" id="smart">${(g.purpose === 'oyun' || g.purpose === 'yayin') && g.target ? `${g.target} FPS için kasayı topla` : g.budget ? 'Bütçeme göre kasayı topla' : 'En güçlü kasayı topla'}</button><button type="button" class="btn sec" data-step="1">Parçaları kendim seçeceğim</button><button type="button" class="btn sec" id="gopc">Şu anki bilgisayarımla karşılaştır</button><p class="fine" id="smartmsg"></p></div>
-    <details class="blk fold" data-ui="adv" ${UI.adv ? 'open' : ''}><summary>Gelişmiş ayarlar</summary>
-    ${optsBlock(true, ['hz', 'rt', 'up', 'fg'])}
+    <div class="gfld"><span>Grafik ayarı</span>${seg('preset', Object.entries(PRESET).map(([k, v]) => [k, v.n]), g.preset)}</div></div>` : ''}
+    <details class="blk fold" data-ui="adv" ${UI.adv ? 'open' : ''}><summary>Diğer ayarlar (kullanım amacı, ışın izleme, DLSS, fiyat gösterimi)</summary>
+    <div class="opts wide"><div><span>Ne için?</span>${seg('purpose', Object.entries(PURP), g.purpose)}<p class="ex">${PT[g.purpose] || ''}</p></div><div><span>Öncelik</span>${seg('prio', Object.entries(PRIO), g.prio)}<p class="ex">“Ekran kartı güçlü olsun” dersen bütçenin daha büyük kısmı karta gider; yanına yine o karta yakışan anakart, bellek ve güç kaynağı konur.</p></div></div>
+    <div style="margin-top:18px">${optsBlock(true, ['rt', 'up', 'fg'])}</div>
     <div class="opts wide" style="margin-top:18px"><div><span>Fiyat gösterimi</span>${seg('showTL', [['0', 'Yalnızca seviye'], ['1', 'TL olarak göster']], g.showTL ? '1' : '0')}<p class="ex">Kapalıyken yalnızca ₺ seviyesi ve yüzde farklar görünür.</p></div>
     <div><span>Oyun dışı kullanım</span><div class="seg" data-uses>${Object.entries(USES).map(([k, v]) => `<button type="button" data-v="${k}" aria-pressed="${g.uses.includes(k)}">${v}</button>`).join('')}</div><p class="ex">Özet sayfasında sistemin bu işlere uygunluğu değerlendirilir.</p></div>
     <div><span>Fiyat seviyesine göre hazır sistem</span><div class="seg">${[1, 2, 3, 4, 5].map(t => `<button type="button" data-auto="${t}">${TL(t)} ${['Giriş', 'Uygun', 'Orta', 'Üst', 'En üst'][t - 1]}</button>`).join('')}</div><p class="ex">Seçtiğin çözünürlüğe göre birbiriyle uyumlu bir sistem kurar; mevcut seçimlerinin yerine geçer.</p></div></div></details>`;
@@ -373,7 +380,7 @@
     const TABS = [['genel', 'Genel'], ['oneri', 'Öneriler'], ['fps', 'FPS'], ['3b', '3B görünüm'], ['uyum', 'Uyumluluk' + (nb ? ` <i class="nb">${nb}</i>` : '')], ['pc', 'Benim PC\'m'], ['kayit', 'Kaydet · Paylaş']], tab = TABS.some(x => x[0] === UI.tab) ? UI.tab : 'genel';
     const P = {
       genel: () => `${S.smart ? `<div class="blk adv"><h3>Akıllı kasa · ${esc(S.smart.purpose)}</h3><p><b>${esc(S.smart.msg)}</b></p>${altBlock()}<p>${S.smart.game ? `Seçtiğin oyunlarda (${esc(S.smart.names)}) ortalama ≈ <b>${Math.round(S.smart.a)} FPS</b>, en ağır oyunda${S.smart.hard ? ' (' + esc(S.smart.hard) + ')' : ''} ≈ <b>${Math.round(S.smart.f)} FPS</b>. ` : ''}Toplam <b>${S.smart.t}</b>.</p><p class="ex">${S.smart.nogpu ? 'Bu amaç için ayrı ekran kartı gerekmediğinden işlemcinin dahili grafiği kullanıldı; istersen Ekran kartı adımından ekleyebilirsin.' : ['Giriş sınıfı bir kart olduğu için yanındaki parçalar da en uygun fiyatlılardan seçildi.', 'Orta sınıf karta uygun, PCIe 4.0 destekli anakart ve yeterli bellek seçildi.', 'Güçlü karta yakışır biçimde B/X/Z sınıfı anakart, DDR5 bellek, 80+ Gold güç kaynağı ve paylı soğutucu seçildi.', 'En üst sınıf kart için güçlü VRM\'li anakart, DDR5 bellek, 80+ Gold ATX 3 güç kaynağı ve 3 fanlı mesh kasa seçildi.'][S.smart.cls]} Beğenmediğin parçayı adımlardan değiştirebilirsin.</p></div>` : ''}
-    ${tiles()}
+    ${pcQuick()}${tiles()}
     <div class="blk"><h3>Parçalar</h3><table class="parts pimg">${CATS.map(c => `<tr><td>${CN[c]}</td><td class="pth">${S.sel[c] ? thumb(c, S.sel[c]) : ''}</td><td>${S.sel[c] ? `<b>${esc(S.sel[c].name)}</b><br><span class="fine">${esc(specLine(c, S.sel[c]))}</span>${PRC(S.sel[c].id) ? ` <span class="b pr p${PRC(S.sel[c].id)[0]}">${TL(PRC(S.sel[c].id)[0])}</span>` : ''}${S.goal.showTL && price(S.sel[c]) != null && !isBox(S.sel[c]) ? ` <span class="b">${preal(S.sel[c]) ? '' : '≈ '}${fmtTL(price(S.sel[c]))}</span>` : ''}${isBox(S.sel[c]) ? '' : UI.pov === S.sel[c].id ? ` <input type="text" inputmode="numeric" class="povin" data-pov="${S.sel[c].id}" value="${fmtN(price(S.sel[c]) || 0)}" placeholder="TL" aria-label="Fiyat"> <button type="button" class="lnk" data-povok="1">Tamam</button>` : `${S.goal.showTL ? ` <span class="fine">${psrc(S.sel[c])}</span>` : ''} <button type="button" class="lnk" data-povedit="${S.sel[c].id}">Fiyatı düzelt</button>`}<br>${akLink(S.sel[c])}` : '<span class="fine">Seçilmedi</span>'}</td></tr>`).join('')}${S.goal.showTL ? `<tr><td>Toplam</td><td></td><td><b>${totTxt(S.sel)}</b>${S.goal.budget ? ` <span class="fine">· bütçe ${fmtTL(S.goal.budget)}</span>` : ''}</td></tr>` : ''}</table><p class="fine" style="margin:10px 0 0">Fiyatlar 17 Aralık 2026'da Akakçe'den alındı: güvenilir mağazaların (büyük mağazalar ve pazaryerlerinin kendi satışı) en ucuz üçünün ortası; güvenilir mağaza ilanı yoksa pazaryeri satıcılarının fiyatı. Kendi baktığın fiyat farklıysa “Fiyatı düzelt” ile gir; toplam ona göre hesaplanır. ₺ işaretleri kategori içindeki göreli seviyedir.</p><p class="fine" style="margin:8px 0 0">“Akakçe'de güncel fiyat” bağlantısı o ürünün fiyat sayfasını yeni sekmede açar; eşleşen sayfası olmayan parçalarda arama sonucunu açar. ≈ işaretli tutarlar tahmindir.</p></div>
 `,
       oneri: () => `${adviceBlock(is)}
@@ -400,7 +407,7 @@
     const pw = power(S.sel), psu = S.sel.psu, nE = is.filter(i => i.lvl === 'err').length, nW = is.filter(i => i.lvl === 'warn').length, n = CATS.filter(c => S.sel[c]).length;
     $('#panel').innerHTML = `<h2>Sistemin</h2>${CATS.map(c => { const it = S.sel[c]; return `<button type="button" class="slot ${it ? '' : 'empty'} ${bad[c] ? 'bad' : wrn[c] ? 'wrn' : ''}" data-go="${c}" id="slot-${c}">${it ? thumb(c, it) : '<svg viewBox="0 0 34 26" aria-hidden="true"><rect x="5" y="3" width="24" height="20" rx="4" fill="none" stroke="#2b3547" stroke-dasharray="3 3"/></svg>'}<div><small>${CN[c]}${bad[c] ? ' · uyumsuz' : wrn[c] ? ' · uyarı' : ''}</small><span>${it ? esc(it.name) : 'Seçilmedi'}</span></div></button>`; }).join('')}
     ${n && STEPS[S.step][0] !== 'sum' ? `<div class="meter"><div class="top"><b>Kasa taslağı</b><span class="fine">${S.sel.case ? 'sürükleyerek çevir' : 'örnek kasa'}</span></div><div id="k3dm" class="k3dm"></div>${(() => { const nt = window.KS3D ? KS3D.scene(S.sel).notes.sort((a, b) => a[0] - b[0])[0] : null; return `<p id="k3dnote" class="${nt && nt[0] < 0 ? 'bad' : ''}">${nt ? esc(nt[1]) : ''}</p>`; })()}</div>` : ''}
-    <div class="meter"><div class="top"><b>Uyumluluk</b><span class="pill ${nE ? 'bad' : nW ? 'l1' : n ? '' : 'na'}">${nE ? nE + ' uyumsuzluk' : nW ? nW + ' uyarı' : n ? 'Uyumlu' : 'Parça seç'}</span></div></div>
+    ${scoreMeter(S.sel)}<div class="meter"><div class="top"><b>Uyumluluk</b><span class="pill ${nE ? 'bad' : nW ? 'l1' : n ? '' : 'na'}">${nE ? nE + ' uyumsuzluk' : nW ? nW + ' uyarı' : n ? 'Uyumlu' : 'Parça seç'}</span></div></div>
     <div class="meter"><div class="top"><b>Güç</b><em>${pw.has ? pw.load + ' W' : '—'}</em></div><div class="fbar" style="margin-top:6px"><u data-w="${pw.has ? Math.min(100, pw.load / (psu ? psu.watt : pw.rec) * 100) : 0}"></u></div><p>${pw.has ? `Önerilen en az ${pw.rec} W${psu ? ' · seçilen ' + psu.watt + ' W' : ''}` : 'İşlemci veya ekran kartı seçince hesaplanır.'}</p></div>
     <div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bnBlock(false)}</div></div>
     <div class="meter"><div class="top"><b>Tahmini FPS</b><span class="fine">${{ 1080: '1080p', 1440: '1440p', 2160: '4K' }[S.goal.res]} · ${PRESET[S.goal.preset].n}</span></div>${S.goal.games.length ? fpsRows(S.goal.games.slice(0, 6), true) : '<p>Hedef adımından oyun seç.</p>'}</div>`;
@@ -802,7 +809,8 @@
     <div class="opts wide" style="margin-top:10px"><div><span>Ad</span><input type="text" id="pclabel" maxlength="30" placeholder="ör. Victus'um, Ali'nin PC'si" value="${esc(cur.label || cur.name || '')}" style="width:100%"></div><div><span>Ekran kartı</span><select id="pcg">${gopt}</select></div><div><span>İşlemci</span><select id="pcc">${copt}</select></div>
     <div><span>Bellek</span><div class="tools" style="margin:0"><select id="pcr">${[4, 8, 12, 16, 24, 32, 48, 64].map(v => `<option ${cur.r === v ? 'selected' : ''} value="${v}">${v} GB</option>`).join('')}</select><select id="pcn"><option value="2" ${cur.n !== 1 ? 'selected' : ''}>2 çubuk (çift kanal)</option><option value="1" ${cur.n === 1 ? 'selected' : ''}>tek çubuk</option></select><select id="pcy"><option ${cur.y !== 'DDR5' ? 'selected' : ''}>DDR4</option><option ${cur.y === 'DDR5' ? 'selected' : ''}>DDR5</option></select></div></div></div>
     <div class="navrow" style="margin-top:14px;justify-content:flex-start"><button type="button" class="btn" id="pcsave">Kaydet</button>${PCS.length ? '<button type="button" class="btn sec" id="pccancel">Vazgeç</button>' : ''}</div><p class="fine keep" id="pcmsg"></p>
-    <details data-ui="pcw" ${UI.pcw ? 'open' : ''}><summary>Windows'tan otomatik al (işlemci, tüm ekran kartları ve bellekleri, RAM, anakart, disk)</summary>
+    ${window.KS_HW ? '<div class="navrow" style="justify-content:flex-start;margin:14px 0 4px"><button type="button" class="btn" id="pcscan">Bu bilgisayarı tara</button></div><p class="fine keep">Tek tıkla: işlemci, ekran kartı, bellek, anakart, disk ve monitör Windows\'tan okunur. Bilgiler yalnızca bu bilgisayarda kalır.</p>' : '<p class="fine keep" style="margin-top:12px">Masaüstü programında (Kasa Sihirbazi.exe) bu adım tek tıkla yapılır; burada elle seçebilir ya da aşağıdaki komutu kullanabilirsin.</p>'}
+    <details data-ui="pcw" ${UI.pcw && !window.KS_HW ? 'open' : ''}><summary>Windows'tan otomatik al (işlemci, tüm ekran kartları ve bellekleri, RAM, anakart, disk)</summary>
     <ol class="fine" style="margin:6px 0 8px 18px;padding:0"><li>“Komutu kopyala”ya bas.</li><li>Başlat'a sağ tıkla → “Terminal”i aç (PowerShell ya da Komut İstemi, ikisi de olur), yapıştır, Enter'a bas.</li><li>Komut bilgileri panoya kopyalar; aşağıdaki kutuya yapıştırıp “Yükle”ye bas.</li></ol>
     <p class="fine">Komut yalnızca donanım adlarını okur; hiçbir şeyi değiştirmez ve internete bir şey göndermez.</p>
     <div class="tools"><button type="button" class="btn sec" id="pscopy">Komutu kopyala</button><input type="search" id="pccode" placeholder="KSPC: ile başlayan kodu buraya yapıştır" aria-label="Bilgisayar kodu" style="flex:1;min-width:200px"><button type="button" class="btn sec" id="pcload">Yükle</button></div><textarea readonly rows="3" style="width:100%;font:12px monospace;background:var(--panel2);color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:8px" aria-label="Komutun açık hali">${esc(PSRAW)}</textarea><p class="fine">Kopyalanan komut, yukarıdaki açık halin paketlenmiş biçimidir; böylece hem PowerShell'de hem Komut İstemi'nde çalışır.</p></details></div>`;
@@ -862,7 +870,7 @@
     const pc = PCS[PI], A = pcSel(pc), parts = lapParts(pc), sv = S.sel; let bn = '', fr = '';
     try { S.sel = A; bn = bnBlock(false); fr = S.goal.games.length ? fpsRows(S.goal.games.slice(0, 6), true) : '<p>Hedef adımından oyun seç.</p>'; } catch (e) { console.warn('panel:', e); } finally { S.sel = sv; }
     return `<h2>Şu anki bilgisayarın</h2><p class="fine keep" style="margin:0 0 8px">${esc(pcName(pc, PI))} · <button type="button" class="lnk" id="lapoff">yeni kasaya dön</button></p>${parts.map((r, i) => `<button type="button" class="slot" data-lapinfo="${i}">${pico(r.k)}<div><small>${r.t}</small><span>${esc(r.n)}</span><small style="text-transform:none;letter-spacing:0;opacity:.75">${esc(r.s)}</small></div></button>`).join('')}
-    <div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bn}</div></div>
+    ${scoreMeter(A)}<div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bn}</div></div>
     <div class="meter"><div class="top"><b>Tahmini FPS</b><span class="fine">${R3[S.goal.res]} · ${PRESET[S.goal.preset].n}</span></div>${fr}</div>`;
   }
   function lapInfoHtml() {
@@ -876,7 +884,7 @@
     const pc = PCS[PI], A = pcSel(pc), ch = A.gpu.chip, parts = lapParts(pc), live = selGames().map(g => fps(A, S.goal, g)).filter(r => !r.na), avg = live.length ? Math.round(gmean(live.map(r => r.fps))) : null, b = bottleneck(A, S.goal);
     const T = (k, v, s) => `<div class="tile"><small>${k}</small><b>${v}</b><span>${s}</span></div>`;
     if (tab === 'genel') return `<div class="blk adv"><h3>${esc(pcName(pc, PI))}</h3><p>Şu an kendi bilgisayarına bakıyorsun. Yeni kasa toplamak için <button type="button" class="lnk" id="lapoff">yeni kasaya dön</button>.</p></div>
-      <div class="tiles">${T('Ortalama FPS', avg == null ? '—' : '≈ ' + avg, live.length ? `${live.length} oyun · ${R3[S.goal.res]} ${PRESET[S.goal.preset].n}` : 'oyun seç')}${T('Darboğaz', b ? ['Yok', 'Hafif', 'Orta', 'Ciddi'][b.lvl] : '—', b ? esc(b.name) : '')}${T('Ekran belleği', ch.vramReal ? ch.vramReal + ' GB' : 'paylaşımlı', ch.rtHw ? 'ışın izleme var' : 'ışın izleme yok')}${T('Bellek', A.ram.total + ' GB', A.ram.type + ' · ' + (A.ram.n === 1 ? 'tek çubuk' : 'çift kanal'))}</div>
+      <div class="tiles">${T('Ortalama FPS', avg == null ? '—' : '≈ ' + avg, live.length ? `${live.length} oyun · ${R3[S.goal.res]} ${PRESET[S.goal.preset].n}` : 'oyun seç')}${(sc => T('Sistem puanı', sc ? sc.v + ' / 100' : '—', sc ? sc.t : ''))(sysScore(A))}${T('Darboğaz', b ? ['Yok', 'Hafif', 'Orta', 'Ciddi'][b.lvl] : '—', b ? esc(b.name) : '')}${T('Ekran belleği', ch.vramReal ? ch.vramReal + ' GB' : 'paylaşımlı', ch.rtHw ? 'ışın izleme var' : 'ışın izleme yok')}${T('Bellek', A.ram.total + ' GB', A.ram.type + ' · ' + (A.ram.n === 1 ? 'tek çubuk' : 'çift kanal'))}</div>
       <div class="blk"><h3>Parçalar</h3><table class="parts pimg">${parts.map((r, i) => `<tr><td>${r.t}</td><td class="pth"><button type="button" data-lapinfo="${i}" style="all:unset;cursor:pointer;display:block;width:46px">${pico(r.k)}</button></td><td><b>${esc(r.n)}</b><br><span class="fine">${esc(r.s)}</span></td></tr>`).join('')}</table><p class="fine">Dizüstü parçaları tek tek satılmadığı için fiyat ve toplam değer hesaplanamaz. Parçaya tıklayınca ayrıntısı açılır.</p></div>${pcShareBlock(pc)}`;
     if (tab === 'oneri') return pcDiag(pc).diag;
     if (tab === '3b' || tab === 'uyum') return `<div class="blk"><h3>${tab === '3b' ? '3B görünüm' : 'Uyumluluk'}</h3><p class="fine keep">Bu sekme toplanan kasalar içindir; dizüstünde parçalar fabrikada takılı gelir. Yeni kasa için <button type="button" class="lnk" id="lapoff">yeni kasaya dön</button>.</p></div>`;
@@ -932,6 +940,28 @@
     return { diag, LIMT, need, notes };
   }
 
+  /* ---- sistem puanı: en güçlü sisteme göre 0-100 (ekran kartı %70, işlemci %30; 1440p) ---- */
+  let SCTOP = 0;
+  function sysScore(sel) {
+    if (!sel || !sel.gpu || !sel.cpu) return null;
+    const raw = (g, c) => Math.pow(Math.max(1, g), 0.7) * Math.pow(Math.max(1, c), 0.3);
+    if (!SCTOP) SCTOP = raw(Math.max(...DB.chip.map(c => c.f[1440] || 0)), Math.max(...DB.cpu.map(c => c.idx || 0)));
+    let v = 100 * raw(sel.gpu.chip.f[1440] || 0, sel.cpu.idx || 0) / SCTOP;
+    if (sel.ram) { if (sel.ram.total <= 8) v *= 0.9; else if (sel.ram.n === 1) v *= 0.95; }
+    v = Math.max(1, Math.min(100, Math.round(v)));
+    return { v, t: v >= 80 ? 'Uç seviye' : v >= 60 ? 'Üst seviye' : v >= 40 ? 'Orta-üst' : v >= 25 ? 'Orta' : v >= 12 ? 'Giriş' : 'Zayıf' };
+  }
+  const scoreMeter = sel => { const sc = sysScore(sel); return sc ? `<div class="meter"><div class="top"><b>Sistem puanı</b><em>${sc.v}<small style="font-size:12px;opacity:.6"> / 100</small></em></div><div class="fbar" style="margin-top:6px"><u data-w="${sc.v}"></u></div><p>${sc.t} · en güçlü sistem 100 kabul edilir.</p></div>` : ''; };
+  // özet başında: kendi bilgisayarınla hızlı kıyas
+  function pcQuick() {
+    const pc = PCS[PI]; if (!pc || pcIsOn() || !S.sel.gpu || !S.sel.cpu) return '';
+    const A = pcSel(pc); if (!A || !A.gpu || !A.cpu) return '';
+    const gs = selGames(), fa = gs.map(g => fps(A, S.goal, g)), fb = gs.map(g => fps(S.sel, S.goal, g)), ok = gs.map((g, k) => !fa[k].na && !fb[k].na);
+    const ma = gmean(fa.filter((r, k) => ok[k]).map(r => r.fps)), mb = gmean(fb.filter((r, k) => ok[k]).map(r => r.fps)); if (!ma || !mb) return '';
+    const sa = sysScore(A), sb = sysScore(S.sel), g = mb / ma;
+    return `<div class="blk adv"><h3>Kendi bilgisayarına göre</h3><p><b>${esc(pcName(pc, PI))}</b> ≈ ${Math.round(ma)} FPS → <b>bu kasa ≈ ${Math.round(mb)} FPS</b> (${g >= 2 ? g.toFixed(1) + ' kat' : g >= 1 ? '+%' + Math.round((g - 1) * 100) : '−%' + Math.round((1 - g) * 100)}). Sistem puanı ${sa ? sa.v : '—'} → <b>${sb ? sb.v : '—'}</b>.</p><div class="navrow" style="justify-content:flex-start"><button type="button" class="btn sec" id="gopc">Oyun oyun karşılaştır</button></div></div>`;
+  }
+
   function pcBlock() {
     if (!PCS.length || UI.pcEdit != null) { const ei = Number.isInteger(UI.pcEdit) && UI.pcEdit >= 0 && PCS[UI.pcEdit]; return pcForm(ei ? PCS[UI.pcEdit] : null, !ei); }
     const pc = PCS[PI], A = pcSel(pc), B = S.sel, gs = selGames(), res = S.goal.res, P = PRESET[S.goal.preset] || PRESET.ultra;
@@ -970,6 +1000,7 @@
     ${row('Ekran belleği', cols.map(c => `<td>${vr(c)}</td>`))}
     ${row('İşlemci', cols.map((c, i) => `<td class="${bst(cv, i)}">${esc(c.s.cpu.name)}</td>`), pct(cv[ia], cv[ib]))}
     ${row('Bellek', cols.map(c => `<td>${c.s.ram ? c.s.ram.total + ' GB ' + c.s.ram.type : '—'}</td>`))}
+    ${(sv => row('Sistem puanı', cols.map((c, i) => `<td class="${bst(sv, i)}">${sv[i] || '—'} / 100</td>`), pct(sv[ia], sv[ib])))(cols.map(c => (sysScore(c.s) || {}).v || 0))}
     ${row('Darboğaz', cols.map(c => { const b = bottleneck(c.s, S.goal); return `<td>${b ? esc(b.name) : '—'}</td>`; }))}
     ${row('Ortalama FPS', cols.map((c, i) => `<td class="${bst(M.map(Math.round), i)}">≈ ${Math.round(M[i])}</td>`), pct(ma, mb))}${grow}</table></div></div>` + only + shr;
   }
@@ -1031,6 +1062,7 @@
       if (id === 'pccopy') { const t = e.target, ta = $('#pccodeout'); (navigator.clipboard ? navigator.clipboard.writeText(ta.value) : Promise.reject()).then(() => { t.textContent = 'Kod kopyalandı'; }, () => { ta.focus(); ta.select(); try { document.execCommand('copy'); t.textContent = 'Kod kopyalandı'; } catch (x) { t.textContent = 'Kutudan elle kopyala'; } }); return; }
       if (id === 'gopc') { UI.tab = 'pc'; S.step = STEPS.length - 1; return render(); }
       if (id === 'pcadd') { UI.pcEdit = -1; return render(true); }
+      if (id === 'pcscan') { hwApply(true); return render(true); }
       if (id === 'pcopen') { if (pcOpen()) { save(); } return render(true); }
       if (id === 'pcback') { pcBack(); save(); return render(true); }
       if (id === 'pcedit') { UI.pcEdit = PI; return render(true); }
@@ -1069,7 +1101,8 @@
     }
     const k3 = t.closest('[data-k3d]'); if (k3) { if (!K3) return; const v = t.dataset.v; if (v === 'q') { S.goal.q3 = S.goal.q3 === 'low' ? 'high' : 'low'; if (K3.quality) K3.quality(S.goal.q3 === 'low'); t.textContent = S.goal.q3 === 'low' ? 'Kalite: düşük' : 'Kalite: yüksek'; save(); return; } if (v === 'heat' || v === 'desk') { UI[v] = !UI[v]; return render(true); } if (UI.desk && v !== 'play') { UI.desk = false; render(true); if (K3) K3.view(v); return; } v === 'play' ? K3.play() : K3.view(v); return; }
     const sg = t.closest('[data-seg]');
-    if (sg) { const k = sg.dataset.seg, v = t.dataset.v; S.goal[k] = gval(k, v); return render(true); }
+    if (sg) { const k = sg.dataset.seg, v = t.dataset.v; if (k === 'mode') { const G = S.goal; G.mode = v; if (v === 'butce') G.target = 0; if (v === 'fps' && !G.target) G.target = G.hz >= 144 ? 144 : 60; if (v === 'max') { G.target = 0; G.budget = 0; G.bmin = 0; } return render(true); } S.goal[k] = gval(k, v); if (k === 'target' && S.goal.target) S.goal.mode = 'fps'; return render(true); }
+    if (t.dataset.bq) { S.goal.budget = +t.dataset.bq; S.goal.mode = 'butce'; return render(true); }
     if (t.closest('[data-uses]')) { const id = t.dataset.v, u = S.goal.uses, i = u.indexOf(id); i < 0 ? u.push(id) : u.splice(i, 1); return render(true); }
     if (t.closest('[data-games]')) { const id = t.dataset.v, a = S.goal.games, i = a.indexOf(id); i < 0 ? a.push(id) : a.splice(i, 1); return render(true); }
     if (t.id === 'more') { S.limit += 96; return render(true); }
@@ -1110,5 +1143,24 @@
     if (t.id === 'upb') { const v = numV(t); if (v !== S.goal.upb) { S.goal.upb = v; render(true); } }
     if (t.id === 'sort') { S.sort = t.value; S.limit = 48; render(true); }
   });
+  // masaüstü programı donanımı tarayıp donanim.js yazar; varsa bilgisayar ve monitör kendiliğinden alınır
+  function hwApply(force) {
+    const code = window.KS_HW; if (!code) return false;
+    const o = readPcCode(code); let raw = {}; try { raw = JSON.parse(decodeURIComponent(escape(atob(String(code).slice(5))))); } catch (x) { }
+    if (+raw.mw && +raw.mh) {
+      if (force || !S.goal.monAuto) { S.goal.res = raw.mh >= 1800 ? 2160 : raw.mh >= 1260 ? 1440 : 1080; if (+raw.mz) S.goal.hz = [60, 75, 120, 144, 165, 240, 360].reduce((a, b) => Math.abs(b - raw.mz) < Math.abs(a - raw.mz) ? b : a); S.goal.monAuto = 1; }
+      UI.monNote = `Monitörün Windows'tan okundu: ${raw.mw} × ${raw.mh}${+raw.mz ? ' · ' + raw.mz + ' Hz' : ''}. Başka bir monitör için toplayacaksan değiştir.`;
+    }
+    if (o) {
+      const dup = PCS.findIndex(x => x.g === o.g && x.c === o.c && x.r === o.r && x.n === o.n && (x.board || '') === o.board && (x.disk || '') === o.disk);
+      if (dup >= 0) { if (force) PI = dup; }
+      else if (o.g && o.c && PCS.length < 4 && (force || !PCS.length)) { PCS.push(o); PI = PCS.length - 1; pcSave(); UI.hwNew = pcName(o, PI); if (isLap(o) || (!S.sel.cpu && !S.sel.gpu)) pcActivate(); }
+      else if (force && !(o.g && o.c)) { UI.pcDraft = o; UI.pcEdit = -1; return true; }
+      if (force) { UI.pcEdit = null; pcSave(); }
+    }
+    save(); return true;
+  }
+  window.KS_hwApply = hwApply;
   go(S.step);
+  if (location.protocol === 'file:' && /KasaSihirbazi/i.test(decodeURIComponent(location.pathname))) { const sc = document.createElement('script'); sc.src = 'donanim.js?' + Date.now(); sc.onload = () => { if (hwApply(false)) render(true); }; sc.onerror = () => { }; document.head.appendChild(sc); }
 })();

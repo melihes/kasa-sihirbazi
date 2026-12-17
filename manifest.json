@@ -1,15 +1,14 @@
 {
-"ver": "202612171947",
+"ver": "202612172037",
 "notes": [
-"Kendi bilgisayarın: adına tıkla sağ panele yüklensin, bir daha tıkla kapansın",
-"Dizüstünde Genel, Öneriler ve FPS sekmeleri de kendi parçalarınla doluyor; parçaya tıklayınca ayrıntısı açılıyor",
-"Bilgisayarını kod olarak paylaş",
-"Aynı bilgisayar iki kez eklenmiyor"
+"Hedef ekranı yenilendi: tek cümlelik özet, bütçe / FPS / en güçlü seçimi, monitör ayrı bölüm",
+"Tek tık tarama: yeni programda bilgisayarın ve monitörün kendiliğinden tanınıyor",
+"Sistem puanı (0-100) ve kendi bilgisayarınla hızlı kıyas"
 ],
 "files": {
 "app.js": [
-"4f01d6a2158a1e4e22a7cfa757d32086aa852807eae98383d2f92f68f4673c99",
-182557
+"44207d96905611686d233c6addbe712a9b8fdbdbab875c4a4303dc292dee82a9",
+190782
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -292,8 +291,8 @@
 9932
 ],
 "index.html": [
-"98aa0f61a23c0b4cc4f4165ace76592634ff8fca0058cc2e9e52319721bd20d6",
-29129
+"5b90bc484c9f4874a47c326b8b6ff4840b34923114fd2b199a00e98a7ce31d70",
+29818
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
