@@ -1,0 +1,2390 @@
+/* Akakçe'de Aralık 2026'da satışta olan parçalardan üretilen ek katalog. Ölçü, VRM, fan sayısı gibi alanlar başlıktan çıkarılan yaklaşık değerlerdir. */
+window.D_GPU+=`
+gtx750ti|GTX 750 Ti|N|4|GDDR5|2014|60|300|none|3|16|11|7|2.5|0|1
+gt740|GT 740|N|4|GDDR5|2014|64|300|none|3|16|6|3.5|1.3|0|1
+gt730|GT 730|N|2|DDR3|2014|38|300|none|3|8|3.5|2|0.8|0|1
+gt710|GT 710|N|2|DDR3|2016|19|300|none|3|8|2|1.2|0.4|0|1
+gt610|GT 610|N|2|DDR3|2012|29|300|none|3|16|1|0.5|0.2|0|1
+gt210|GT 210|N|1|DDR3|2009|30|300|none|3|16|0.6|0.3|0.1|0|1
+`;
+window.D_GPUVA+=`
+rx9070xt|Gigabyte Gaming OC|320|2.5|3
+rtx5070ti|PNY OC|320|2.5|3
+rtx5060|Gigabyte Windforce Max OC|235|2|2
+rtx5070|Inno3D Twin X2|250|2.5|2
+rtx5090|ASUS ROG Astral Edition 20|340|3.3|3
+rtx5060ti8|MSI Shadow 2X OC Plus|235|2|2
+rtx5070|MSI Shadow 2X OC|250|2.5|2
+rtx5080|Gainward Python III|340|3.3|3
+rx9070xt|ASRock Taichi OC|320|2.5|3
+rtx5080|Gigabyte Windforce OC SFF|340|3.3|3
+rtx5070ti|Gigabyte Eagle OC SFF|320|2.5|3
+rtx5070ti|Gigabyte Aero OC|320|2.5|3
+rtx5080|Gigabyte Aero OC SFF|340|3.3|3
+rtx5060|MSI Gaming OC|300|2.5|3
+rx9070gre|Gigabyte Gaming OC|300|2.5|3
+rtx5070ti|Gigabyte Eagle OC Ice SFF|320|2.5|3
+rtx5060ti8|Inno3D Twin X2|235|2|2
+rtx5090|Gigabyte Gaming OC|340|3.3|3
+rtx5060ti8|MSI Gaming OC|300|2.5|3
+rtx5080|Gigabyte Gaming OC|340|3.3|3
+rtx5070ti|Gigabyte Aorus Infinity|320|2.5|3
+rtx5070ti|PNY ARGB OC|320|2.5|3
+rtx5060|Gigabyte OC Low Profile|235|2|2
+rtx5060|MSI Inspire 2X OC|235|2|2
+rtx5060ti16|ASUS Dual White OC Edition|235|2|2
+rtx5090|ASUS ROG Astral White OC|340|3.3|3
+rtx5080|Gigabyte Windforce OC V2 SFF|340|3.3|3
+rtx5060ti16|ASUS TUF Gaming OC Edition|300|2.5|3
+rtx5070ti|Gainward Phoenix-S|320|2.5|3
+rx9060xt8|XFX Swift Gaming Edition OC|235|2|2
+rtx5060ti8|Colorful Gaming DUO V2-V|235|2|2
+rtx5060|MSI Ventus 2X OC V1|235|2|2
+rtx5070|Gigabyte Eagle OC SFF|320|2.5|3
+rx9070xt|XFX Swift Gaming Edition OC|320|2.5|3
+rtx4070ti|Gigabyte Aorus Master|320|2.5|3
+rtx5070|Zotac Gaming Twin Edge|250|2.5|2
+rx7700xt|XFX Speedster Swft Core Edition|320|2.5|3
+rtx5080|PNY ARGB OC|340|3.3|3
+rx9070xt|ASUS TUF Gaming OC Edition|320|2.5|3
+rtx5070|MSI Ventus 2X OC White|250|2.5|2
+rx9070xt|Sapphire OC Nitro+ PhantomLink Edition|320|2.5|3
+rtx5070ti|Zotac Gaming Solid SFF OC|320|2.5|3
+rtx5080|MSI Shadow 3X OC|340|3.3|3
+rtx5060|MSI Shadow 2X OC Max|235|2|2
+rx580|Turbox Antares Volga|235|2|2
+rtx5070|Gainward Python III|250|2.5|2
+rtx5080|Palit Infinity 3|340|3.3|3
+rtx5060|Inno3D Twin X2|235|2|2
+rtx5070|Gigabyte Eagle OC Ice SFF|320|2.5|3
+rtx5070ti|ASUS ProArt OC Edition PROART-RTX|320|2.5|3
+rtx3060|Colorful NB Duo|235|2|2
+rtx5080|Inno3D X3 OC|340|3.3|3
+rtx5050|MSI Shadow 2X OC|200|2|2
+rtx5060|Gigabyte Eagle Max OC|235|2|2
+rtx5070ti|Inno3D X3 OC|320|2.5|3
+rtx5060ti8|Inno3D Twin X2 OC|235|2|2
+rtx5060ti16|Gigabyte Eagle OC Ice|235|2|2
+rx9060xt16|XFX Swift Gaming Edition OC|235|2|2
+rtx30506|MSI LP E OC|170|2|1
+rtx5060ti8|PNY OC|235|2|2
+rx9060xt16|Sapphire Pure|300|2.5|3
+rtx5060ti16|Gainward Python III|235|2|2
+rx9060xt16|ASRock Challenger OC CL 16GO|235|2|2
+rtx5060ti8|MSI Ventus 2X OC White|235|2|2
+rx9070xt|ASUS Prime White OC Edition|320|2.5|3
+rtx5090|ASUS TUF Gaming TUF-RTX|340|3.3|3
+rtx5070ti|PNY|320|2.5|3
+rtx5070|MSI Ventus 3X OC|320|2.5|3
+gt710|MSI 2GD3H LP|170|2|1
+rtx5050|ASUS Prime OC Edition PRIME-RTX|270|2|3
+rtx5060|ASUS Dual OC Edition DUAL-RTX|235|2|2
+rtx5060ti16|Gigabyte Eagle Max OC|235|2|2
+rtx5080|MSI Inspire 3X OC|340|3.3|3
+rtx5070|Zotac Twin Edge OC|250|2.5|2
+rtx5060|ASUS TUF Gaming OC Edition|300|2.5|3
+rx9070xt|XFX Mercury Magnetic Air Edition|320|2.5|3
+rtx5060|MSI Ventus 2X OC|235|2|2
+rtx5070|PNY ARGB OC|320|2.5|3
+rtx5060|MSI Inspire ITX OC|235|2|2
+rtx5090|ASUS ROG Astral BTF OC|340|3.3|3
+rtx5060ti16|Gigabyte Aero OC|235|2|2
+rtx5060|Gigabyte Aorus ARI|300|2.5|3
+rtx5060ti8|Zotac Gaming Twin Edge|235|2|2
+rtx5060ti8|Gigabyte Eagle OC|235|2|2
+rtx5090|ASUS ProArt OC Edition PROART-RTX|340|3.3|3
+rtx5060|Palit Infinity 2 OC|235|2|2
+rtx4060ti8|MSI Ventus 3X E OC|300|2.5|3
+rtx5070|MSI Shadow 3X OC|320|2.5|3
+gt1030|ASUS 2G-BRK|200|2|2
+rtx5090|Palit GameRock OC|340|3.3|3
+rx580|Afox 2048SP|235|2|2
+gt740|Turbox THEWIS|200|2|2
+rtx5060ti8|MSI Gaming Trio|300|2.5|3
+rtx5060|Gigabyte Winderforce Max OC V2|235|2|2
+gt730|ASUS|200|2|2
+rtx5090|Palit GameRock|340|3.3|3
+rtx5060|Gigabyte Eagle OC|235|2|2
+rtx5090|MSI Gaming Trio|340|3.3|3
+rtx5080|Gainward Pyton III OC|340|3.3|3
+rtx5070ti|MSI Inspire 3X OC|320|2.5|3
+rtx5070ti|Inno3D X3 OC White|320|2.5|3
+rtx5060|Gigabyte Eagle OC Ice|235|2|2
+rtx5060ti16|Zotac Twin Edge OC|235|2|2
+rtx5070|Inno3D Twin X2 OC|250|2.5|2
+rtx5060ti16|PNY OC|235|2|2
+gt610|Seclife|200|2|2
+rtx5060|MSI Ventus 3X OC|300|2.5|3
+rtx5060|ASUS Dual Evo OC Edition|235|2|2
+rx580|Axle AX-RX|235|2|2
+rtx5060ti8|Inno3D Twin X3 OC|300|2.5|3
+rx580|Biostar 2048SP|235|2|2
+rtx5060ti8|Gigabyte Windforce Max OC|235|2|2
+rtx5080|MSI Ventus 3X OC Plus|340|3.3|3
+rx550|Turbox Arc ade Hero M|200|2|2
+rtx5060ti8|ASUS Dual DUAL-RTX|235|2|2
+gt730|Seclife|200|2|2
+gt730|MSI|200|2|2
+rtx5080|PNY Slim OC|340|3.3|3
+gt710|ASUS EVO|200|2|2
+rtx5060ti8|Gainward Ghost|235|2|2
+gt1030|MSI AERO ITX 4GD4 OC|170|2|1
+rtx5060|ASUS LP BRK OC Edition|235|2|2
+rx9070xt|XFX Quicksilver Magnetic Air Edition|320|2.5|3
+rx560|Turbox Arc ade Hero N|200|2|2
+gt1030|ASUS|200|2|2
+rtx5060ti8|MSI Shadow 3X OC Classic|300|2.5|3
+rtx5060|Gainward Ghost|235|2|2
+rtx5060|PNY Dual Fan OC|235|2|2
+rtx3060|Colorful NB Duo V4 L-V|235|2|2
+rtx5060|Palit Dual|235|2|2
+rx9070xt|XFX Quicksilver Gaming Edition|320|2.5|3
+rtx5090|Gigabyte Windforce OC|340|3.3|3
+rtx5060ti16|Gigabyte Windforce Max OC|235|2|2
+rx9070xt|XFX Quicksilver Gaming Edition White|320|2.5|3
+rtx5070|MSI Inspire 3X OC|320|2.5|3
+gtx1650|MSI D6 Ventus XS OC|200|2|2
+gtx750ti|Turbox|200|2|2
+rx9070xt|ASRock Steel Legend Dark|320|2.5|3
+gt740|Turbox GuildWreck|200|2|2
+rtx3050|ASUS DUAL-RTX|200|2|2
+rx6600|MSI Armor|235|2|2
+gt610|Axle AX-GT|200|2|2
+rx9060xt8|ASRock Steel Legend OC SL|300|2.5|3
+rtx3050|MSI Ventus 2X OC|200|2|2
+gt730|Afox|200|2|2
+rtx5060ti16|Inno3D Twin X2 OC|235|2|2
+rtx30506|Gainward Pegasus|170|2|1
+rtx30506|ASUS LP BRK OC Edition|170|2|1
+gtx1650|MSI Ventus XS OC|200|2|2
+rtx5090|Zotac Gaming Solid OC|340|3.3|3
+rx9070|XFX Quicksilver Gaming Edition OC|300|2.5|3
+rtx5060ti16|Gigabyte Windforce|235|2|2
+rx7600|ASUS Dual OC Edition DUAL-RX|235|2|2
+rtx5060ti8|Inno3D Twin X2 OC White|235|2|2
+rtx4060ti8|ASUS Dual Evo DUAL-RTX|235|2|2
+rtx5090|Gainward Phantom GS|340|3.3|3
+rtx5060ti8|Gigabyte Eagle Max OC|235|2|2
+gt1030|MSI AERO ITX 2GD4 OC|170|2|1
+rtx5060ti16|MSI Inspire 2X OC|235|2|2
+rtx30506|MSI LP OC|170|2|1
+rx550|Afox|200|2|2
+rtx5060|ASUS Dual OC Edition Advanced|235|2|2
+rtx5060ti16|PNY ARGB OC|235|2|2
+rtx5060ti8|ASUS Prime PRIME-RTX|300|2.5|3
+gtx1050ti|Afox|200|2|2
+rtx5060|Zotac Twin Edge OC White|235|2|2
+rtx5050|Colorful iGame Ultra W DUO|200|2|2
+rtx5060|MSI Ventus 3X|300|2.5|3
+gtx1660ti|Afox|200|2|2
+rx7600|XFX Speedster Swft|235|2|2
+rx560|Axle AX-RX|200|2|2
+rtx3050|Axle AX-RTX|200|2|2
+gtx750ti|Axle AX-GTX|200|2|2
+rtx5060|Inno3D Twin X2 OC V2|235|2|2
+gt740|Afox|200|2|2
+rtx5060ti8|Zotac Twin Edge OC|235|2|2
+gt710|Afox|200|2|2
+rtx5060|Zotac Gaming AMP|235|2|2
+rtx5060ti8|MSI Ventus 2X Plus|235|2|2
+rtx30506|PNY Verto|200|2|2
+rx550|Axle AX-RX|200|2|2
+rtx5050|Zotac GAMING Twin Edge OC|200|2|2
+rtx5060|Inno3D Twin X2 OC|235|2|2
+gt730|Axle AX-GT|200|2|2
+gt730|ASUS EVO|200|2|2
+gt730|ASUS BRK EVO|200|2|2
+rtx5060|Gigabyte Gaming OC V2|300|2.5|3
+gt740|Axle AX-GT|200|2|2
+gt710|Colorful D3-V|200|2|2
+rx550|Biostar|200|2|2
+gt610|Afox|200|2|2
+rtx5060ti8|MSI Shadow 2X Plus|235|2|2
+rtx5080|Zotac Gaming AMP Extreme Infinity|340|3.3|3
+rtx5080|ASUS ProArt OC Edition PROART-RTX|340|3.3|3
+rx6800|ASUS TUF Gaming OC Edition|320|2.5|3
+rtx4060|Inno3D Twin X2|200|2|2
+rtx5060ti8|Gigabyte Eagle OC Ice|235|2|2
+rtx5090|Gainward Phantom|340|3.3|3
+rtx5070|Gigabyte Aero OC|320|2.5|3
+rx580|Quadro|235|2|2
+gt210|Afox|200|2|2
+gtx1050ti|ASUS Rog Strix OC Edition|200|2|2
+`;
+window.D_CPU+=`
+Ryzen 5 7500X3D|AM5|r7|6|12|65|88|1|0|78|2026|1
+Ryzen 5 7400F|AM5|r7|6|12|65|88|0|1|60|2025|1
+Ryzen 5 7400|AM5|r7|6|12|65|88|1|1|60|2025|1
+Ryzen 5 9500F|AM5|r9|6|12|65|88|0|1|69|2025|1
+Ryzen 7 5800XT|AM4|z3|8|16|105|142|0|1|58|2024|1
+Ryzen 5 5600T|AM4|z3|6|12|65|88|0|1|54|2024|1
+Athlon 3000G|AM4|zp|2|4|35|45|1|1|14|2019|1
+Core Ultra 9 285|LGA1851|u2|24|24|65|182|1|1|68|2025|1
+Core Ultra 5 250KF Plus|LGA1851|u2p|18|18|125|159|0|0|73.3|2026|1
+Core i5-14600|LGA1700|i14|14|20|65|154|1|1|65|2024|1
+Core i5-12600|LGA1700|i12|6|12|65|117|1|1|56|2022|1
+Pentium Gold G7400|LGA1700|i12|2|4|46|60|1|1|30|2022|1
+Celeron G6900|LGA1700|i12|2|2|46|60|1|1|24|2022|1
+Core i5-11600|LGA1200|i11|6|12|65|154|1|1|49|2021|1
+Core i5-11500|LGA1200|i11|6|12|65|154|1|1|48.5|2021|1
+Core i9-10900|LGA1200|i10|10|20|65|224|1|1|52|2020|1|F
+Core i5-10600|LGA1200|i10|6|12|65|134|1|1|46|2020|1
+Core i5-10500|LGA1200|i10|6|12|65|134|1|1|44|2020|1
+Core i3-10300|LGA1200|i10|4|8|65|90|1|1|38|2020|1
+Core i3-10105|LGA1200|i10|4|8|65|90|1|1|36|2021|1|F
+Pentium Gold G6405|LGA1200|i10|2|4|58|65|1|1|24.5|2021|1
+Pentium Gold G6400|LGA1200|i10|2|4|58|65|1|1|24|2020|1
+Celeron G5920|LGA1200|i10|2|2|58|60|1|1|18|2020|1
+Celeron G5905|LGA1200|i10|2|2|58|60|1|1|17|2020|1
+Core i5-9500|LGA1151|i9|6|6|65|110|1|1|39|2019|1|F
+Core i5-8600|LGA1151|i8|6|6|65|110|1|1|38|2018|1
+Core i5-8500|LGA1151|i8|6|6|65|110|1|1|37|2018|1
+Core i3-8300|LGA1151|i8|4|4|62|90|1|1|30|2018|1
+Pentium Gold G5420|LGA1151|i9|2|4|54|58|1|1|20|2019|1
+Celeron G4900|LGA1151|i8|2|2|54|58|1|1|15|2018|1
+`;
+window.D_CHIP+=`
+H370|LGA1151|DDR4|i8:ok,i9:bios|3|0
+H470|LGA1200|DDR4|i10:ok,i11:bios|3|0
+H570|LGA1200|DDR4|i10:ok,i11:ok|4|0
+H670|LGA1700|*|i12:ok,i13:bios,i14:bios|5|0
+H770|LGA1700|*|i12:ok,i13:ok,i14:bios|4|0
+`;
+window.D_MOBO+=`
+B850:
+Gigabyte B850M Force|M|4|2|2|5
+Gigabyte B850M Force WiFi6E|M|4|2|2|5
+ASUS Prime B850M-K|M|2|2|2|5
+Gigabyte B850 Eagle Ice|A|4|3|2|5
+Biostar B850MT2-E DJ|M|4|2|2|5
+Gigabyte B850 Eagle WiFi7 Ice|A|4|3|2|5
+MSI Pro B850M-E EVO|M|2|2|2|5
+MSI MPG B850 Edge TI WiFi|A|4|3|3|5
+Gigabyte B850M Eagle WiFi7|M|4|2|2|5
+ASUS ROG Strix B850-E Gaming WiFi|A|4|3|3|5
+Sapphire Nitro+ B850M WiFi 52123-01-40G|M|4|2|2|5
+MSI Pro B850M-P WiFi|M|4|2|2|5
+ASUS B850 Max Gaming WiFi W|A|4|3|2|5
+Gigabyte B850M D3HP|M|4|2|2|5
+Sapphire Pulse B850M WiFi 52123-04-40G|M|4|2|2|5
+MSI B850 Gaming Plus WiFi6E|A|4|3|2|5
+ASUS TUF Gaming B850M-PLUS II|M|4|2|2|5
+ASUS TUF Gaming B850M-PLUS WiFi7 W|M|4|2|2|5
+Sapphire Nitro+ B850A WiFi7 52123-03-40G|A|4|3|2|5
+MSI B850 Gaming Plus WiFi PZ|A|4|3|2|5
+Gigabyte B850 Aorus Elite-P Ice WiFi|A|4|3|3|5
+ASUS B850M Max Gaming WiFi|M|4|2|2|5
+Gigabyte B850M Eagle WiFi6E Ice|M|4|2|2|5
+Colorful BATTLE-AX B850M-PLUS Pro WiFi V14|M|4|2|2|5
+ASUS TUF Gaming B850-PRO WiFi7 W Neo|A|4|3|3|5
+ASUS TUF Gaming B850-BTF WiFi W|A|4|3|3|5
+ASUS B850 Max Gaming WiFi|A|4|3|2|5
+MSI B850M Gaming Plus WiFi6E|M|4|2|2|5
+ASUS TUF Gaming B850-E WiFi|A|4|3|3|5
+ASUS TUF Gaming B850M-E WiFi|M|2|2|2|5
+MSI B850M Gaming Plus WiFi|M|4|2|2|5
+Sapphire Pure B850M WiFi 52123-02-40G|M|4|2|2|5
+MSI Pro B850M-G|M|4|2|2|5
+Sapphire Pure B850A WiFi7 52123-11-40G|A|4|3|2|5
+Gigabyte B850 Aorus Stealth WiFi|A|4|3|3|5
+ASUS TUF Gaming B850M-PLUS WiFi7|M|4|2|2|5
+ASUS Prime B850-PLUS-CSM|A|4|3|2|5
+MSI Pro B850-S Evo WiFi|A|4|3|2|5
+Gigabyte B850M Eagle WiFi6E|M|4|2|2|5
+Gigabyte B850 Aorus Elite X3D|A|4|3|3|5
+Gigabyte B850M Aorus Elite WiFi6E|M|4|2|3|5
+ASRock B850M Pro-A|M|4|2|2|5
+MSI B850 Gaming Pro WiFi6E|A|4|3|2|5
+ASUS ROG Strix B850-A Gaming WiFi7 Neo|A|4|3|3|5
+ASUS Prime B850M-F WiFi|M|4|2|2|5
+ASUS ProArt B850-Creator WiFi Neo|A|4|3|3|5
+ASUS Prime B850M-F|M|4|2|2|5
+Maxsun Terminator B850M Pro Dark WiFi|M|4|2|2|5
+ASUS Prime B850M-A-CSM|M|4|2|2|5
+Gigabyte B850 Gaming WiFi6|A|4|3|2|5
+Maxsun Challenger B850M-K|M|2|2|2|5
+Gigabyte B850 AI TOP WiFi|A|4|3|2|5
+Maxsun Terminator B850M Pro WiFi|M|4|2|2|5
+Gigabyte B850 Aorus Stealth Ice WiFi|A|4|3|3|5
+ASUS Pro WS B850M-ACE SE|M|4|2|2|5
+ASUS TUF Gaming B850M-PLUS|M|4|2|2|5
+NZXT N7 B850 N7-B85XT-W1 WiFi|A|4|3|2|5
+NZXT N7 B850 N7-B85XT-B1 WiFi|A|4|3|2|5
+ASRock B850M-X WiFi R2.0|M|4|2|2|5
+ASRock B850 Pro-A|A|4|3|2|5
+ASUS TUF Gaming B850I WiFi Neo|I|2|2|3|5
+B650:
+ASUS Prime B650M-R|M|2|2|2|5
+Gigabyte B650 Eagle|A|4|3|2|5
+MSI Pro B650M-B|M|4|2|2|5
+Gigabyte B650M S2H|M|2|2|2|5
+ASUS B650M-AYW WiFi|M|4|2|2|5
+ASUS Prime B650M-K|M|2|2|2|5
+Gigabyte B650 GAMING X AX V2 WiFi|A|4|3|2|5
+Colorful BATTLE-AX B650M-WHITE WiFi V15|M|4|2|2|5
+MSI B650M Project Zero WiFi|M|4|2|2|5
+MSI B650M Gaming Plus WiFi|M|4|2|2|5
+Gigabyte B650M Gaming Plus WiFi|M|4|2|2|5
+Gigabyte B650M Gaming WiFi6E|M|4|2|2|5
+ASUS TUF Gaming B650-E WiFi|A|4|3|3|5
+Colorful BATTLE-AX B650M-E PRO V14|M|2|2|2|5
+Colorful BATTLE-AX B650M-PLUS WiFi V15|M|4|2|2|5
+Maxsun Challanger B650M-K V1|M|2|2|2|5
+MSI Pro B650M-E|M|2|2|2|5
+Colorful BATTLE-AX B650M-T V14|M|4|2|2|5
+Gigabyte B650M Aorus Elite AX ICE|M|4|2|3|5
+Biostar B650MT|M|4|2|2|5
+ASUS TUF Gaming B650M-E|M|2|2|2|5
+MSI Pro B650-S WiFi|A|4|3|2|5
+ASUS EX-B650M-V7|M|4|2|2|5
+Maxsun Challenger B650M-K|M|2|2|2|5
+MSI Pro B650-A WiFi|A|4|3|2|5
+Maxsun Challenger B650M V2|M|4|2|2|5
+Maxsun Challenger B650M WiFi V2|M|4|2|2|5
+Sapphire B650M-E 52112-04-40G|M|2|2|2|5
+Gigabyte B650I AX WiFi|I|2|2|2|5
+Gigabyte B650 Aorus Elite AX V2|A|4|3|3|5
+Biostar B650MP-E Pro|M|4|2|2|5
+ASRock B650M Pro RS|M|4|2|2|5
+Biostar B650M X3D Pro+|M|4|2|2|5
+Maxsun B650M I-Cafe|M|4|2|2|5
+ASRock B650M PG Lightning|M|4|2|2|5
+ASUS Prime B650M-A|M|4|2|2|5
+ASUS TUF Gaming B650M-E WiFi|M|2|2|2|5
+ASUS TUF Gaming B650-PLUS|A|4|3|3|5
+Gigabyte B650M D3HP AX|M|4|2|2|5
+Maxsun Terminator B650M|M|4|2|2|5
+Gigabyte B650M K|M|4|2|2|5
+Gigabyte B650 UD AX WiFi|A|4|3|2|5
+Colorful BATTLE-AX B650M-PLUS V14|M|4|2|2|5
+ASUS Pro B650M-CT-CSM|M|4|2|2|5
+ASUS Prime B650M-A WiFi|M|4|2|2|5
+ASUS Prime B650-PLUS-CSM|A|4|3|2|5
+ASRock B650M-H/M.2+|M|4|2|2|5
+ASRock B650M Pro X3D WiFi|M|4|2|2|5
+B550:
+MSI Pro B550M-P|M|4|2|2|4
+MSI B550 Gaming WiFi|A|4|3|2|4
+MSI Pro B550M-B|M|4|2|2|4
+Gigabyte B550M K|M|4|2|2|4
+Gigabyte B550 Eagle|A|4|3|2|4
+Maxsun Terminator B550M|M|4|2|2|4
+MSI B550 Gaming|A|4|3|2|4
+MSI Pro B550-P|M|4|2|2|4
+MSI PRO B550M-P WiFi6E|M|4|2|2|4
+MSI Pro B550-S WiFi6E|A|4|3|2|4
+ASUS ROG Strix B550-F Gaming|A|4|3|3|4
+ASRock B550M-HDV|M|2|2|2|4
+MSI MPG B550 Gaming Edge WiFi|A|4|3|3|4
+ASUS Prime B550M-A|M|4|2|2|4
+MSI B550M-A Pro|M|4|2|2|4
+MSI Pro B550-S|A|4|3|2|4
+Gigabyte B550 AORUS PRO|A|4|3|3|4
+ASRock B550 Pro4|A|4|3|2|4
+ASUS Pro B550M-C/CSM|M|2|2|2|4
+ASUS TUF Gaming B550-PRO|A|4|3|3|4
+Gigabyte B550 Gaming X|A|4|3|2|4
+MSI Mag B550 Tomahawk Max WiFi|A|4|3|3|4
+X870:
+Gigabyte X870 Gaming WiFi6|A|4|4|3|5
+Gigabyte X870 Aorus Stealth WiFi|A|4|4|3|5
+ASUS ROG Strix X870-F Gaming WiFi|A|4|4|3|5
+ASUS Prime X870-P|A|4|4|3|5
+ASUS X870 Max Gaming WiFi7 W|A|4|4|3|5
+Gigabyte X870 Aorus Stealth Ice WiFi|A|4|4|3|5
+Gigabyte X870 Aorus Tachyon Ice WiFi|E|4|4|3|5
+ASUS TUF Gaming X870-PRO WiFi7 W Neo|A|4|4|3|5
+ASUS X870 Max Gaming WiFi7|A|4|4|3|5
+Gigabyte X870 Aorus Elite X3D Ice|A|4|4|3|5
+Sapphire Pure X870A WiFi7 52122-02-40G|A|4|4|3|5
+Colorful BATTLE-AX X870A-GHA WiFi V14|A|4|4|3|5
+Maxsun MS-iCraft X870M|M|4|4|3|5
+Colorful Cvn X870 Ark Frozen V14 WiFi|M|4|4|3|5
+ASRock X870 PG Nova Wi-FI|A|4|4|3|5
+ASRock X870 Taichi Creator WiFi|A|4|4|3|5
+A620:
+MSI Pro A620AM-B Evo|M|2|1|1|5
+Gigabyte A620M H|M|2|1|1|5
+MSI Pro A620AM-G Evo WiFi|M|2|1|1|5
+ASRock A620AM-HVS|M|2|1|1|5
+Gigabyte A620M DS3H|M|2|1|1|5
+ASUS TUF Gaming A620-PRO WiFi|M|2|1|1|5
+ASUS Prime A620M-E CSM|M|2|1|1|5
+ASUS Pro A620AT-CSM|I|2|1|1|5
+ASUS Prime A620M-A-CSM|M|2|1|1|5
+MSI Pro A620M-B|M|2|1|1|5
+ASUS Prime A620M-F Gaming WiFi|M|2|1|1|5
+ASUS Prime A620AM-K|M|2|1|1|5
+Maxsun Challenger A620A 2.5G|M|2|1|1|5
+ASUS TUF Gaming A620M-Plus|M|2|1|1|5
+Biostar A620MT-E 2.0|M|2|1|1|5
+ASUS Prime A620AM-A-CSM|M|2|1|1|5
+Sapphire Pulse A620AM 52118-03-40G|M|2|1|1|5
+ASUS Pro A620M-DASH-CSM|M|2|1|1|5
+Gigabyte A620M Gaming X AX|M|2|1|1|5
+Gigabyte A620M S2H Rev. 1.2|M|2|1|1|5
+ASUS Prime A620M-E|M|2|1|1|5
+Biostar A620MH AURORA|M|2|1|1|5
+B840:
+MSI Pro B840-S Evo WiFi6E|A|4|3|2|5
+Gigabyte B840M-H|M|4|2|2|5
+MSI Pro B840M-B|M|4|2|2|5
+ASUS Prime B840M-K|M|2|2|2|5
+MSI B840M Gaming Plus WiFi6E|M|4|2|2|5
+Gigabyte B840M D2H|M|4|2|2|5
+ASUS Prime B840M-A WiFi-CSM|M|4|2|2|5
+ASUS Prime B840M-A-CSM|M|4|2|2|5
+Gigabyte B840M Aorus Elite WiFi6E|M|4|2|3|5
+A520:
+ASUS Prime A520M-K ARGB|M|2|1|1|4
+ASUS Prime A520M-R|M|2|1|1|4
+Biostar A520MHP|M|2|1|1|4
+MSI A520M Pro|M|2|1|1|4
+Gigabyte A520M DS3H AC WiFi|M|2|1|1|4
+Colorful BATTLE-AX A520M-T WiFi V14|M|2|1|1|4
+Sapphire A520M-E 52119-04-40G|M|2|1|1|4
+ASUS Prime A520M-E CSM|M|2|1|1|4
+ASRock A520M-HVS|M|2|1|1|4
+Gigabyte A520M-K|M|2|1|1|4
+Colorful A520M-T V15|M|2|1|1|4
+Biostar A520MH|A|4|1|1|4
+Gigabyte A520M-H|M|2|1|1|4
+Dragos A520 D4|M|2|1|1|4
+ASUS Prime A520M-E|M|2|1|1|4
+ASUS Tuf Gaming A520M-PLUS II|M|2|1|1|4
+Seclife A520DA1|M|2|1|1|4
+ASUS Prime A520M-A II/CSM|M|2|1|1|4
+Gigabyte A520 AORUS ELITE|A|4|1|1|4
+ASUS Pro A520M-C II/CSM|M|2|1|1|4
+B760:
+Gigabyte B760M-H|M|4|2|2|4
+Maxsun B760M Gaming WiFi Ice|M|4|2|2|4
+Gigabyte B760 DS3H|A|4|3|2|4
+MSI B760M Gaming Plus WiFi|M|4|2|2|5
+Dragos Dragmode B760M D4Pro|A|4|3|2|4
+MSI Pro B760M-P|M|4|2|2|5
+Gigabyte B760M-E|M|2|2|2|5
+MSI PRO B760-P II|A|4|3|2|5
+Maxsun Terminator B760ITX D4 WiFi V3|I|2|2|2|4
+Gigabyte B760 DS3H AX WiFi|A|4|3|2|4
+Colorful BATTLE-AX B760M-K V20|M|2|2|2|5
+ASUS Prime B760M-K|M|2|2|2|5
+Gigabyte B760M DS3H WiFi6E Gen5|M|4|2|2|5
+ASUS Prime B760M-R D4|M|2|2|2|4
+Gigabyte B760M Gaming|M|4|2|2|4
+Gigabyte B760M D3HP|M|4|2|2|4
+Maxsun Terminator B760M D4|M|4|2|2|4
+Gigabyte B760M Gaming X|M|4|2|2|4
+Biostar B760MX2-E D4|M|4|2|2|4
+Maxsun Challenger B760M-F|M|4|2|2|4
+Gigabyte B760M DS3H Gen5|M|4|2|2|5
+Maxsun B760M Gaming WiFi Ace|M|4|2|2|4
+Maxsun Terminator B760M D4 Ice WiFi|M|4|2|2|4
+MSI B760M Project Zero WiFi|M|4|2|2|5
+Gigabyte B760M D3HP WiFi6|M|4|2|2|5
+Colorful BATTLE-AX B760M-G White WiFi D5 V20|M|4|2|2|5
+Gigabyte B760M Gaming X WiFi6E Gen5|M|4|2|2|5
+Gigabyte B760 DS3H Gen5|A|4|3|2|5
+Biostar B760MZ-E Pro|M|4|2|2|5
+Maxsun Challenger B760M-N D5 V2|M|4|2|2|5
+Gigabyte B760M Aorus Elite WiFi6E Gen5|M|4|2|3|5
+ASRock B760M-HDV/M.2|M|2|2|2|4
+Gigabyte B760M H V2|M|4|2|2|5
+Dragos Dragmode B760M D5Pro|M|4|2|2|5
+Gigabyte B760M-DS3H|M|4|2|2|5
+MSI Pro B760M-B|M|4|2|2|4
+Maxsun Terminator B760M GKD5 Ice WiFi|M|4|2|2|5
+ASUS EX-B760M-V5|M|4|2|2|5
+ASUS EX-B760M-V5 D4-CSM|M|4|2|2|4
+ASUS Prime B760M-A WiFi|M|4|2|2|5
+Gigabyte B760 Gaming X WiFi6E Gen5|A|4|3|2|5
+ASUS Rog Strix B760-A Gaming WiFi|A|4|3|3|5
+ASUS Pro B760M-C-CSM|M|2|2|2|5
+Colorful BATTLE-AX B760M-PLUS V20|M|4|2|2|5
+ASUS TUF Gaming B760M-BTF WiFi D4|M|4|2|2|4
+Maxsun B760M I-Cafe|M|4|2|2|5
+Gigabyte B760M Gaming Plus WiFi|M|4|2|2|4
+ASUS TUF Gaming B760M-PLUS II|M|4|2|2|5
+ASUS Proart B760-Creator|A|4|3|3|5
+ASUS TUF Gaming B760M-BTF WiFi|M|4|2|2|5
+ASUS Prime B760M-A WiFi II-CSM|M|4|2|2|5
+Gigabyte B760 Gaming X Gen5|A|4|3|2|5
+X870E:
+NZXT N9 X870E N9-X87XT-W1 WiFi|A|4|4|3|5
+ASUS ROG Crosshair X870E Dark Hero WiFi|A|4|4|3|5
+Gigabyte X870E Aorus Elite WiFi7 Ice|A|4|4|3|5
+MSI MAG X870E Tomahawk Max WiFi PZ|A|4|4|3|5
+ASUS ROG Crosshair X870E Extreme WiFi|E|4|4|3|5
+MSI Pro X870E-S Evo WiFi|A|4|4|3|5
+ASUS ROG Strix X870E-A Gaming WiFi7 Neo|A|4|4|3|5
+Gigabyte X870E Aorus Pro Ice WiFi|A|4|4|3|5
+MSI MPG X870E Edge TI WiFi|A|4|4|3|5
+ASUS ROG Crosshair 2006 X870E|A|4|4|3|5
+ASUS ROG Strix X870E-E Gaming WiFi7 Neo|A|4|4|3|5
+MSI X870E Gaming Plus WiFi|A|4|4|3|5
+MSI MAG X870E Gaming Max WiFi|A|4|4|3|5
+Gigabyte X870E Aorus Master X3D Ice|A|4|4|3|5
+Gigabyte X870E Aero X3D Wood WiFi|A|4|4|3|5
+MSI MAG X870E Tomahawk Max WiFi|A|4|4|3|5
+MSI MEG X870E Ace Max WiFi|A|4|4|3|5
+Gigabyte X870E Aorus Master X3D|A|4|4|3|5
+ASUS ROG Strix X870E-H Gaming WiFi7|A|4|4|3|5
+Gigabyte X870E Aorus Pro X3D Ice|A|4|4|3|5
+Gigabyte X870E Eagle WiFi7|A|4|4|3|5
+ASUS TUF Gaming X870E-PLUS WiFi7|A|4|4|3|5
+ASUS ROG Crosshair X870E Apex|A|4|4|3|5
+ASUS ROG Crosshair X870E Hero BTF|A|4|4|3|5
+Gigabyte X870E Aorus Elite X3D|A|4|4|3|5
+MSI Pro X870E-P WiFi|A|4|4|3|5
+Sapphire Nitro+ X870EA PhantomLink Polar Edition WiFi 52122-11-40G|A|4|4|3|5
+Colorful iGame X870E Vulcan OC V14|A|4|4|3|5
+Colorful CVN X870E Ark Frozen V14 WiFi|A|4|4|3|5
+Gigabyte X870E Aorus Pro X3D WiFi|A|4|4|3|5
+Gigabyte X870E Eagle X3D WiFi7|A|4|4|3|5
+Gigabyte X870E Aero X3D Dark Wood WiFi|A|4|4|3|5
+ASUS ROG Strix X870E-H Gaming WiFi7 Hatsune Miku Edition|A|4|4|3|5
+Gigabyte X870E Aorus Xtreme AI Top WiFi|E|4|4|3|5
+MSI MAG X870E Gaming Plus Max WiFi|A|4|4|3|5
+Gigabyte X870E Aorus Elite X3D Ice|A|4|4|3|5
+H610:
+Gigabyte H610M-H-V2|M|2|1|1|5
+ASUS Prime H610M-K ARGB|M|2|1|1|5
+MSI Pro H610M-S II|M|2|1|1|4
+ASUS Prime H610M-E D4 CSM|M|2|1|1|4
+MSI Pro H610M-S|M|2|1|1|4
+ASUS Prime H610M-D|M|2|1|1|5
+ASUS Prime H610M-K D4 ARGB|M|2|1|1|4
+Gigabyte H610M K V2|M|2|1|1|5
+Gigabyte H610M H V3|M|2|1|1|4
+ASUS Prime H610M-F D4 R2.0|M|2|1|1|4
+Maxsun Challenger H610M-H V1|M|2|1|1|4
+ASUS Prime H610M-K|M|2|1|1|5
+Colorful H610M-D V20A|M|2|1|1|4
+Maxsun H610M 666 WiFi6 ARGB|M|2|1|1|4
+Gigabyte H610M H|M|2|1|1|4
+MSI Pro H610M-G|M|2|1|1|5
+ASUS Pro H610T-CSM|I|2|1|1|5
+ASUS Prime H610M-R D4|M|2|1|1|4
+Bugatek H610M|M|2|1|1|4
+Biostar H610MHP 2.0|M|2|1|1|4
+ASUS Prime H610M-F D4 R2.0-CSM|M|2|1|1|4
+Colorful H610M-D D5 V20|M|2|1|1|5
+ASUS Prime H610M-E-CSM|M|2|1|1|5
+Biostar H610MH D5|M|2|1|1|5
+ASUS Prime H610M-D D4|M|2|1|1|4
+ASRock H610M HVS/M2|M|2|1|1|4
+MSI Pro H610M-B|M|2|1|1|4
+Maxsun H610M 666 WiFi6 D5|M|2|1|1|5
+ASUS Pro H610T D4-CSM|I|2|1|1|4
+Biostar H610MT-E D5|M|2|1|1|5
+Gigabyte H610M-S2H|M|2|1|1|5
+Z890:
+NZXT N9 Z890 N9-Z89XT-W1 WiFi|A|4|4|3|5
+MSI Pro Z890-S WiFi6E|A|4|4|3|5
+ASUS TUF Gaming Z890-Pro WiFi|A|4|4|3|5
+MSI Pro Z890-S WiFi|A|4|4|3|5
+ASUS Prime Z890M-PLUS WiFi|M|4|4|3|5
+ASUS ROG Maximus Z890 Apex|A|4|4|3|5
+MSI Z890 Gaming Plus WiFi|A|4|4|3|5
+Gigabyte Z890 Eagle Plus|A|4|4|3|5
+ASUS ROG Maximus Z890 Extreme|E|4|4|3|5
+Gigabyte Z890M Gaming X|M|4|4|3|5
+ASUS ProArt Z890-Creator WiFi|A|4|4|3|5
+Gigabyte Z890 Eagle|A|4|4|3|5
+NZXT N7 Z890 N7-Z89XT-B1 WiFi|A|4|4|3|5
+NZXT N9 Z890 N9-Z89XT-B1 WiFi|A|4|4|3|5
+MSI Pro Z890-S WiFi PZ|A|4|4|3|5
+Gigabyte Z890 Aorus Elite WiFi7 Plus|A|4|4|3|5
+ASUS Prime Z890M-PLUS WiFi-CSM|M|4|4|3|5
+ASUS ROG Strix Z890-H Gaming WiFi|A|4|4|3|5
+ASUS ROG Maximus Z890 Hero BTF WiFi|A|4|4|3|5
+Colorful iGame Z890 Ultra V20|A|4|4|3|5
+Gigabyte Z890 Aero G WiFi|A|4|4|3|5
+Gigabyte Z890 Aorus Xtreme AI Top|E|4|4|3|5
+Maxsun Terminator Z890-A WiFi|A|4|4|3|5
+MSI Meg Z890 Unify-X|A|4|4|3|5
+NZXT N7 Z890 N7-Z89XT-W1 WiFi|A|4|4|3|5
+Maxsun iCraft Z890 Vertex WiFi|A|4|4|3|5
+Colorful CVN Z890 Ark Frozen V20|A|4|4|3|5
+Colorful iGame Z890 Vulcan X V20|E|4|4|3|5
+ASRock Z890 LiveMixer WiFi|A|4|4|3|5
+ASUS Prime Z890-P|A|4|4|3|5
+Gigabyte Z890I Aorus Ultra|I|2|4|3|5
+Gigabyte Z890 Aorus Tachyon Ice WiFi|E|4|4|3|5
+Gigabyte Z890 Aorus Pro Ice WiFi|A|4|4|3|5
+Gigabyte Z890 Aorus Elite X Ice WiFi|A|4|4|3|5
+ASRock Z890 Pro RS WiFi|A|4|4|3|5
+Gigabyte Z890 Aorus Tachyon Duo X Ice WiFi|E|4|4|3|5
+H810:
+ASRock H810M-H|M|2|1|1|5
+MSI Pro H810M-B|M|2|1|1|5
+ASUS Prime H810M-K|M|2|1|1|5
+ASUS Prime H810M-E-CSM|M|2|1|1|5
+Gigabyte H810M Gaming WiFi6|M|2|1|1|5
+Gigabyte H810M K|M|2|1|1|5
+Gigabyte H810M H|M|2|1|1|5
+Colorful H810M-T V20|M|2|1|1|5
+Biostar H810MT-E 2.0|M|2|1|1|5
+ASUS Prime H810M-A-CSM|M|2|1|1|5
+ASUS Pro H810T-CSM|I|2|1|1|5
+ASUS Pro H810M-C-CSM|M|2|1|1|5
+Z790:
+MSI Z790 Gaming Plus WiFi|A|4|4|3|5
+Dragos Dragmode Z790M WiFi|M|4|4|3|5
+Colorful CVN Z790D5 Gaming Pro WiFi V20|A|4|4|3|5
+ASUS Prime Z790M-PLUS|M|4|4|3|5
+Gigabyte Z790 D|A|4|4|3|5
+ASUS TUF Gaming Z790-PLUS D4|A|4|4|3|4
+Gigabyte Z790 UD|A|4|4|3|5
+MSI Pro Z790-S WiFi|A|4|4|3|5
+X670E:
+MSI X670E Gaming Plus WiFi|A|4|4|3|5
+Gigabyte X670E Aorus Xtreme|E|4|4|3|5
+ASUS Prime X670E-Pro WiFi|A|4|4|3|5
+ASUS TUF Gaming X670E-PLUS|A|4|4|3|5
+ASUS ROG Crosshair X670E Gene|M|4|4|3|5
+ASRock X670E Pro RS|A|4|4|3|5
+ASRock X670E Taichi|A|4|4|3|5
+B860:
+MSI Pro B860M-E|M|2|2|2|5
+ASUS B860M Max Gaming AX WiFi|M|4|2|2|5
+ASUS Prime B860M-K|M|2|2|2|5
+MSI B860M Gaming Plus WiFi|M|4|2|2|5
+Biostar B860MT-E Pro|M|4|2|2|5
+Gigabyte B860 DS3H|A|4|3|2|5
+Maxsun iCraft B860M Cross Pro WiFi|M|4|2|2|5
+Gigabyte B860M Eagle|M|4|2|2|5
+ASUS TUF Gaming B860M-PLUS|M|4|2|2|5
+Gigabyte B860M Gaming X WiFi6E|M|4|2|2|5
+ASUS Prime B860-PLUS-CSM|A|4|3|2|5
+MSI Pro B860M-B|M|4|2|2|5
+ASUS ROG Strix B860-G Gaming WiFi|M|4|2|3|5
+Colorful BATTLE-AX B860M-GHA WiFi V20|M|4|2|2|5
+Gigabyte B860M D3HP|M|4|2|2|5
+ASUS Prime B860M-A-CSM|M|4|2|2|5
+MSI Pro B860-P|A|4|3|2|5
+Gigabyte B860M Aorus Elite WiFi6E|M|4|2|3|5
+ASRock B860 PG Lightning WiFi|A|4|3|2|5
+Colorful iGame B860M Ultra V20|M|4|2|2|5
+ASUS Ayw B860M Gaming WiFi|M|4|2|2|5
+Gigabyte B860M Eagle V2|M|4|2|2|5
+Gigabyte B860 DS3H WiFi6E|A|4|3|2|5
+ASUS Prime B860M-A WiFi-CSM|M|4|2|2|5
+B650E:
+ASUS B650E Max Gaming WiFi W|A|4|3|2|5
+Gigabyte B650E Aorus Stealth Ice|A|4|3|3|5
+ASUS B650E Max Gaming WiFi|A|4|3|2|5
+Gigabyte B650E Eagle WiFi6E|A|4|3|2|5
+ASUS TUF Gaming B650E-E WiFi|A|4|3|3|5
+ASUS ROG Strix B650E-E Gaming WiFi|A|4|3|3|5
+ASUS EX-B650EM-V7 Plus|M|4|2|2|5
+B450:
+Dragos B450M Dragmode|M|4|2|2|4
+ASUS TUF Gaming B450M-PRO|M|4|2|2|4
+Biostar B450MHP|M|4|2|2|4
+Gigabyte B450M K|M|4|2|2|4
+ASRock B450M-HDV R4|M|2|2|2|4
+Gigabyte B450 Gaming X|A|4|3|2|4
+MSI B450M-A Pro Max II|M|4|2|2|4
+ASUS Tuf B450-PLUS II|A|4|3|3|4
+ASRock B450 PRO4 Rev2|A|4|3|2|4
+Z590:
+MSI Mpg Z590 Gaming Force|A|4|4|3|4
+Gigabyte Z590 VISION G|A|4|4|3|4
+MSI Meg Z590 Unify|A|4|4|3|4
+MSI MPG Z590 Gaming Edge WiFi|A|4|4|3|4
+H310:
+ASUS Prime H310M-F R2.0|M|2|1|1|4
+MSI H310M PRO-VDH Plus|M|2|1|1|4
+X570:
+ASUS Prime X570-P|A|4|4|3|4
+MSI X570-A Pro|A|4|4|3|4
+ASUS Rog STRIX X570-F GAMING|A|4|4|3|4
+Gigabyte X570 GAMING X|A|4|4|3|4
+B560:
+Gigabyte B560M H V2|M|4|2|2|4
+ASUS Tuf Gaming B560M-PLUS WiFi|M|4|2|2|4
+Z490:
+ASRock Z490 Phantom Gaming 4|A|4|4|3|4
+MSI MEG Z490I UNIFY|I|2|4|3|4
+MSI MPG Z490 Gaming Edge WiFi|A|4|4|3|4
+H510:
+Gigabyte H510M H V2|M|2|1|1|4
+ASUS Prime H510M-E|M|2|1|1|4
+Biostar H510MHP|M|2|1|1|4
+ASUS Prime H510M-E R2.0|M|2|1|1|4
+MSI H510I Pro WiFi|I|2|1|1|4
+ASUS Prime H510M-F R3.0|M|2|1|1|4
+B660:
+ASUS Prime B660-PLUS D4|A|4|3|2|4
+ASUS Prime B660M-K D4|M|2|2|2|4
+MSI Pro B660M-P|M|4|2|2|4
+MSI Pro B660M-A D4 WiFi|M|4|2|2|4
+ASUS TUF Gaming B660M-PLUS D4|M|4|2|2|4
+Gigabyte B660 DS3H AX|A|4|3|2|4
+X670:
+ASUS Prime X670-P|A|4|4|3|5
+H770:
+ASUS Prime H770-PLUS D4|A|4|1|1|4
+Z690:
+ASUS Prime Z690-A|A|4|4|3|5
+ASUS ROG Strix Z690-I Gaming WiFi|I|2|4|3|5
+ASUS ProArt Z690-Creator WiFi|A|4|4|3|5
+B460:
+MSI B460M Pro|M|4|2|2|4
+A320:
+Biostar A320MH|M|2|1|1|4
+Z390:
+Gigabyte Z390-D|A|4|4|3|4
+MSI MEG Z390 ACE|A|4|4|3|4
+MSI MPG Z390 Gaming Plus|A|4|4|3|4
+H410:
+Gigabyte H410M S2|M|2|1|1|4
+B360:
+ASUS PRIME B360M-A|M|4|2|2|4
+`;
+window.D_RAM+=`
+Patriot Viper Venom 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|0
+Lexar Thor 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+G.Skill Ripjaws S5 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+XPG Lancer Blade Black 16GB (1x16) 6000 CL48|DDR5|1|16|6000|48|XE|0
+Lexar Thor RGB 2nd Gen 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|1
+G.Skill Ripjaws S5 32GB (2x16) 6000 CL36|DDR5|2|16|6000|36|XE|0
+Patriot Viper Venom RGB 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|1
+G.Skill Trident Z5 RGB 64GB (2x32) 6400 CL32|DDR5|2|32|6400|32|XE|1
+Kingston Fury Beast 16GB (1x16) 5600 CL36|DDR5|1|16|5600|36|XE|0
+Crucial Pro 64GB (2x32) 3200 CL22|DDR4|2|32|3200|22|X|0
+Apacer Panther RGB 16GB (1x16) 6000 CL40|DDR5|1|16|6000|40|XE|1
+Corsair Vengeance RGB 48GB (2x24) 6000 CL36|DDR5|2|24|6000|36|XE|1
+Crucial Pro 16GB (1x16) 6400 CL38|DDR5|1|16|6400|38|XE|0
+G.Skill Flare X5 16GB (1x16) 6000 CL38|DDR5|1|16|6000|38|XE|0
+XPG Lancer RGB 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|1
+G.Skill Ripjaws M5 RGB 32GB (2x16) 6000 CL36|DDR5|2|16|6000|36|XE|1
+G.Skill Ripjaws V 16GB (1x16) 3600 CL18|DDR4|1|16|3600|18|X|0
+Corsair Vengeance RGB 32GB (2x16) 6000 CL38|DDR5|2|16|6000|38|XE|1
+Crucial Bellek 16GB (1x16) 3200 CL18|DDR4|1|16|3200|18|X|0
+XPG Gammix D30 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+Corsair Vengeance LPX 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+Twinmos VoltX 16GB (1x16) 5600 CL36|DDR5|1|16|5600|36|XE|0
+Kingston HyperX Fury 8GB (1x8) 2666 CL16|DDR4|1|8|2666|16|X|0
+G.Skill Ripjaws V 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+Kingston Fury Beast 32GB (2x16) 3600 CL18|DDR4|2|16|3600|18|X|0
+Samsung Bellek 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+XPG Lancer Blade RGB 32GB (2x16) 6000 CL30|DDR5|2|16|6000|30|XE|1
+XPG Lancer Blade 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|0
+G.Skill Ripjaws V 16GB (1x16) 3200 CL16|DDR4|1|16|3200|16|X|0
+Apacer Panther 16GB (1x16) 6000 CL40|DDR5|1|16|6000|40|XE|0
+Kingston Beast Expo 32GB (1x32) 6000 CL30|DDR5|1|32|6000|30|XE|0
+G.Skill Ripjaws V 8GB (1x8) 3600 CL18|DDR4|1|8|3600|18|X|0
+Twinmos VoltX 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+Lexar Bellek 16GB (1x16) 6000 CL38|DDR5|1|16|6000|38|XE|0
+Kingston Fury Beast Black 16GB (1x16) 3600 CL18|DDR4|1|16|3600|18|X|0
+XPG XPG Blade 8GB (1x8) 5600 CL40|DDR5|1|8|5600|40|XE|0
+XPG Lancer Blade RGB 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|1
+Corsair Vengeance RGB 32GB (1x32) 6000 CL38|DDR5|1|32|6000|38|XE|1
+Crucial Bellek 16GB (1x16) 4800 CL40|DDR5|1|16|4800|40|XE|0
+XPG Lancer Blade Black RGB 16GB (1x16) 6000 CL48|DDR5|1|16|6000|48|XE|1
+Goodram IRDM 16GB (1x16) 5600 CL36|DDR5|1|16|5600|36|XE|0
+Goodram Irdm Black 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|0
+Kingston Fury Beast Expo 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+XPG Lancer Blade 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|0
+XPG Spectrix D35G 32GB (2x16) 3200 CL16|DDR4|2|16|3200|16|X|0
+Kingston Beast RGB 32GB (2x16) 6000 CL30|DDR5|2|16|6000|30|XE|1
+Patriot Viper Venom RGB 32GB (2x16) 6000 CL30|DDR5|2|16|6000|30|XE|1
+Patriot Viper Elite 16GB (1x16) 5600 CL36|DDR5|1|16|5600|36|XE|0
+Twinmos VoltX RGB 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|1
+Corsair Vengeance RGB 32GB (2x16) 5600 CL36|DDR5|2|16|5600|36|XE|1
+Apacer Nox RGB 16GB (1x16) 6000 CL38|DDR5|1|16|6000|38|XE|1
+KLEVV Cras V RGB 48GB (2x24) 6000 CL30|DDR5|2|24|6000|30|XE|1
+XPG Lancer Blade 8GB (1x8) 5600 CL46|DDR5|1|8|5600|46|XE|0
+Hiksemi Hiker 16GB (1x16) 4800 CL40|DDR5|1|16|4800|40|XE|0
+Kingston Beast Expo 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|0
+XPG Lancer Blade RGB 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|1
+Kingston Fury Beast 32GB (1x32) 5600 CL36|DDR5|1|32|5600|36|XE|0
+Corsair Vengeance 32GB (2x16) 6400 CL36|DDR5|2|16|6400|36|XE|0
+KLEVV Cras V RGB 32GB (2x16) 7200 CL34|DDR5|2|16|7200|34|XE|1
+Apacer Nox 32GB (2x16) 5600 CL40|DDR5|2|16|5600|40|XE|0
+Crucial Bellek 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|0
+Hiksemi Hiker 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+G.Skill Trident Z5 Neo RGB 64GB (2x32) 6000 CL36|DDR5|2|32|6000|36|XE|1
+Corsair Vengeance RGB 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|1
+Samsung Bellek 16GB (1x16) 3200 CL18|DDR4|1|16|3200|18|X|0
+XPG Lancer Blade RGB 32GB (2x16) 6400 CL32|DDR5|2|16|6400|32|XE|1
+Kingston Fury Beast RGB 16GB (2x8) 5600 CL36|DDR5|2|8|5600|36|XE|1
+Patriot Viper Xtreme 5 32GB (2x16) 7600 CL36|DDR5|2|16|7600|36|XE|0
+Corsair Vengeance RGB 64GB (2x32) 6000 CL30|DDR5|2|32|6000|30|XE|1
+Crucial Bellek 16GB (1x16) 6400 CL52|DDR5|1|16|6400|52|XE|0
+G.Skill Ripjaws V 32GB (2x16) 4000 CL18|DDR4|2|16|4000|18|X|0
+Twinmos TornadoX7 Pro 16GB (1x16) 3200 CL16|DDR4|1|16|3200|16|X|0
+Crucial Bellek 64GB (2x32) 5600 CL46|DDR5|2|32|5600|46|XE|0
+XPG Lancer RGB 16GB (1x16) 6400 CL32|DDR5|1|16|6400|32|XE|1
+Crucial Bellek 8GB (1x8) 3200 CL18|DDR4|1|8|3200|18|X|0
+Goodram IRDM 32GB (2x16) 6400 CL32|DDR5|2|16|6400|32|XE|0
+Corsair Vengeance 8GB (1x8) 3000 CL16|DDR4|1|8|3000|16|X|0
+GameRaider RIFT 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|1
+KLEVV Cras V RGB ROG 48GB (2x24) 6200 CL32|DDR5|2|24|6200|32|XE|1
+Samsung Bellek 16GB (1x16) 2400 CL17|DDR4|1|16|2400|17|X|0
+G.Skill Ripjaws S5 24GB (1x24) 5200 CL40|DDR5|1|24|5200|40|XE|0
+XPG Gammix D35 16GB (2x8) 3600 CL18|DDR4|2|8|3600|18|X|0
+Kingston Fury Beast 64GB (2x32) 3200 CL16|DDR4|2|32|3200|16|X|0
+Transcend Bellek 16GB (1x16) 4800 CL40|DDR5|1|16|4800|40|XE|0
+Hi-Level Bellek 16GB (1x16) 5600 CL40|DDR5|1|16|5600|40|XE|0
+XPG Lancer 32GB (2x16) 6000 CL30|DDR5|2|16|6000|30|XE|0
+Crucial Pro 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+G.Skill Ripjaws S5 64GB (2x32) 6000 CL36|DDR5|2|32|6000|36|XE|0
+Kingston Fury Beast RGB 8GB (1x8) 6000 CL36|DDR5|1|8|6000|36|XE|1
+Crucial Bellek 64GB (2x32) 4800 CL40|DDR5|2|32|4800|40|XE|0
+G.Skill Trident Z5 RGB 64GB (2x32) 6000 CL30|DDR5|2|32|6000|30|XE|1
+Oscoo Blue Armor T200 32GB (2x16) 3200 CL18|DDR4|2|16|3200|18|X|0
+Apacer Bellek 16GB (1x16) 5600 CL40|DDR5|1|16|5600|40|XE|0
+Kingston Fury Beast RGB 32GB (1x32) 5600 CL36|DDR5|1|32|5600|36|XE|1
+G.Skill Trident Z5 Royal 96GB (2x48) 6400 CL32|DDR5|2|48|6400|32|XE|0
+Apacer Panther Black-Gold 16GB (1x16) 3200 CL16|DDR4|1|16|3200|16|X|0
+XPG Gammix D35 32GB (2x16) 3600 CL18|DDR4|2|16|3600|18|X|0
+Hiksemi Hiker 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+Goodram IRDM X 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+G.Skill RipjawsV Red 8GB (1x8) 3000 CL16|DDR4|1|8|3000|16|X|0
+Corsair Dominator Titanium RGB 64GB (2x32) 6000 CL30|DDR5|2|32|6000|30|XE|1
+Corsair Vengeance 16GB (1x16) 5200 CL40|DDR5|1|16|5200|40|XE|0
+XPG Gammix D35 16GB (1x16) 3200 CL16|DDR4|1|16|3200|16|X|0
+Kingston Fury Beast RGB 32GB (1x32) 6000 CL36|DDR5|1|32|6000|36|XE|1
+XPG Spectrix D35G RGB 32GB (2x16) 3200 CL16|DDR4|2|16|3200|16|X|1
+Crucial Pro 16GB (1x16) 6000 CL48|DDR5|1|16|6000|48|XE|0
+Micron Bellek 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+XPG Lancer Blade 32GB (2x16) 5600 CL46|DDR5|2|16|5600|46|XE|0
+Crucial Basics 8GB (1x8) 2666 CL19|DDR4|1|8|2666|19|X|0
+G.Skill Trident Z5 RGB 64GB (2x32) 6000 CL36|DDR5|2|32|6000|36|XE|1
+Kingston ValueRAM 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+Goodram Irdm Pro 16GB (1x16) 3600 CL18|DDR4|1|16|3600|18|X|0
+Geil Orion V RGB AMD 16GB (1x16) 5600 CL38|DDR5|1|16|5600|38|XE|1
+G.Skill Trident Z5 RGB 32GB (2x16) 5600 CL28|DDR5|2|16|5600|28|XE|1
+Crucial Bellek 32GB (1x32) 6400 CL52|DDR5|1|32|6400|52|XE|0
+Kingston Fury Beast 32GB (1x32) 5200 CL36|DDR5|1|32|5200|36|XE|0
+Hi-Level Bellek 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+G.Skill Trident Z5 Royal Neo 64GB (2x32) 6000 CL26|DDR5|2|32|6000|26|XE|0
+G.Skill Trident Z5 Neo RGB 96GB (2x48) 6000 CL28|DDR5|2|48|6000|28|XE|1
+Crucial Pro 24GB (1x24) 5600 CL46|DDR5|1|24|5600|46|XE|0
+Kingston Fury Beast EXPO 32GB (2x16) 5600 CL36|DDR5|2|16|5600|36|XE|0
+Geil Orion V RGB AMD 16GB (1x16) 6400 CL42|DDR5|1|16|6400|42|XE|1
+Patriot Viper Xtreme 5 RGB 48GB (2x24) 8000 CL38|DDR5|2|24|8000|38|XE|1
+Kingston Beast Expo 32GB (1x32) 6000 CL36|DDR5|1|32|6000|36|XE|0
+Patriot Viper Venom RGB 32GB (2x16) 6000 CL28|DDR5|2|16|6000|28|XE|1
+Crucial Bellek 32GB (2x16) 3200 CL22|DDR4|2|16|3200|22|X|0
+Apacer Nox 16GB (1x16) 5200 CL40|DDR5|1|16|5200|40|XE|0
+Kingston Fury Beast Black 32GB (1x32) 3600 CL18|DDR4|1|32|3600|18|X|0
+Patriot Viper Venom RGB 32GB (2x16) 6000 CL36|DDR5|2|16|6000|36|XE|1
+Crucial Bellek 32GB (1x32) 5600 CL46|DDR5|1|32|5600|46|XE|0
+Geil Orion V RGB AMD 16GB (1x16) 5200 CL38|DDR5|1|16|5200|38|XE|1
+KLEVV Cras V RGB 32GB (2x16) 6000 CL30|DDR5|2|16|6000|30|XE|1
+Corsair Vengeance 16GB (1x16) 6000 CL38|DDR5|1|16|6000|38|XE|0
+XPG Lancer Blade RGB 48GB (2x24) 6400 CL32|DDR5|2|24|6400|32|XE|1
+Crucial Pro 32GB (2x16) 3200 CL22|DDR4|2|16|3200|22|X|0
+G.Skill Trident Z5 Neo RGB 96GB (2x48) 6000 CL26|DDR5|2|48|6000|26|XE|1
+Lexar Thor 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+Lexar Thor 16GB (2x8) 3200 CL18|DDR4|2|8|3200|18|X|0
+G.Skill Trident Z5 Neo RGB 32GB (2x16) 6000 CL26|DDR5|2|16|6000|26|XE|1
+XPG Lancer Blade RGB 16GB (1x16) 5600 CL48|DDR5|1|16|5600|48|XE|1
+Kingston ValueRAM 32GB (1x32) 3200 CL22|DDR4|1|32|3200|22|X|0
+XPG Lancer Blade 16GB (1x16) 4800 CL40|DDR5|1|16|4800|40|XE|0
+Kingston Beast EXPO 64GB (2x32) 5600 CL36|DDR5|2|32|5600|36|XE|0
+Patriot Viper Venom 32GB (2x16) 7400 CL36|DDR5|2|16|7400|36|XE|0
+GameRaider Stark 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+XPG Lancer 48GB (2x24) 8800 CL40|DDR5|2|24|8800|40|XE|0
+KLEVV Urbane V RGB 32GB (2x16) 6400 CL32|DDR5|2|16|6400|32|XE|1
+KLEVV Cras V RGB 32GB (2x16) 6400 CL32|DDR5|2|16|6400|32|XE|1
+Corsair Vengeance RGB Pro 16GB (2x8) 3200 CL16|DDR4|2|8|3200|16|X|1
+XPG Spectrix D35G RGB 8GB (1x8) 3600 CL18|DDR4|1|8|3600|18|X|1
+Twinmos TornadoX7 Pro 32GB (1x32) 3200 CL16|DDR4|1|32|3200|16|X|0
+Patriot Viper Xtreme 5 48GB (2x24) 8200 CL38|DDR5|2|24|8200|38|XE|0
+Crucial Bellek 8GB (1x8) 2666 CL19|DDR4|1|8|2666|19|X|0
+Kingston Fury Beast 32GB (2x16) 5200 CL36|DDR5|2|16|5200|36|XE|0
+Kingston Fury Beast RGB 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|1
+Twinmos VoltX 32GB (1x32) 5600 CL36|DDR5|1|32|5600|36|XE|0
+Lexar Bellek 32GB (1x32) 3200 CL18|DDR4|1|32|3200|18|X|0
+G.Skill RipjawsV 64GB (2x32) 3600 CL18|DDR4|2|32|3600|18|X|0
+Crucial Bellek 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+Kingston Fury Beast RGB 64GB (2x32) 3200 CL16|DDR4|2|32|3200|16|X|1
+XPG Gammix D35G RGB 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|1
+XPG Gammix D30 8GB (1x8) 3600 CL19|DDR4|1|8|3600|19|X|0
+Corsair Vengeance RGB 32GB (2x16) 6400 CL36|DDR5|2|16|6400|36|XE|1
+XPG Lancer Blade RGB 16GB (1x16) 6400 CL32|DDR5|1|16|6400|32|XE|1
+Geil Orion V RGB AMD 16GB (1x16) 6000 CL38|DDR5|1|16|6000|38|XE|1
+XPG Lancer Neon RGB 32GB (2x16) 6800 CL34|DDR5|2|16|6800|34|XE|1
+Kingston Beast 32GB (2x16) 6400 CL32|DDR5|2|16|6400|32|XE|0
+Kingston Beast RGB 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|1
+Kingston Fury Beast RGB 32GB (1x32) 3200 CL16|DDR4|1|32|3200|16|X|1
+Kingston Beast 64GB (2x32) 6400 CL32|DDR5|2|32|6400|32|XE|0
+Kingston Beast 16GB (1x16) 6800 CL34|DDR5|1|16|6800|34|XE|0
+Twinmos Bellek 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|0
+XPG Lancer RGB 64GB (2x32) 6400 CL32|DDR5|2|32|6400|32|XE|1
+Team Elite 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+KLEVV Cras V RGB 64GB (2x32) 6400 CL32|DDR5|2|32|6400|32|XE|1
+G.Skill Trident Z5 Neo RGB 64GB (2x32) 6000 CL26|DDR5|2|32|6000|26|XE|1
+Hi-Level Bellek 32GB (1x32) 5600 CL40|DDR5|1|32|5600|40|XE|0
+G.Skill Trident Z5 Neo RGB 32GB (2x16) 6400 CL30|DDR5|2|16|6400|30|XE|1
+XPG Lancer Black 16GB (1x16) 6000 CL30|DDR5|1|16|6000|30|XE|0
+XPG Armax 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|0
+Corsair Vengeance 48GB (2x24) 8200 CL40|DDR5|2|24|8200|40|XE|0
+Crucial Pro 32GB (1x32) 3200 CL22|DDR4|1|32|3200|22|X|0
+Hiksemi Hiker 16GB (1x16) 5600 CL40|DDR5|1|16|5600|40|XE|0
+Apacer Panther 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+G.Skill Trident Z5 Royal Neo 32GB (2x16) 8000 CL38|DDR5|2|16|8000|38|XE|0
+G.Skill Trident Z Neo RGB 32GB (2x16) 3600 CL18|DDR4|2|16|3600|18|X|1
+XPG Gammix D35 8GB (1x8) 3600 CL18|DDR4|1|8|3600|18|X|0
+Lexar Thor RGB 32GB (2x16) 6000 CL38|DDR5|2|16|6000|38|XE|1
+XPG Lancer Blade 32GB (2x16) 6000 CL48|DDR5|2|16|6000|48|XE|0
+XPG Lancer RGB 32GB (1x32) 6000 CL30|DDR5|1|32|6000|30|XE|1
+Crucial Basics 16GB (1x16) 3200 CL19|DDR4|1|16|3200|19|X|0
+Crucial Bellek 8GB (1x8) 3200 CL22|DDR4|1|8|3200|22|X|0
+Crucial Pro 96GB (2x48) 5600 CL46|DDR5|2|48|5600|46|XE|0
+G.Skill Flare X 16GB (2x8) 3200 CL16|DDR4|2|8|3200|16|X|0
+Crucial Bellek 32GB (2x16) 5600 CL46|DDR5|2|16|5600|46|XE|0
+Micron Bellek 8GB (1x8) 2666 CL19|DDR4|1|8|2666|19|X|0
+Transcend Bellek 32GB (1x32) 4800 CL40|DDR5|1|32|4800|40|XE|0
+G.Skill Trident Z5 Neo RGB 48GB (2x24) 8000 CL40|DDR5|2|24|8000|40|XE|1
+Kingston Beast Expo 64GB (2x32) 6400 CL32|DDR5|2|32|6400|32|XE|0
+Team T-Force Vulcan TUF Gaming Alliance 8GB (1x8) 3600 CL18|DDR4|1|8|3600|18|X|0
+Thull Bellek 16GB (1x16) 5600 CL46|DDR5|1|16|5600|46|XE|0
+G.Skill Trident Z5 RGB 64GB (2x32) 5600 CL28|DDR5|2|32|5600|28|XE|1
+Bory Bellek 32GB (1x32) 3200 CL22|DDR4|1|32|3200|22|X|0
+Hi-Level Bellek 8GB (1x8) 2400 CL18|DDR4|1|8|2400|18|X|0
+Twinmos Bellek 32GB (1x32) 5600 CL46|DDR5|1|32|5600|46|XE|0
+Kingston Fury Beast RGB 64GB (2x32) 5600 CL36|DDR5|2|32|5600|36|XE|1
+Crucial Basic NTB 16GB (1x16) 2666 CL18|DDR4|1|16|2666|18|X|0
+G.Skill RipjawsV 32GB (2x16) 4400 CL19|DDR4|2|16|4400|19|X|0
+Kingston Fury Beast RGB 16GB (1x16) 5600 CL36|DDR5|1|16|5600|36|XE|1
+V-Color Manta Xsky RGB 32GB (2x16) 6000 CL28|DDR5|2|16|6000|28|XE|1
+G.Skill Ripjaws S5 32GB (2x16) 6400 CL36|DDR5|2|16|6400|36|XE|0
+Crucial Pro 48GB (1x48) 5600 CL46|DDR5|1|48|5600|46|XE|0
+Kingston Fury Beast RGB 16GB (1x16) 3200 CL16|DDR4|1|16|3200|16|X|1
+Hi-Level Bellek 16GB (1x16) 2400 CL18|DDR4|1|16|2400|18|X|0
+Micron Bellek 16GB (1x16) 2666 CL19|DDR4|1|16|2666|19|X|0
+Kingston Fury Beast 64GB (2x32) 6000 CL36|DDR5|2|32|6000|36|XE|0
+Inno3D Bellek 32GB (1x32) 4800 CL40|DDR5|1|32|4800|40|XE|0
+G.Skill Flare X5 16GB (1x16) 6000 CL36|DDR5|1|16|6000|36|XE|0
+Patriot Viper Steel 5 Infinite RGB 64GB (2x32) 6400 CL36|DDR5|2|32|6400|36|XE|1
+Colorful Battle-AX 8GB (1x8) 3200 CL16|DDR4|1|8|3200|16|X|0
+Apacer Bellek 16GB (1x16) 3200 CL20|DDR4|1|16|3200|20|X|0
+Apacer Nox 16GB (1x16) 5600 CL40|DDR5|1|16|5600|40|XE|0
+G.Skill Trident Z5 RGB 32GB (2x16) 6000 CL28|DDR5|2|16|6000|28|XE|1
+Kingston Beast Black Expo 16GB (2x8) 6000 CL30|DDR5|2|8|6000|30|XE|0
+G.Skill RIPJAWS 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+G.Skill Ripjaws V 16GB (2x8) 4000 CL18|DDR4|2|8|4000|18|X|0
+G.Skill Trident Z5 RGB 96GB (2x48) 6800 CL34|DDR5|2|48|6800|34|XE|1
+Oscoo Blue Armor T200 16GB (2x8) 3200 CL18|DDR4|2|8|3200|18|X|0
+XPG Lancer Black 32GB (1x32) 6000 CL30|DDR5|1|32|6000|30|XE|0
+Goodram Bellek 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+Crucial Bellek 8GB (1x8) 4800 CL40|DDR5|1|8|4800|40|XE|0
+G.Skill Trident Z5 Neo X RGB 32GB (2x16) 6000 CL36|DDR5|2|16|6000|36|XE|1
+Twinmos VoltX RGB 32GB (1x32) 6000 CL36|DDR5|1|32|6000|36|XE|1
+Bory Bellek 16GB (1x16) 3200 CL22|DDR4|1|16|3200|22|X|0
+G.Skill Trident Z5 CK RGB 48GB (2x24) 8200 CL40|DDR5|2|24|8200|40|XE|1
+`;
+window.D_STO+=`
+Kioxia Exceria Plus G3 2TB|N4|2000|5500
+Colorful 240GB|S|240|550
+Lexar NS100 1TB|S|1000|550
+Kioxia Exceria G3 1TB|N5|1000|10000
+Western Digital Green SN3000 2TB|N4|2000|5500
+Lexar NQ790 1TB|N4|1000|5500
+Western Digital Green SN3000 1TB|N4|1000|5500
+Hi-Level Elite 128GB|S|128|550
+Crucial E100 1TB|N4|1000|5500
+Colorful 512GB|S|512|550
+Hiksemi 2TB|S|2000|550
+MSI Spatium M450 1TB|N4|1000|5500
+Lexar 500GB|N3|500|3300
+Kioxia Exceria 480GB|S|480|550
+Western Digital Blue SN5000 2TB|N4|2000|5500
+Goodram CX400 gen.2 1TB|S|1000|550
+SanDisk Optimus 5100 500GB|N4|500|5500
+Lexar NQ790 2TB|N4|2000|5500
+MSI Spatium M480 2TB|N4|2000|7000
+Hiksemi Silk Pro HS-SSD-SILK 1TB|N3|1000|3300
+Colorful 256GB|S|256|550
+Lexar Play 2280 1TB|N4|1000|5500
+Hiksemi 512GB|N3|512|3300
+Kioxia Exceria Pro G2 2TB|N5|2000|10000
+Samsung 870 EVO 250GB|S|250|550
+Western Digital Blue SN5100 1TB|N4|1000|5500
+Western Digital Green SN3000 500GB|N4|500|5500
+Lexar NM790 4TB|N4|4000|7000
+MSI Spatium 2TB|N5|2000|10000
+MSI Spatium 1TB|N5|1000|10000
+Kioxia Exceria Plus G3 1TB|N4|1000|5500
+Adata Legend 860 500GB|N4|500|5500
+Kioxia Exceria PRO 1TB|N4|1000|5500
+Kioxia Exceria Plus G4 2TB|N5|2000|10000
+Samsung 870 EVO 2TB|S|2000|550
+Lexar NQ100 256GB|S|256|550
+Hiksemi 256GB|S|256|550
+Colorful CN600 Pro 256GB|N3|256|3300
+MSI Spatium M470 1TB|N4|1000|5500
+MSI Spatium 480GB|S|480|550
+Samsung 9100 PRO 4TB|N5|4000|10000
+Lexar NS100 2TB|S|2000|550
+PNY CS900 500GB|S|500|550
+Kingston Renegade G5 2TB|N5|2000|10000
+Western Digital Blue SA510 1TB|S|1000|550
+Samsung 990 1TB|N4|1000|7000
+Lexar NQ100 512GB|S|512|550
+MLD M700 1TB|N4|1000|5500
+Kioxia Exceria G2 500GB|N3|500|3300
+MLD M500 1TB|N4|1000|5500
+Kingston KC600 256GB|S|256|550
+Kingston Renegade G5 1TB|N5|1000|10000
+Micron 2400 512GB|N4|512|5500
+Western Digital Black SN7100 1TB|N4|1000|7000
+Twinmos 256GB|S|256|550
+Colorful CN600 256GB|N3|256|3300
+Kingston KC3000 512GB|N4|512|7000
+Kioxia Exceria Plus G4 1TB|N5|1000|10000
+MSI Spatium M571 2TB|N5|2000|10000
+Samsung 990 Evo Plus 4TB|N5|4000|10000
+Lexar NM990 1TB|N5|1000|10000
+Lexar NM790 512GB|N4|512|7000
+MSI Spatium 240GB|S|240|550
+Hi-Level Elite 512GB|S|512|550
+SanDisk Plus 480GB|S|480|550
+Kingston KC600 512GB|S|512|550
+Hiksemi 1TB|S|1000|550
+SanDisk Optimus 5100 1TB|N4|1000|5500
+Kingston NV3 4TB|N4|4000|7000
+Kodak 512GB|N3|512|3300
+Hikvision C100 240GB|S|240|550
+Crucial E100 2TB|N4|2000|5500
+Kingston Renegade G5 4TB|N5|4000|10000
+Twinmos 512GB|S|512|550
+Kingston NV2 500GB|N4|500|5500
+Kingston Renegade 1TB|N4|1000|7000
+PNY CS900 250GB|S|250|550
+Patriot P220 256GB|S|256|550
+Kingston KC3000 4TB|N4|4000|7000
+Crucial BX500 1TB|S|1000|550
+Adata Legend 850 Lite 1TB|N4|1000|5500
+Western Digital Green 240GB|S|240|550
+Crucial BX500 2TB|S|2000|550
+Samsung 9100 PRO 8TB|N5|8000|10000
+Hiksemi 128GB|S|128|550
+Kioxia Exceria 4TB|N4|4000|5500
+MSI Spatium 960GB|S|960|550
+Apacer PANTHER 240GB|S|240|550
+Adata Legend 710 512GB|N3|512|3300
+MLD M300 500GB|N3|500|3300
+XPG Gammix S70 Blade 2TB|N4|2000|5500
+Hi-Level 256GB|N3|256|3300
+Hi-Level 512GB|N3|512|3300
+Samsung 990 Evo 1TB|N5|1000|10000
+Kodak 2TB|N3|2000|3300
+Turbox 512GB|S|512|550
+Hiksemi Silk 256GB|N3|256|3300
+Western Digital Green SN350 500GB|N3|500|3300
+Western Digital Green 1TB|S|1000|550
+Samsung 970 EVO Plus 2TB|N3|2000|3300
+Twinmos AlphaPro 1TB|N3|1000|3300
+Hi-Level Elite 1TB|S|1000|550
+MSI Spatium 500GB|N4|500|5500
+MLD M600 1TB|N4|1000|5500
+Corsair MP600 Core 4TB|N4|4000|7000
+Huawei Ekitstor Xtreme 200E 1TB|N4|1000|5500
+SanDisk Plus 240GB|S|240|550
+Goodram PX600 Lite 512GB|N4|512|5500
+Lexar NQ780 1TB|N4|1000|5500
+Hiksemi Silk 512GB|N3|512|3300
+Kingston A400 120GB|S|120|550
+Western Digital Green 480GB|S|480|550
+Western Digital Black SN7100 2TB|N4|2000|7000
+Lexar NM620 1TB|N3|1000|3300
+Western Digital Blue SN5000 500GB|N4|500|5500
+Twinmos AlphaPro 512GB|N3|512|3300
+Netac N930E 1TB|N3|1000|3300
+Biwin 256GB|S|256|550
+Verbatim Vi550 512GB|S|512|550
+Colorful CN600 512GB|N3|512|3300
+Twinmos 128GB|S|128|550
+Western Digital BLUE SN5000 4TB|N4|4000|5500
+Intenso Top 1TB|S|1000|550
+Kioxia Exceria G2 1TB|N3|1000|3300
+Intenso Top 256GB|S|256|550
+Western Digital Blue SA510 500GB|S|500|550
+MSI Spatium M571 4TB|N5|4000|10000
+Corsair MP600 Core XT 1TB|N4|1000|7000
+Intenso MI500 2TB|N4|2000|5500
+Colorful CN600 Pro 512GB|N3|512|3300
+Twinmos H2 Ultra Hyper 4TB|S|4000|550
+Lexar NQ100 2TB|S|2000|550
+Acer 240GB|S|240|550
+MLD M800 2TB|N5|2000|10000
+Acer 120GB|S|120|550
+KLEVV Cras C190G 1TB|N4|1000|5500
+Goodram CX400 512GB|S|512|550
+Corsair MP600 Core XT 2TB|N4|2000|7000
+Kodak 256GB|S|256|550
+SanDisk Plus 1TB|S|1000|550
+MLD M300 1TB|N3|1000|3300
+Twinmos Corex 1TB|N4|1000|5500
+Twinmos 1TB|N4|1000|5500
+MLD M600 2TB|N4|2000|5500
+Twinmos AlphaPro 256GB|N3|256|3300
+Micron 2450 256GB|N4|256|5500
+Colorful CN600 1TB|N3|1000|3300
+Apacer AS350X 256GB|S|256|550
+Lexar NQ790 512GB|N4|512|5500
+Izoly 256GB|S|256|550
+Hikvision 128GB|S|128|550
+Intenso Top 512GB|S|512|550
+XPG Spectrix S65G RGB 500GB|N4|500|5500
+Samsung 870 EVO 4TB|S|4000|550
+Apacer Panther AS350 256GB|S|256|550
+Crucial P310 2TB|N4|2000|7000
+Kingston Renegade 4TB|N4|4000|7000
+MSI Spatium M450 500GB|N4|500|5500
+Hi-Level 1TB|N3|1000|3300
+Patriot P320 512GB|N3|512|3300
+Kingston KC600 2TB|S|2000|550
+Izoly 512GB|S|512|550
+HP S650 480GB|S|480|550
+Kioxia Exceria PRO 2TB|N4|2000|5500
+Codegen 1TB|S|1000|550
+Western Digital Blue SN5100 4TB|N4|4000|5500
+Crucial E100 480GB|N4|480|5500
+Kioxia Exceria 1TB|N4|1000|5500
+Bory 128GB|S|128|550
+Hikvision C100 480GB|S|480|550
+Verbatim Vi550 1TB|S|1000|550
+Adata XPG SX8200 Pro 1TB|N3|1000|3300
+Western Digital Black SN850X 1TB|N4|1000|7000
+XPG Gammix S70 Blade 1TB|N4|1000|5500
+Kingston NV2 2TB|N4|2000|5500
+MLD M800 1TB|N5|1000|10000
+Dahua C800A 256GB|S|256|550
+HP S650 240GB|S|240|550
+Biwin 512GB|S|512|550
+Netac N930ES 512GB|N3|512|3300
+Kingston Renegade 2TB|N4|2000|7000
+Lexar NM800 Pro 512GB|N4|512|5500
+Netac 1TB|N3|1000|3300
+Goodram CX400 gen.2 512GB|S|512|550
+Afox 3D QLC 480GB|S|480|550
+Lexar NM1090 RGB 1TB|N5|1000|10000
+Samsung 870 QVO 1TB|S|1000|550
+Lexar NM710 1TB|N4|1000|5500
+Adata SU650 1TB|S|1000|550
+Samsung 980 250GB|N3|250|3300
+Western Digital Green SN350 1TB|N3|1000|3300
+Samsung 990 2TB|N4|2000|7000
+Patriot P410 500GB|N4|500|7000
+Intenso High 240GB|S|240|550
+XPG Mars 980 Blade 2TB|N5|2000|10000
+Adata Legend 900 Pro 1TB|N4|1000|7000
+Crucial T705 4TB|N5|4000|10000
+Goodram PX600 500GB|N4|500|5500
+Western Digital BLUE SN580 2TB|N4|2000|5500
+Goodram PX500 1TB|N3|1000|3300
+Samsung PM9A1 512GB|N4|512|5500
+Lenovo ThinkPad 1TB|N4|1000|5500
+Twinmos CoreX Pro 1TB|N5|1000|10000
+Kingston DC600M 960GB|S|960|550
+Samsung PM991A 256GB|N3|256|3300
+Lexar NM1090 PRO 1TB|N5|1000|10000
+Samsung 980 500GB|N3|500|3300
+Intenso Premium 1TB|N3|1000|3300
+Intenso MI500 1TB|N4|1000|5500
+Goodram 1TB|N3|1000|3300
+Bugatek 128GB|S|128|550
+Intenso High 480GB|S|480|550
+Adata SU650 2TB|S|2000|550
+Team T-Force Vulcan Z 256GB|S|256|550
+Goodram CX400 1TB|S|1000|550
+Game Master 120GB|S|120|550
+HP S650 120GB|S|120|550
+Netac NV7000 1TB|N3|1000|3300
+Corsair MP700 PRO 4TB|N5|4000|10000
+Dahua C800A 512GB|S|512|550
+Intenso MI500 500GB|N4|500|5500
+Hikvision C100 120GB|S|120|550
+Hiksemi 120GB|S|120|550
+Netac 512GB|S|512|550
+Intenso Top 2TB|S|2000|550
+MSI Spatium M470 500GB|N4|500|5500
+Goodram PX500 256GB|N3|256|3300
+Western Digital Green 500GB|S|500|550
+James Donkey JD480 480GB|S|480|550
+SanDisk Optimus GX Pro 850P 1TB|N4|1000|5500
+Bory 512GB|S|512|550
+Acer 256GB|S|256|550
+Lenovo ThinkPad 512GB|N4|512|5500
+Goodram CX400 256GB|S|256|550
+Adata SU650 480GB|S|480|550
+Micron 2400 1TB|N4|1000|5500
+Team MP33 Pro 1TB|N3|1000|3300
+HP EX900 500GB|N3|500|3300
+James Donkey JD240 240GB|S|240|550
+Crucial BX500 240GB|S|240|550
+Kingston DC600M 480GB|S|480|550
+Crucial MX500 250GB|S|250|550
+Kingston NV1 1TB|N3|1000|3300
+Adata Legend 900 Pro 2TB|N4|2000|7000
+Patriot VP400 V4 2TB|N4|2000|5500
+Western Digital Black SN850X 4TB|N4|4000|7000
+SanDisk Plus 2TB|N3|2000|3300
+Hikvision C100 960GB|S|960|550
+Crucial P3 Plus 3D Nand 4TB|N4|4000|5500
+Twinmos 2TB|N4|2000|5500
+Western Digital BLUE SN580 500GB|N4|500|5500
+Samsung PM893 960GB|S|960|550
+Colorful 128GB|S|128|550
+XPG Spectrix S65G RGB 1TB|N4|1000|5500
+Western Digital Blue SN5100 2TB|N4|2000|5500
+Hiksemi Future 1TB|N4|1000|5500
+Bory 256GB|S|256|550
+Hikvision 512GB|S|512|550
+Netac N600S 1TB|S|1000|550
+Lexar NM990 4TB|N5|4000|10000
+Patriot P410 2TB|N4|2000|7000
+Lexar NM1090 PRO 4TB|N5|4000|10000
+Western Digital Black SN8100 4TB|N5|4000|10000
+Goodram PX500 512GB|N3|512|3300
+Western Digital Black SN850P 1TB|N4|1000|7000
+Adata Legend 800 500GB|N4|500|5500
+Apacer Panther 480GB|S|480|550
+Patriot Viper VP4300 Lite 1TB|N4|1000|5500
+Apacer Panther AS350 128GB|S|128|550
+Acer 1TB|S|1000|550
+Kioxia BG6 1TB|N4|1000|5500
+Lexar NM1090 PRO 2TB|N5|2000|10000
+Hiksemi Rayo 2TB|N4|2000|5500
+Kingston KC600 1TB|S|1000|550
+Patriot Burst Elite 240GB|S|240|550
+PNY CS900 1TB|S|1000|550
+Samsung 870 EVO 8TB|S|8000|550
+Adata Legend 700 256GB|N3|256|3300
+PNY CS900 480GB|S|480|550
+Skhynix BC901 512GB|N4|512|5500
+Bory 1TB|N3|1000|3300
+Apacer 512GB|N3|512|3300
+Team T-Force G50 512GB|N4|512|5500
+Corsair MP600 Core 2TB|N4|2000|7000
+Goodram IRDM Pro 1TB|N5|1000|10000
+Western Digital Black SN850P 4TB|N4|4000|7000
+Adata SU650 512GB|S|512|550
+Goodram PX600 2TB|N4|2000|5500
+Crucial MX500 2TB|S|2000|550
+Transcend JetDrive 520 Macbook Air Kiti 960GB|S|960|550
+Western Digital Green SN350 480GB|N3|480|3300
+Western Digital Black SN850 500GB|N4|500|7000
+Adata Legend 860 2TB|N4|2000|5500
+Patriot P320 2TB|N3|2000|3300
+PNY CS2230 500GB|N3|500|3300
+Crucial T700 1TB|N5|1000|10000
+Transcend JetDrive 720 Apple Kit 240GB|S|240|550
+Seagate SkyHawk 4TB|H|4000|170
+Seagate SkyHawk 1TB|H|1000|170
+Seagate BarraCuda 500GB|H|500|200
+Western Digital Caviar Blue 1TB|H|1000|200
+Western Digital Blue 500GB|H|500|170
+Western Digital Purple 500GB|H|500|170
+Western Digital Red Plus 8TB|H|8000|170
+Western Digital Purple 3TB|H|3000|170
+Seagate Exos 7E10 4TB|H|4000|200
+Seagate SkyHawk AI 8TB|H|8000|200
+Seagate SkyHawk 2TB|H|2000|170
+Toshiba S300 Surveillance 6TB|H|6000|170
+Western Digital Red Plus 4TB|H|4000|170
+Seagate Exos 16TB|H|16000|200
+Toshiba MG10 22TB|H|22000|200
+Western Digital Purple 1TB|H|1000|170
+Western Digital Purple 6TB|H|6000|170
+Western Digital Purple 8TB|H|8000|170
+Western Digital Purple 4TB|H|4000|170
+Western Digital Purple 10TB|H|10000|200
+Seagate SkyHawk 6TB|H|6000|200
+Seagate Exos X20 20TB|H|20000|200
+Seagate Exos 7E10 8TB|H|8000|200
+Seagate SkyHawk 8TB|H|8000|170
+Seagate Exos X24 24TB|H|24000|200
+Toshiba MG10 10TB|H|10000|200
+Western Digital Purple 2TB|H|2000|170
+Seagate IronWolf 2TB|H|2000|170
+Seagate IronWolf 10TB|H|10000|200
+Seagate IronWolf Pro 8TB|H|8000|200
+Western Digital Caviar Blue 250GB|H|250|200
+Seagate IronWolf Nas 12TB|H|12000|200
+Seagate IronWolf Pro 4TB|H|4000|200
+Seagate Exos 7E10 10TB|H|10000|200
+Toshiba MG11 24TB|H|24000|200
+Seagate Exos 18TB|H|18000|200
+Seagate Enterprise 4TB|H|4000|200
+Seagate Exos M 30TB|H|30000|200
+Western Digital Red Plus 6TB|H|6000|170
+Samsung 320GB|H|320|200
+Toshiba N300 Pro 12TB|H|12000|200
+Western Digital Purple Pro 10TB|H|10000|200
+Toshiba N300 8TB|H|8000|200
+Seagate BarraCuda 2TB|H|2000|200
+Toshiba 1TB|H|1000|200
+Seagate IronWolf Pro 24TB|H|24000|200
+Seagate Exos M 28TB|H|28000|200
+Seagate IronWolf Pro 12TB|H|12000|200
+Seagate IronWolf 6TB|H|6000|170
+Western Digital Red Plus 2TB|H|2000|170
+`;
+window.D_PSU+=`
+MSI MAG A850GL Gen5 850W|850|A|Gold|3.0|1|3|1
+ASUS ROG Strix Gen5.1 1200W|1200|A|Standard|3.1|1|5|1
+MSI MAG A550BNL 550W|550|A|Standard|2|0|2|1
+MSI MAG A850GL White Gen5 850W|850|A|Gold|3.0|1|3|1
+FSP HYPER 80+ PRO H3-650|650|A|Standard|2|0|2|1
+ASUS TUF-GAMING-1000G|1000|A|Gold|2|0|4|1
+MSI PRO A850PL PCIE5 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+MSI MAG A650BNL 650W|650|A|Standard|2|0|2|1
+MSI MAG A650BNL White 650W|650|A|Standard|2|0|2|1
+Enermax Revolution III 850W|850|A|Standard|2|0|3|1
+ASUS Prime 750W|750|A|Standard|2|0|3|1
+Archon ARC-500|500|A|Standard|2|0|2|1
+High Power Performance FS Gen5.1 850W|850|A|Standard|3.1|1|3|1
+MSI MAG A650BN PCIE5 II Gen5.1 650W|650|A|Bronze|3.1|1|2|1
+Enermax Maxpro III EMP700W 700W|700|A|Standard|2|0|3|1
+ASUS Tuf Gaming 1200W|1200|A|Standard|2|0|5|1
+ASUS ROG Strix 1000P White Edition Gen5.1|1000|A|Platinum|3.1|1|4|1
+FSP Vita GM Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Enermax Platimax II 1200DF Gen5.1|1200|A|Standard|3.1|1|5|1
+Archon ARC-750|750|A|Standard|2|0|3|1
+High Power Performance FS Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+MSI MAG A600DN 600W|600|A|Standard|2|0|2|1
+MSI MAG A1250GL Gen5 1250W|1250|A|Gold|3.0|1|5|1
+Gigabyte GP-P750GM 750W|750|A|Standard|2|0|3|1
+MSI PRO A1000PL PCIE5 Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Lian Li SX850P Gen5.1 850W|850|S|Platinum|3.1|1|3|1
+Lian Li SX1200P Gen5.1 1200W|1200|S|Platinum|3.1|1|5|1
+FSP Vita GM Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Archon ARC-650|650|A|Standard|2|0|2|1
+Sharkoon Rebel P20 1000W|1000|A|Standard|2|0|4|1
+ASUS Prime Gen5.1 850W|850|A|Standard|3.1|1|3|1
+MSI MAG A1000GL Gen5 1000W|1000|A|Gold|3.0|1|4|1
+MSI MAG A850GLS Gen5.1 850W|850|A|Standard|3.1|1|3|1
+ASUS White 1000W|1000|A|Standard|2|0|4|1
+MSI Mag A500N-H 500W|500|A|Standard|2|0|2|1
+James Donkey JDP750 Gen5 750W|750|A|Standard|3.0|1|3|1
+ASUS PRIME-750B|750|A|Bronze|2|0|3|1
+NZXT C1000 Gold 1000W|1000|A|Gold|2|0|4|1
+Aerocool VX Plus 500W|500|A|Standard|2|0|2|1
+Sharkoon Rebel P20 850W|850|A|Standard|2|0|3|1
+Enermax Revolution III 1000W|1000|A|Standard|2|0|4|1
+ASUS ROG Thor Gen5.1 1200W|1200|A|Platinum|3.1|1|5|1
+Rampage Mate 750W|750|A|Standard|2|0|3|1
+Archon ARC-600|600|A|Standard|2|0|2|1
+MSI MAG PCIE5 1200W|1200|A|Standard|3.0|1|5|1
+Sharkoon Rebel P10 850W|850|A|Standard|2|0|3|1
+NZXT C850 Gold 850W|850|A|Gold|2|0|3|1
+ASUS ROG Loki SFX-L 1000W|1000|S|Standard|2|0|4|1
+XPG Pymcore SFX 750W|750|S|Standard|2|0|3|1
+Gigabyte PG5 Gen 5.1 650W|650|A|Standard|2|0|2|1
+FSP Vita BD Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Gametech GTP-1000|1000|A|Standard|2|0|4|1
+FSP Hydro K Pro HD2-750|750|A|Standard|2|0|3|1
+ASUS ROG Thor Gen5.1 1000W|1000|A|Platinum|3.1|1|4|1
+ASUS ROG Strix Equalizer Gen5.1 1200W|1200|A|Standard|3.1|1|5|1
+Endorfy Supremo FM6 EY7A011 Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Gameforce GF850 850W|850|A|Gold|2|0|3|1
+ASUS White Edition 750W|750|A|Standard|2|0|3|1
+FSP Vita BD Gen5.1 750W|750|A|Standard|3.1|1|3|1
+Gamepower GP-650|650|A|Standard|2|0|2|1
+Zalman Teramax II SE Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Green Rev3.1 600W|600|A|Standard|2|0|2|1
+Archon ARC-550|550|A|Standard|2|0|2|1
+Zalman GigaMax III Gen5.1 850W|850|A|Standard|3.1|1|3|1
+MSI MPG Gen5 850W|850|A|Standard|3.0|1|3|1
+Cooler Master MWE Gold V3 Gen5 850W|850|A|Gold|3.0|1|3|1
+Thermaltake TR2 ST 650W|650|A|Standard|2|0|2|1
+ASUS Black Edition Gen5.1 850W|850|A|Standard|3.1|1|3|1
+FSP Hydro K Pro HD2-850 Gen5|850|A|Standard|3.0|1|3|1
+Gigabyte Aorus Elite PG5 ICE Gen5.0 850W|850|A|Standard|3.0|1|3|1
+Endorfy Supremo FM6 EY7A012 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+MSI MAG A500DN 500W|500|A|Standard|2|0|2|1
+Gigabyte PG5 V2 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+NZXT C1200 Gold 1200W|1200|A|Gold|2|0|5|1
+Enermax Maxpro III EMP600W 600W|600|A|Standard|2|0|2|1
+Gigabyte GP-P650G 650W|650|A|Gold|2|0|2|1
+Lian Li SX1000P Gen5.1 1000W|1000|S|Platinum|3.1|1|4|1
+Gigabyte PG5 V2 Ice Gen 5.1 1000W|1000|A|Standard|2|0|4|1
+ASUS TUF-GAMING-650B|650|A|Bronze|2|0|2|1
+FSP Vita PM Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Corsair RM1200e Gen5.1 1200W|1200|A|Gold|3.1|1|5|1
+ASUS Gen5.1 750W|750|A|Standard|3.1|1|3|1
+MSI MAG A750GLS Gen5.1 750W|750|A|Standard|3.1|1|3|1
+Rampage RMP-750-80PB|750|A|Standard|2|0|3|1
+Inca IPS-750XN|750|A|Standard|2|0|3|1
+Lian Li SP1000P Gen5.1 1000W|1000|A|Platinum|3.1|1|4|1
+ASUS ROG Thor Platinum III Hatsune Miku Edition Gen5.1 1200W|1200|A|Platinum|3.1|1|5|1
+Zalman Decamax 600W|600|A|Standard|2|0|2|1
+James Donkey JDP850 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+James Donkey JDP1050 Gen5.1 1050W|1050|A|Standard|3.1|1|4|1
+Gigabyte PG5 V2 Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Inca IPS-850XN|850|A|Standard|2|0|3|1
+MSI A850GLS MLG Edition Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Green Rev3.1 500W|500|A|Standard|2|0|2|1
+Frisby FR-PS55F12B 550W|550|A|Bronze|2|0|2|1
+Archon ARC-850|850|A|Standard|2|0|3|1
+Zalman GigaMax III Gen5.1 750W|750|A|Standard|3.1|1|3|1
+Xigmatek Tauro M Plus EN8965 500W|500|A|Standard|2|0|2|1
+Zalman MegaMax 800W|800|A|Standard|2|0|3|1
+Lian Li Edge Gold V2 1000W|1000|A|Gold|2|0|4|1
+Power Boost FURY 750W|750|A|Standard|2|0|3|1
+MSI MAG Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Gigabyte PG5 V2 Ice Gen 5.1 750W|750|A|Standard|2|0|3|1
+High Power Performance Xtreme Gold Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+MSI MPG A1000GS Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+MSI MEG Ai1600T Gen5.1 1600W|1600|A|Platinum|3.1|1|6|1
+Platoon PL-9264 600W|600|A|Standard|2|0|2|1
+Archon ARC-700|700|A|Standard|2|0|3|1
+ASUS ROG Strix Equalizer Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Gigabyte PG5 V2 Gen5.1 750W|750|A|Standard|3.1|1|3|1
+Gamepower Gen5 1200W|1200|A|Standard|3.0|1|5|1
+Zalman Teramax II Gen5 1000W|1000|A|Standard|3.0|1|4|1
+Gameforce GF700 700W|700|A|Gold|2|0|3|1
+Gamepower AXG-850 Gen5|850|A|Standard|3.0|1|3|1
+Cougar CGR-BA-750|750|A|Standard|2|0|3|1
+Sharkoon Rebel P20 1200W|1200|A|Standard|2|0|5|1
+NZXT C750 Gold Core Gen5.1 750W|750|A|Gold|3.1|1|3|1
+ASUS ATS-850G|850|A|Gold|2|0|3|1
+ASUS Gen5 1000W|1000|A|Standard|3.0|1|4|1
+Lian Li SP750 V2 750W|750|S|Standard|2|0|3|1
+Gameforce GF600 600W|600|A|Gold|2|0|2|1
+NZXT C1000 White Gold Gen5 1000W|1000|A|Gold|3.0|1|4|1
+ASUS ROG Strix Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Thermaltake TR2 ST 750W|750|A|Standard|2|0|3|1
+Everest EPS-600A|600|A|Standard|2|0|2|1
+Bugatek BGPWR 600W|600|A|Standard|2|0|2|1
+Cooler Master Elite Gold Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+NZXT C1000 Gold Core Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+Gameforce GF550 550W|550|A|Gold|2|0|2|1
+Bugatek BGPWR 400W|400|A|Standard|2|0|1|1
+XPG Probe 700W|700|A|Standard|2|0|3|1
+Frisby FR-PS6580P 650W|650|A|Platinum|2|0|2|1
+Power Boost Glacier 650W|650|A|Standard|2|0|2|1
+Rampage RMP-500-80P|500|A|Platinum|2|0|2|1
+Lian Li Edge Gold Gen5.1 850W|850|A|Gold|3.1|1|3|1
+Archon ARC-800|800|A|Standard|2|0|3|1
+Rampage RMP-600-80P|600|A|Platinum|2|0|2|1
+ASUS ROG Loki SFX-L 850W|850|S|Standard|2|0|3|1
+Lian Li Edge Platinum V2 1350W|1350|A|Platinum|2|0|5|1
+Lian Li SP850 V2 850W|850|S|Standard|2|0|3|1
+Lian Li SP850P Gen5.1 850W|850|A|Platinum|3.1|1|3|1
+Power Boost Fury 650W|650|A|Standard|2|0|2|1
+FSP Hydro PTM Pro Gen5 1200W|1200|A|Standard|3.0|1|5|1
+Corsair RM1000e Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+MSI MPG Gen5.1 1300W|1300|A|Standard|3.1|1|5|1
+Antec CSK1000 Pro Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Gigabyte GP-P750BS 750W|750|A|Standard|2|0|3|1
+Thermaltake Toughpower GT Gen5.1 850W|850|A|Standard|3.1|1|3|1
+1St Player NGDP Gold Gen5.1 1200W|1200|A|Gold|3.1|1|5|1
+ASUS PRIME-650B|650|A|Bronze|2|0|2|1
+Seasonic G12 GM-850|850|A|Standard|2|0|3|1
+Raijintek Ampere Gen5 1000W|1000|A|Standard|3.0|1|4|1
+Zoko ZK600 600W|600|A|Standard|2|0|2|1
+Aerocool VX Plus 600W|600|A|Standard|2|0|2|1
+Gamepower GP-550|550|A|Standard|2|0|2|1
+ASUS ROG THOR 1000W|1000|A|Standard|2|0|4|1
+Gamepower GP-750|750|A|Standard|2|0|3|1
+Lian Li Edge Platinum V2 1200W|1200|A|Platinum|2|0|5|1
+Zoko ZK700 700W|700|A|Standard|2|0|3|1
+High Power Performance Xtreme Gold Gen5.1 1200W|1200|A|Gold|3.1|1|5|1
+ASUS ROG Thor Titanium III Gen5.1 1600W|1600|A|Titanium|3.1|1|6|1
+Everest EPS-1650|1650|A|Standard|2|0|6|1
+Zalman MegaMax V2 700W|700|A|Standard|2|0|3|1
+FSP Hydro G Pro Gen5 1200W|1200|A|Gold|3.0|1|5|1
+Rampage RAGE P15 1000W|1000|A|Standard|2|0|4|1
+Zalman Teramax II SE Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Frisby FR-PS8580P 850W|850|A|Platinum|2|0|3|1
+ASUS ROG-STRIX-750G-AURA|750|A|Gold|2|0|3|1
+Power Boost 400W|400|A|Standard|2|0|1|1
+Hadron HD412 500W|500|A|Standard|2|0|2|1
+Sharkoon Rebel P30 Gold 1300W|1300|A|Gold|2|0|5|1
+Power Boost 500W|500|A|Standard|2|0|2|1
+Cooler Master Elite Gold Gen5.1 850W|850|A|Gold|3.1|1|3|1
+Lian Li 1200W|1200|A|Standard|2|0|5|1
+Cougar CGR-GEX-850W|850|A|Standard|2|0|3|1
+Thermaltake Toughpower GT Gen5.1 750W|750|A|Standard|3.1|1|3|1
+Lian Li Edge EG1000 Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+ASUS TUF-GAMING-750G|750|A|Gold|2|0|3|1
+Zalman Teramax II Gen5 1200W|1200|A|Standard|3.0|1|5|1
+James Donkey JDP650 Gen5 650W|650|A|Standard|3.0|1|2|1
+ASUS ROG Strix Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Lian Li Edge Platinum V2 1000W|1000|A|Platinum|2|0|4|1
+ASUS ROG Thor Equalizer Gen5.1 1200W|1200|A|Platinum|3.1|1|5|1
+ASUS TUF-GAMING-650B-EVO|650|A|Bronze|2|0|2|1
+Platoon PL-9261 500W|500|A|Standard|2|0|2|1
+ASUS ROG THOR 1000P2 V2|1000|A|Standard|2|0|4|1
+Cougar CGR-GEX-1050W|1050|A|Standard|2|0|4|1
+Cooler Master V SFX Gold Gen5 850W|850|S|Gold|3.0|1|3|1
+Zalman ZM700-TXII 700W|700|A|Standard|2|0|3|1
+FSP Performance SP500-A 500W|500|S|Standard|2|0|2|1
+Sama G1000 Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+MSI MPG A850GF 850W|850|A|Gold|2|0|3|1
+Thermaltake Toughpower GT Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Rampage P750 750W|750|A|Standard|2|0|3|1
+Rampage RMP-650-80PB|650|A|Standard|2|0|2|1
+NZXT C850 White Gold Gen5 850W|850|A|Gold|3.0|1|3|1
+ASUS Gen5 1200W|1200|A|Standard|3.0|1|5|1
+High Power Element Revo Gen5.1 850W|850|A|Standard|3.1|1|3|1
+NZXT C1500 Platinum Gen5 1500W|1500|A|Platinum|3.0|1|6|1
+Power Boost Glacier 750W|750|A|Standard|2|0|3|1
+BitFenix BFG Gold 1200W|1200|A|Gold|2|0|5|1
+Performax PG-750B01|750|A|Standard|2|0|3|1
+FSP Hydro G Pro Gen5 1000W|1000|A|Gold|3.0|1|4|1
+Cooler Master Elite V3 600W|600|A|Standard|2|0|2|1
+Gigabyte GP-UD750GM 750W|750|A|Gold|2|0|3|1
+Lian Li 1000W|1000|A|Standard|2|0|4|1
+1St Player NGDP 3.1 Platinum Gen5.1 1000W|1000|A|Platinum|3.1|1|4|1
+Gigabyte GP-P850GM 850W|850|A|Standard|2|0|3|1
+Gigabyte PG5 AI Top Gen5 1600W|1600|A|Standard|3.0|1|6|1
+Corsair CV650 650W|650|A|Standard|2|0|2|1
+Hadron HD411 400W|400|A|Standard|2|0|1|1
+DeepCool PL650-D 650W|650|A|Standard|2|0|2|1
+Aerocool VX Plus 650W|650|A|Standard|2|0|2|1
+Lian Li Edge Gold V2 850W|850|A|Gold|2|0|3|1
+Sharkoon Rebel P20 750W|750|A|Standard|2|0|3|1
+MSI MAG A1000GL Gen5.1 1000W|1000|A|Gold|3.1|1|4|1
+1St Player NGDP 3.0 Platinum Gen5 1000W|1000|A|Platinum|3.0|1|4|1
+Seasonic G12 GM-650|650|A|Standard|2|0|2|1
+FSP Hydro GT Pro HGT-850 Gen5|850|A|Gold|3.0|1|3|1
+Power Boost Rage 750W|750|A|Standard|2|0|3|1
+Hiper PS-50 500W|500|A|Standard|2|0|2|1
+Frisby Foem 450W|450|A|Standard|2|0|1|1
+Gigabyte PG5 V2 Ice Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Power Boost Warrior 850W|850|A|Standard|2|0|3|1
+Rampage RGB-600|600|A|Standard|2|0|2|1
+Power Boost FURY 550W|550|A|Standard|2|0|2|1
+ASUS ROG Loki SFX-L 750W|750|S|Standard|2|0|3|1
+Sama P1000 Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Power Boost Brio 750W|750|A|Standard|2|0|3|1
+Zalman Watttera 1200W|1200|A|Standard|2|0|5|1
+1St Player NGDP 3.1 Platinum Gen5.1 1300W|1300|A|Platinum|3.1|1|5|1
+Thermaltake Toughpower GT Gen5.1 1200W|1200|A|Standard|3.1|1|5|1
+NZXT C1200 Gold Gen5 1200W|1200|A|Gold|3.0|1|5|1
+Green GP700B-HP-EVO 700W|700|A|Bronze|2|0|3|1
+Cooler Master Elite Nex White W700 700W|700|A|Standard|2|0|3|1
+Sama B850 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Versatile 600W|600|A|Standard|2|0|2|1
+Lian Li Edge Gold Gen5.1 1200W|1200|A|Gold|3.1|1|5|1
+Rampage P850 850W|850|A|Standard|2|0|3|1
+Rampage RGB-550|550|A|Standard|2|0|2|1
+Gameload ATX-P400 400W|400|A|Standard|2|0|1|1
+Gigabyte Aorus Elite PG5 Gen5 1000W|1000|A|Standard|3.0|1|4|1
+Inca IPS-650XN|650|A|Standard|2|0|2|1
+ASUS TUF Gaming Platinum Gen5.1 1000W|1000|A|Platinum|3.1|1|4|1
+ASUS ROG Strix Equalizer White Edition Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Zalman ZM650-GVII 650W|650|A|Standard|2|0|2|1
+Corsair AX1600i 1600W|1600|A|Standard|2|0|6|1
+Rampage RAGE P10 850W|850|A|Standard|2|0|3|1
+FSP Performance 500W|500|A|Standard|2|0|2|1
+Platoon PL-9259 400W|400|A|Standard|2|0|1|1
+Corsair CX750M 750W|750|A|Bronze|2|0|3|1
+Antec M 1300W|1300|A|Standard|2|0|5|1
+MSI MPG A850GS Gen5.1 850W|850|A|Gold|3.1|1|3|1
+FSP HYPER 80+ PRO H3-700|700|A|Standard|2|0|3|1
+Havit Gamenote 500W|500|A|Standard|2|0|2|1
+Thermaltake Toughpower PF3 1050W|1050|A|Standard|2|0|4|1
+Razer Katana 850W|850|A|Standard|2|0|3|1
+Sama G850 Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Sama P1200 Gen5.1 1200W|1200|A|Standard|3.1|1|5|1
+Gamdias HELIOS Gen5.1 1000W|1000|A|Standard|3.1|1|4|1
+Thermaltake TR2 S 750W|750|A|Standard|2|0|3|1
+FSP Performance SP400-A 400W|400|S|Standard|2|0|1|1
+ASUS ROG Thor Equalizer Gen5.1 1000W|1000|A|Platinum|3.1|1|4|1
+ASUS ROG Strix Equalizer Gen5.1 850W|850|A|Standard|3.1|1|3|1
+Razer Katana 1200W|1200|A|Standard|2|0|5|1
+DeepCool PN1200M Gen5.1 1200W|1200|A|Gold|3.1|1|5|1
+Cooler Master MWE Gold V2 Gen5.1 1050W|1050|A|Gold|3.1|1|4|1
+Corsair RM850x 850W|850|A|Gold|2|0|3|1
+Delta GPS-850LB|850|A|Standard|2|0|3|1
+Hiper PS-60 600W|600|A|Standard|2|0|2|1
+Gamdias HELIOS M2-750B|750|A|Bronze|2|0|3|1
+Power Boost PB550WB 550W|550|A|Standard|2|0|2|1
+Power Boost PB400LR 400W|400|A|Standard|2|0|1|1
+Rush RPS6510 650W|650|A|Standard|2|0|2|1
+High Power 700W|700|A|Standard|2|0|3|1
+Lian Li Edge EG0850 Gen5.1 850W|850|A|Gold|3.1|1|3|1
+Cooler Master G Gold V2 750W|750|A|Gold|2|0|3|1
+BitFenix BP-BPAB750ALNN-9R 750W|750|A|Standard|2|0|3|1
+Frisby FR-PS7580P 750W|750|A|Platinum|2|0|3|1
+Thermaltake Toughpower GF3 GEN 5 1650W|1650|A|Gold|2|0|6|1
+Cooler Master MWE V2 850W|850|A|Bronze|2|0|3|1
+Thermaltake Smart RGB 500W|500|A|Bronze|2|0|2|1
+Hadron HD424 650W|650|A|Standard|2|0|2|1
+Gamdias HELIOS P2-850G Gen5.1|850|A|Gold|3.1|1|3|1
+Power Boost PB600WB 600W|600|A|Standard|2|0|2|1
+ASUS ROG-STRIX-1000G|1000|A|Gold|2|0|4|1
+`;
+window.D_COOL+=`
+Arctic Liquid Freezer III Pro 360 ARGB|L|360|285|new|3|1|1
+Fazeon A2 120TRA|A|155|165|new|1|0|1
+Arctic Liquid Freezer III Pro 360 ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Assassin X 120 Refined SE ARGB Beyaz|A|155|165|new|1|1|1
+Strong M4-12X Pro|A|155|165|new|1|0|1
+Thermalright Frozen Magic 360 Digital ARGB V2 Beyaz|L|360|285|new|3|1|1
+Gametech Vision ARGB LCD 360 mm Beyaz|L|360|285|new|3|1|1
+Thermalright Peerless Assassin 140 Digital Siyah|A|158|220|new|2|1|1
+Thermalright Assassin Spirit 120 Plus V2|A|155|165|new|1|0|1
+ASUS ROG Ryuo IV SLC 360 ARGB|L|360|285|new|3|1|1
+FSP MP7-BA ARGB|A|155|165|new|1|1|1
+Next Gaming Nitro Cool NG-240C ARGB Beyaz|L|240|215|new|2|1|1
+Thermalright Frozen Magic 360 Digital ARGB Siyah|L|360|285|new|3|1|1
+AMD Wraith Prism RGB|A|155|165|new|1|1|1
+Thermalright Trofeo Vision 360 ARGB Siyah|L|360|285|new|3|1|1
+ASUS ROG STRIX LC III 360 ARGB White Edition|L|360|285|new|3|1|1
+MSI MAG COREFROZR AA13 White ARGB|A|155|165|new|1|1|1
+Corsair iCUE Link Titan 360 RX LCD|L|360|285|new|3|1|1
+ASUS ROG Ryuo IV SLC 360 ARGB 360 mm Beyaz|L|360|285|new|3|1|1
+Thermalright Burst Assassin 120 SE|A|155|165|new|1|0|1
+Next Gaming Nitro Cool NG-360C ARGB Siyah|L|360|285|new|3|1|1
+FSP MP7 ARGB|A|155|165|new|1|1|1
+FSP NC5|A|155|165|new|1|0|1
+NZXT Kraken Plus 240 RGB|L|240|215|new|2|1|1
+Thermalright Peerless Assassin 120 Beyaz|A|158|220|new|2|0|1
+Strong M2-PRO 9 cm|A|130|100|new|1|0|1
+Thermalright Phantom Spirit 120 Digital Evo|A|158|220|new|2|1|1
+Gametech Freezer HD 3.0|A|155|165|new|1|0|1
+FSP NC3|A|155|165|new|1|0|1
+Segotep BeAced 360 ARGB Siyah|L|360|285|new|3|1|1
+Thermalright Wonder Vision 360 UB ARGB Siyah|L|360|285|new|3|1|1
+Arctic Liquid Freezer III Pro 420 ARGB|L|420|320|new|3|1|1
+ASUS MAX Gaming LC 360 ARGB LCD White Edition|L|360|285|new|3|1|1
+Thermalright Peerless Assassin 120 Digital Siyah|A|158|220|new|2|1|1
+Zalman ZET5 White|A|155|165|new|1|0|1
+Cooler Master MasterLiquid ML240L V2|L|240|215|new|2|0|1
+Lian Li HydroShift II OLED Curved 360P28 360 mm Siyah|L|360|285|new|3|0|1
+Thermalright Aqua Elite 240 ARGB V3 Beyaz|L|240|215|new|2|1|1
+James Donkey Lugis JDC360 ARGB White|L|360|285|new|3|1|1
+MSI MPG CoreLiquid P13 360|L|360|285|new|3|0|1
+Zoko Ice Pro BP6 Siyah|A|155|165|new|1|0|1
+MSI MAG CoreLiquid A15 240|L|240|215|new|2|0|1
+ASUS Prime LC 360 ARGB LCD|L|360|285|new|3|1|1
+1St Player ThunderStorm TS1 ARGB 360 mm Beyaz|L|360|285|new|3|1|1
+Revenge Nitro Cold 200 RGB Infinite Panel 240|L|240|215|new|2|1|1
+Dark Freezer X123|A|155|165|new|1|0|1
+Lian Li HydroShift II OLED Curved 360TL 360 mm Siyah|L|360|285|new|3|0|1
+Arctic Liquid Freezer III Pro 420 ARGB Beyaz|L|420|320|new|3|1|1
+Ocypus Delta L36 ARGB V2 360 mm Beyaz|L|360|285|new|3|1|1
+FSP MP7 WA ARGB 120 mm Beyaz|A|155|165|new|1|1|1
+Thermalright Frozen Vision 360 v2 ARGB Beyaz|L|360|285|new|3|1|1
+MSI MAG CoreLiquid I240 White|L|240|215|new|2|0|1
+Revenge Nitro Cold RGB Infinite Panel 120|L|120|150|new|1|1|1
+Cooler Master V8 Ace 3DHP|A|155|165|new|1|0|1
+Revenge Hexcore 360 ARGB|L|360|285|new|3|1|1
+Thermalright Trofeo Vision 360 ARGB Beyaz|L|360|285|new|3|1|1
+ASUS Prime LC 240 ARGB|L|240|215|new|2|1|1
+Fazeon A3 120TRA RGB|A|155|165|new|1|1|1
+Enermax Liqmaxflo SR 360|L|360|285|new|3|0|1
+Scythe Magoroku|A|155|165|new|1|0|1
+Thermalright Phantom Spirit 120 Vision Snow|A|158|220|new|2|0|1
+MSI MAG CoreLiquid I240|L|240|215|new|2|0|1
+Xigmatek EN45929 LK 240 Digital|L|240|215|new|2|1|1
+Cooler Master MasterLiquid Core LCD ARGB 360|L|360|285|new|3|1|1
+Thermalright Frozen Magic 360 Digital ARGB V2 Siyah|L|360|285|new|3|1|1
+Intel E97379-003|A|155|165|new|1|0|1
+XPG Maestro Plus 42SA ARGB|A|155|165|new|1|1|1
+Cooler Master MasterLiquid Core Nex Digital ARGB 360|L|360|285|new|3|1|1
+AMD Wraith Stealth AM4|A|155|165|new|1|0|1
+MSI MAG Coreliquid P360|L|360|285|new|3|0|1
+Segotep FI4 ARGB|A|155|165|new|1|1|1
+Thermalright Frozen Warframe 360 SE ARGB Siyah|L|360|285|new|3|1|1
+Lian Li HydroShift II OLED Curved 360TL 360 mm Beyaz|L|360|285|new|3|0|1
+Thermalright Peerless Assassin 140 SE|A|158|220|new|2|0|1
+Thermalright Peerless Assassin 140 Digital Beyaz|A|158|220|new|2|1|1
+Thermalright Stream Vision 360 Siyah|L|360|285|new|3|0|1
+Arctic Liquid Freezer II 420 ARGB|L|420|320|new|3|1|1
+Snowman M200|A|155|165|new|1|0|1
+ASUS TUF Gaming LC III 360 ARGB|L|360|285|new|3|1|1
+James Donkey Lugis JDC240 ARGB Beyaz|L|240|215|new|2|1|1
+Enermax Liqmaxflo 360|L|360|285|new|3|0|1
+MSI Mag Coreliquid E240 White|L|240|215|new|2|0|1
+Endorfy Fortis 5 ARGB EY3A010|A|155|165|new|1|1|1
+Havit Gamenote F2002 Siyah 360|L|360|285|new|3|0|1
+MSI MAG COREFROZR AA13 Siyah ARGB|A|155|165|new|1|1|1
+Next Gaming Nitro Cool NG-360 ARGB Beyaz|L|360|285|new|3|1|1
+Revenge Nitro Cold 100 RGB Infinite Panel Beyaz 120|L|120|150|new|1|1|1
+ASUS Prime LC 360 ARGB White Edition|L|360|285|new|3|1|1
+Lian Li Galahad II Lite 360 ARGB Siyah|L|360|285|new|3|1|1
+Ocypus Delta A40 EX Digital ARGB Beyaz|A|155|165|new|1|1|1
+Zoko Ice Pro WP6 Beyaz|A|155|165|new|1|0|1
+Thermalright Peerless Assassin 90 SE Siyah|A|158|220|new|2|0|1
+Corsair iCUE H100X RGB ELITE 240|L|240|215|new|2|1|1
+MSI MEG Core Liquid S360|L|360|285|new|3|0|1
+Gigabyte Gaming 360 ARGB|L|360|285|new|3|1|1
+MSI MAG CoreLiquid 360R V2|L|360|285|new|3|0|1
+Next Gaming Nitro Cool NG-360C ARGB Beyaz|L|360|285|new|3|1|1
+1St Player Thunderstorm TS4 ARGB 240|L|240|215|new|2|1|1
+Enermax Liqmaxflo 420|L|420|320|new|3|0|1
+NZXT Kraken Plus 360 RGB Beyaz|L|360|285|new|3|1|1
+Dark Freezer W363 Pro 360|L|360|285|new|3|0|1
+Thermalright Royal Knight 120 SE White|A|158|220|new|2|0|1
+NZXT Kraken Elite RGB IPS LCD Beyaz 360|L|360|285|new|3|1|1
+Next Gaming Nitro Cool NG-240C ARGB Siyah|L|240|215|new|2|1|1
+Thermalright Royal Knight 120 Digital White|A|158|220|new|2|1|1
+Thermalright Peerless Assassin 140 Beyaz|A|158|220|new|2|0|1
+Thermalright Assassin X 90 SE ARGB|A|155|165|new|1|1|1
+ASUS ROG STRIX LC III 360 ARGB LCD|L|360|285|new|3|1|1
+XPG Maestro Plus 62DA ARGB|A|155|165|new|1|1|1
+Thermalright Peerless Assassin 120 Vision ARGB Siyah|A|158|220|new|2|1|1
+MSI MPG CoreLiquid P13 White 360|L|360|285|new|3|0|1
+Thermalright Assassin King 120 SE ARGB Beyaz|A|155|165|new|1|1|1
+MSI Mag Coreliquid E240|L|240|215|new|2|0|1
+Intel K69237|A|155|165|new|1|0|1
+Cooler Master V4 Alpha 3DHP|A|155|165|new|1|0|1
+Thermalright Peerless Assassin 120 Mini Beyaz|A|158|220|new|2|0|1
+Gamepower Skadi V2 360 ARGB|L|360|285|new|3|1|1
+Dark Freezer W247W 240|L|240|215|new|2|0|1
+Gameforce COPPER 2|A|155|165|new|1|0|1
+Ocypus Delta A62 ARGB|A|155|165|new|1|1|1
+Gamepower Glace TC6 ARGB|A|155|165|new|1|1|1
+MSI Mag CoreLiquid M360 ARGB|L|360|285|new|3|1|1
+Thermalright Frozen Warframe 360 SE ARGB White V2|L|360|285|new|3|1|1
+NZXT Kraken Core 360 RGB|L|360|285|new|3|1|1
+Gigabyte Gaming 360 Ice ARGB Beyaz|L|360|285|new|3|1|1
+Segotep Wind Clear T2|A|155|165|new|1|0|1
+AMD Wraith Stealth AM4 Ryzen Stok|A|155|165|new|1|0|1
+ASUS ROG Ryuo IV 360 ARGB 360 mm Beyaz|L|360|285|new|3|1|1
+Gamepower Skadi V2 240 ARGB|L|240|215|new|2|1|1
+Havit Gamenote F2001 Beyaz 240|L|240|215|new|2|0|1
+Thermalright Assassin Spirit 120 Evo Dark|A|155|165|new|1|0|1
+Thermalright Frozen Warframe 240 ARGB Siyah|L|240|215|new|2|1|1
+Zoko Ice Pro BP4|A|155|165|new|1|0|1
+1St Player Cryo CY12LD ARGB Beyaz|A|155|165|new|1|1|1
+Havit Gamenote F2002 Beyaz 360|L|360|285|new|3|0|1
+NZXT Kraken Elite RGB IPS LCD Beyaz 280|L|280|245|new|2|1|1
+Thermalright Assassin King 120 Mini V2|A|155|165|new|1|0|1
+Thermalright Frozen Warframe 240 Siyah|L|240|215|new|2|0|1
+ASUS ProArt LC 360|L|360|285|new|3|0|1
+Snt ARGB Beyaz 360|L|360|285|new|3|1|1
+Arctic Freezer 4U-OneX|A|155|165|new|1|0|1
+Snowman T6 Ultra 6|A|155|165|new|1|0|1
+Gametech Hydra AHD360B ARGB 360 mm Siyah|L|360|285|new|3|1|1
+Fazeon A5 120TRA RGB|A|155|165|new|1|1|1
+Thermalright Full|A|155|165|new|1|0|1
+Thermalright Frozen Horizon 360 v2 ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Peerless Assassin 90 SE|A|158|220|new|2|0|1
+Gamepower Skadi Round 240 ARGB|L|240|215|new|2|1|1
+Gamepower Skadi Square 240 ARGB|L|240|215|new|2|1|1
+ASUS Prime LC II 360 ARGB LCD White Edition|L|360|285|new|3|1|1
+Next Gaming NG Frost 600W ARGB|A|158|220|new|2|1|1
+MSI MAG CoreLiquid I360|L|360|285|new|3|0|1
+Enermax Liqmaxflo SR 240|L|240|215|new|2|0|1
+Gamepower Skadi Round 120 ARGB|L|120|150|new|1|1|1
+Next Gaming NG Frost 200 Siyah|A|158|220|new|2|0|1
+Green Notus 95-ARGB|A|155|165|new|1|1|1
+ASUS ROG Ryujin III 240 ARGB Beyaz|L|240|215|new|2|1|1
+Thermalright Frozen Horizon 360 Siyah ARGB|L|360|285|new|3|1|1
+Dark Freezer X96|A|155|165|new|1|0|1
+Thermalright Peerless Assassin 120 Vision Max ARGB Siyah|A|158|220|new|2|1|1
+Arctic Liquid Freezer III Pro 240 ARGB|L|240|215|new|2|1|1
+Frisby FCL-F1332C|A|155|165|new|1|0|1
+Frisby P4S|A|155|165|new|1|0|1
+Dark Freezer W362 ARGB 360|L|360|285|new|3|1|1
+Arctic Freezer 36 ARGB Duo Beyaz|A|158|220|new|2|1|1
+Thermalright Frozen Magic Scenic V2 Beyaz 360|L|360|285|new|3|0|1
+Corsair iCUE LINK H100i RGB AIO 240|L|240|215|new|2|1|1
+ASUS ROG Ryujin III 240 ARGB|L|240|215|new|2|1|1
+ASUS ROG Ryujin III 360 ARGB Extreme White Edition|L|360|285|new|3|1|1
+Nodar ND2605|A|155|165|new|1|0|1
+Nodar ND2606 RGB|A|155|165|new|1|1|1
+MSI CoreLiquid A17 MLG Edition 360|L|360|285|new|3|0|1
+Segotep BeAced 360 ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Assassin X 90 SE V2|A|155|165|new|1|0|1
+Arctic Freezer 36 ARGB Duo|A|158|220|new|2|1|1
+Lian Li Galahad II Trinity AIO Performance 360 mm Siyah|L|360|285|new|3|0|1
+Zoko Ice Pro WP4|A|155|165|new|1|0|1
+Ocypus Iota A62|A|155|165|new|1|0|1
+Arctic Liquid Freezer III 420 ARGB|L|420|320|new|3|1|1
+Thermalright Frozen Magic 240 ARGB|L|240|215|new|2|1|1
+Akasa Vegas Chroma RGB Fanli|A|155|165|new|1|1|1
+AMD Wraith Stealth Rev B AM4-AM5|A|155|165|new|1|0|1
+Cooler Master Hyper 212 3DHP|A|155|165|new|1|0|1
+Thermalright Frozen Edge 360 Beyaz|L|360|285|new|3|0|1
+Archon ARGB 240 mm Beyaz|L|240|215|new|2|1|1
+DeepCool LT520 ARGB 240|L|240|215|new|2|1|1
+Antec Vortex 240 ARGB|L|240|215|new|2|1|1
+Dark Freezer|A|155|165|new|1|0|1
+Thermalright Frozen Warframe Pro 360 ARGB Beyaz|L|360|285|new|3|1|1
+Gigabyte Aorus Waterforce X II 360 Ice ARGB|L|360|285|new|3|1|1
+Enermax Liqmaxflo 240|L|240|215|new|2|0|1
+ASUS ROG RYUO III 240 ARGB|L|240|215|new|2|1|1
+Thermalright Peerless Assassin 140 SE ARGB|A|158|220|new|2|1|1
+Cooler Master MasterLiquid Core Nex 360 ARGB Siyah|L|360|285|new|3|1|1
+NZXT T120 RGB|A|155|165|new|1|1|1
+ASUS Prime SLC II 360 ARGB LCD|L|360|285|new|3|1|1
+Dragos Frostbite V2 ARGB 360|L|360|285|new|3|1|1
+Thermalright Frozen Warframe 240 ARGB Beyaz|L|240|215|new|2|1|1
+Thermalright Frozen Edge 360 Siyah|L|360|285|new|3|0|1
+MSI Mag CoreLiquid M240 ARGB|L|240|215|new|2|1|1
+DeepCool AK700 Digital WH|A|155|165|new|1|1|1
+Dark DKCCA90|A|155|165|new|1|0|1
+Cooler Master MasterLiquid Core LCD ARGB Beyaz 360|L|360|285|new|3|1|1
+Frisby 240 ARGB Siyah|L|240|215|new|2|1|1
+FSP AE36-B 360|L|360|285|new|3|0|1
+Thermalright Frozen Infinity 240 Siyah|L|240|215|new|2|0|1
+Thermaltake TH360 V2 ARGB|L|360|285|new|3|1|1
+Thermalright Phantom Spirit 120 SE ARGB V2|A|158|220|new|2|1|1
+ASUS ROG STRIX LC III 240 ARGB White|L|240|215|new|2|1|1
+Dark LGA1700|A|155|165|new|1|0|1
+ASUS Prime SLC II 360 ARGB LCD White Edition|L|360|285|new|3|1|1
+Sharkoon S60 ARGB Siyah 360|L|360|285|new|3|1|1
+Sharkoon S60 ARGB Beyaz 360|L|360|285|new|3|1|1
+Thermalright Peerless Assassin 120 ARGB Beyaz|A|158|220|new|2|1|1
+ASUS ROG STRIX LC III 360|L|360|285|new|3|0|1
+Gameforce Copper 6|A|155|165|new|1|0|1
+Zalman ZET5 Black|A|155|165|new|1|0|1
+Dragos Frostbite V2 ARGB 360 mm Beyaz|L|360|285|new|3|1|1
+Thermalright Frozen Magic 360 Digital ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Peerless Vision 360 ARGB Beyaz|L|360|285|new|3|1|1
+Next Gaming NG Frost 400W ARGB|A|158|220|new|2|1|1
+Ocypus Delta A62 ARGB Beyaz|A|155|165|new|1|1|1
+Ocypus Iota A40 Dual Fan|A|158|220|new|2|0|1
+Gamepower Glace TC4 ARGB|A|155|165|new|1|1|1
+Thermalright Mjolnir Vision 360 ARGB Siyah|L|360|285|new|3|1|1
+Thermalright Frozen Magic 360 ARGB V2 Siyah|L|360|285|new|3|1|1
+Thermalright Assassin Spirit 120 EVO ARGB Beyaz|A|155|165|new|1|1|1
+MSI MAG CoreLiquid I360 White|L|360|285|new|3|0|1
+Revenge Nitro Cold 300 RGB Infinite Panel 360|L|360|285|new|3|1|1
+Thermalright Frozen Prism ARGB Beyaz 240|L|240|215|new|2|1|1
+Thermalright Mjolnir Vision 360 UB PRO ARGB Siyah|L|360|285|new|3|1|1
+Rampage Coolblade RM-C03|A|155|165|new|1|0|1
+Rampage Octagon C60|A|155|165|new|1|0|1
+Hadron HDX1515-2533|A|155|165|new|1|0|1
+James Donkey Lugis JDC120 ARGB|L|120|150|new|1|1|1
+Thermalright Frozen Warframe 240 SE ARGB Siyah|L|240|215|new|2|1|1
+Segotep BeVere 360 ARGB Siyah|L|360|285|new|3|1|1
+DeepCool LP360|L|360|285|new|3|0|1
+Xigmatek Apache Plus EN42296|A|155|165|new|1|0|1
+ASUS ROG STRIX LC II 240 ARGB|L|240|215|new|2|1|1
+Antec Skeleton 360 ARGB Siyah|L|360|285|new|3|1|1
+Cooler Master MasterLiquid Core Nex 240 ARGB Siyah|L|240|215|new|2|1|1
+Next Gaming NG Frost 400B ARGB|A|158|220|new|2|1|1
+Thermalright Frozen Horizon 240 Black ARGB Black V2|L|240|215|new|2|1|1
+Thermalright Mjolnir Vision 360 UB PRO ARGB Beyaz|L|360|285|new|3|1|1
+James Donkey Lugis JDC240 ARGB|L|240|215|new|2|1|1
+Corsair Nautilus 240 RS ARGB|L|240|215|new|2|1|1
+Rampage Octagon C70 ARGB Siyah|A|155|165|new|1|1|1
+Thermalright Frozen Warframe 420 ARGB Beyaz|L|420|320|new|3|1|1
+Revenge Nitro Cold 200 RGB Infinite Panel Beyaz 240|L|240|215|new|2|1|1
+Frisby FCL-F1318C|A|155|165|new|1|0|1
+Rampage Octagon C40 ARGB Beyaz|A|155|165|new|1|1|1
+1St Player Cryo CY12LD ARGB Siyah|A|155|165|new|1|1|1
+XPG Levante II 360 ARGB Beyaz|L|360|285|new|3|1|1
+Rampage Coolblade RM-C04|A|155|165|new|1|0|1
+Megalodon TR360 ARGB Siyah|L|360|285|new|3|1|1
+Gametech Hydra 240 Rainbow|L|240|215|new|2|0|1
+Lian Li Galahad II Lite 240 ARGB Siyah|L|240|215|new|2|1|1
+ASUS ProArt LC420|L|420|320|new|3|0|1
+Gamepower Skadi Elite LCD 240 ARGB|L|240|215|new|2|1|1
+Aerocool Cylon 4F ARGB Beyaz|A|155|165|new|1|1|1
+Antec Skeleton 360 ARGB Beyaz|L|360|285|new|3|1|1
+Antec Luna 360 ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Royal Knight 120 Digital Black|A|158|220|new|2|1|1
+NZXT Kraken Elite RGB 280|L|280|245|new|2|1|1
+Thermalright Frost Spirit 140|A|158|220|new|2|0|1
+Thermalright Frozen Magic 360 ARGB Beyaz|L|360|285|new|3|1|1
+Gamepower Nebula RGB|A|155|165|new|1|1|1
+Rampage ICED120-RGB|A|158|220|new|2|1|1
+Revenge Cold Frost 601 RGB|A|158|220|new|2|1|1
+1St Player ThunderStorm TS1 ARGB 240 mm Beyaz|L|240|215|new|2|1|1
+Nodar ND2604|A|155|165|new|1|0|1
+Ocypus Iota A40 Dual Fan Beyaz|A|158|220|new|2|0|1
+GameBooster Sight Pro 360B ARGB|L|360|285|new|3|1|1
+Thermalright Mjolnir Vision 360 ARGB Beyaz|L|360|285|new|3|1|1
+Thermalright Frozen Warframe 240 SE ARGB Beyaz|L|240|215|new|2|1|1
+Dragos FrostBite ARGB Siyah 360|L|360|285|new|3|1|1
+Corsair iCUE Link Titan 240 RX LCD|L|240|215|new|2|1|1
+ID-Cooling Frozn A610|A|155|165|new|1|0|1
+ASUS ROG STRIX LC III 240 ARGB|L|240|215|new|2|1|1
+Frisby FCL-F1314C|A|155|165|new|1|0|1
+Snowman M800|A|155|165|new|1|0|1
+Cooler Master MasterLiquid Core Nex Digital ARGB Beyaz 360|L|360|285|new|3|1|1
+Thermaltake UX400 ARGB Beyaz|A|155|165|new|1|1|1
+Gigabyte Gaming 240 Ice ARGB Beyaz|L|240|215|new|2|1|1
+1St Player Thunderstorm TS4 ARGB 240 mm Beyaz|L|240|215|new|2|1|1
+Thermalright Peerless Assassin 120 Digital Beyaz|A|158|220|new|2|1|1
+Segotep BeVere 240 ARGB Beyaz|L|240|215|new|2|1|1
+Thermalright Frozen Magic 240 ARGB Beyaz|L|240|215|new|2|1|1
+Dark AquaForce W360|L|360|285|new|3|0|1
+Dark Freezer X94RD|A|155|165|new|1|0|1
+Rampage Coolmax RM-C08|A|155|165|new|1|0|1
+Montech NX400 ARGB Siyah|A|155|165|new|1|1|1
+Scythe Mugen 6 ARGB Beyaz|A|155|165|new|1|1|1
+Gametech Freezer Pro HD120|A|158|220|new|2|0|1
+AMD Wraith Spire AM4|A|155|165|new|1|0|1
+Thermalright Peerless Vision 240 ARGB Siyah|L|240|215|new|2|1|1
+Thermalright Stream Vision 360 Beyaz|L|360|285|new|3|0|1
+Thermalright SI-100 ARGB Beyaz|A|155|165|new|1|1|1
+BitFenix Cube 240 ARGB|L|240|215|new|2|1|1
+Zalman CNPS14X|A|155|165|new|1|0|1
+ID-Cooling ARGB White|A|155|165|new|1|1|1
+Evercool CS HU-01|A|155|165|new|1|0|1
+Rampage Octagon C40 ARGB Siyah|A|155|165|new|1|1|1
+Noctua NH-D15 G2 Chromax.black|A|158|220|new|2|0|1
+XPG Levante II 240 ARGB Beyaz|L|240|215|new|2|1|1
+NZXT Kraken Elite RGB IPS LCD 240|L|240|215|new|2|1|1
+Game Master GM-95|A|155|165|new|1|0|1
+Thermalright Frozen Horizon 240 ARGB White V2|L|240|215|new|2|1|1
+ASUS ROG Ryuo IV 360 ARGB Hatsune Miku Edition|L|360|285|new|3|1|1
+Segotep FZ4i|A|155|165|new|1|0|1
+BitFenix Sakiel 240 Beyaz|L|240|215|new|2|0|1
+Frisby 240 ARGB Beyaz|L|240|215|new|2|1|1
+Segotep MU TH6 ARGB Siyah|A|155|165|new|1|1|1
+FSP AE36-W 360|L|360|285|new|3|0|1
+Thermalright Phantom Spirit 120|A|158|220|new|2|0|1
+Thermalright Frozen Edge 240 Beyaz|L|240|215|new|2|0|1
+Rampage Helios C13 ARGB 120|L|120|150|new|1|1|1
+Cooler Master MasterLiquid ML360L Beyaz ARGB|L|360|285|new|3|1|1
+Lian Li Galahad II Trinity AIO ARGB 360 mm Siyah|L|360|285|new|3|1|1
+Thermalright Assassin Spirit 120 EVO ARGB|A|155|165|new|1|1|1
+Sharkoon A60 RGB Beyaz|A|155|165|new|1|1|1
+Thermalright Peerless Vision 360 UB ARGB Siyah|L|360|285|new|3|1|1
+Thermaltake TH360 V3 ARGB|L|360|285|new|3|1|1
+NZXT Kraken Elite RGB IPS LCD 280|L|280|245|new|2|1|1
+Dark AquaForce W246 240|L|240|215|new|2|0|1
+Rampage RM-C01 COOL-FIX|A|155|165|new|1|0|1
+DarkFlash UV360 ARGB|L|360|285|new|3|1|1
+Antec Luna 360 ARGB Siyah|L|360|285|new|3|1|1
+Ocypus Iota A40|A|155|165|new|1|0|1
+Cooler Master MasterLiquid 360 Core II ARGB Beyaz|L|360|285|new|3|1|1
+Concord C-893|A|155|165|new|1|0|1
+Thermalright Peerless Assassin 120 Digital ARGB Beyaz|A|158|220|new|2|1|1
+Thermalright Hyper Vision 360 UB ARGB Siyah|L|360|285|new|3|1|1
+Corsair iCUE Link Titan 240 RX RGB|L|240|215|new|2|1|1
+Rampage Helios C2 Siyah 240|L|240|215|new|2|0|1
+Dark AquaForce W126 120|L|120|150|new|1|0|1
+Rampage Iceblade C4 Beyaz ARGB 120|L|120|150|new|1|1|1
+`;
+window.D_CASE+=`
+Antec NX416L|M|A|360|165|240,280,360|A|3|1|g
+ASUS ROG GR20 Edition 20|M|E|400|170|240,280,360|A|2|1|g
+Next Alpha Elite Siyah|M|A|360|165|240,280,360|A|3|1|g
+Revenge Nova RGB 3 Siyah|U|M|330|160|240,280|A|3|1|g
+MSI Mag Forge 120A Airflow B65 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|m
+Revenge Nova RGB 3 Beyaz|U|M|330|160|240,280|A|3|1|g
+Revenge Magic|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge M100A|U|M|330|160|240,280|A|3|1|g
+MSI MAG Pano 100R PZ Siyah|M|A|360|165|240,280,360|A|3|1|g
+ASUS A32 Plus Siyah|M|A|360|165|240,280,360|A|3|1|g
+Aerocool P300C|U|M|330|160|240,280|A|3|1|g
+Lian Li Vector V100R|M|E|400|170|240,280,360|A|3|1|g
+Fazeon F1 650 W (PSU dahil)|U|M|330|160|240,280|A|1|1|g
+MSI MAG Forge M120R Airflow|U|M|330|160|240,280|A|3|1|m
+Hawk Gaming HC710 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Bugatek Adagan|M|A|360|165|240,280,360|A|3|1|g
+NZXT H3 Flow Beyaz|U|M|330|160|240,280|A|1|1|m
+Antec CX700 Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Zoko Alpha|M|A|360|165|240,280,360|A|3|1|g
+Rampage Ares V2|M|A|360|165|240,280,360|A|2|1|g
+MSI MAG Pano 130R PZ|M|A|360|165|240,280,360|A|3|1|g
+Lian Li O11 Vision-M Siyah|U|M|330|160|240,280|A|0|1|g
+Next Alpha Elite|M|A|360|165|240,280,360|A|3|1|g
+Fazeon F17 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS Prime AP202 ARGB Siyah|U|M|330|160|240,280|A|0|1|g
+ASUS TUF Gaming GT502 Horizon|M|A|360|165|240,280,360|A|3|1|g
+Fazeon F1 F1M650BWM 650 W Beyaz (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+MSI MAG Forge M100R Beyaz|U|M|330|160|240,280|A|3|1|g
+Antec CX500M|U|M|330|160|240,280|A|3|1|g
+Rampage Nova V2 Siyah|M|A|360|165|240,280,360|A|2|1|g
+MSI MAG Forge 340R Airflow|M|A|360|165|240,280,360|A|3|1|m
+MSI MAG Pano 130R PZ Siyah|M|A|360|165|240,280,360|A|3|1|g
+Lian Li Vector V100R Siyah|M|E|400|170|240,280,360|A|0|1|g
+MSI MAG Pano 110R PZ|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge 330R Airflow|M|A|360|165|240,280,360|A|3|1|m
+ASUS A32 Plus Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Lian Li V100R Mini Siyah 750W 80+ Gold (PSU dahil)|U|M|330|160|240,280|A|2|1|g
+MSI MAG Pano 110R PZ Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Xigmatek Nebula|I|I|315|150|240|AS|0|1|g
+MSI MEG Prospect 700R|M|E|400|170|240,280,360|A|3|1|g
+ASUS TUF Gaming GT502 Horizon Siyah|M|A|360|165|240,280,360|A|3|1|g
+Aerocool D502A|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG FORGE 100M|M|A|360|165|240,280,360|A|3|1|g
+ASUS ROG Cronox Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Lian Li O11 Dynamic Evo RGB Beyaz|M|E|400|170|240,280,360|A|0|1|g
+NZXT H3 Flow Siyah|U|M|330|160|240,280|A|1|1|m
+Zoko Amiral DK431|M|E|400|170|240,280,360|A|3|1|g
+Hawk Gaming HC510 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+XPG Valor Mesh 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|m
+Gameforce Wmesh|M|A|360|165|240,280,360|A|3|1|m
+NZXT H2 Flow|I|I|315|150|240|AS|3|1|m
+Cooler Master Elite 600 Beyaz 850 W (PSU dahil)|M|A|360|165|240,280,360|A|1|1|g
+Fazeon F10 F10A650BBM 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS ProArt PA602|M|E|400|170|240,280,360|A|3|1|g
+Lian Li V100R Siyah 650W 80+ Gold (PSU dahil)|M|A|360|165|240,280,360|A|2|1|g
+Zoko Emperor Siyah|M|E|400|170|240,280,360|A|3|1|g
+Rampage Sealite Beyaz|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge 100R|M|A|360|165|240,280,360|A|3|1|g
+Rampage Sylon 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Thermalright Vision TL-M10 Siyah|U|M|330|160|240,280|A|0|1|g
+Next Gaming Orion Cube 3X Beyaz|U|M|330|160|240,280|A|3|1|g
+Lian Li Lancool 216RW Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Gamecase Tropicano RGB 4|M|A|360|165|240,280,360|A|4|1|g
+DeepCool CG540 Mesh 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|m
+Next Gaming Orion Cube 3X Siyah|U|M|330|160|240,280|A|3|1|g
+MSI Pano 130R MLG Edition|M|A|360|165|240,280,360|A|3|1|g
+Bugatek BGOFSK|U|M|330|160|240,280|A|0|1|g
+ASUS ROG Cronox Siyah|M|E|400|170|240,280,360|A|3|1|g
+Cooler Master Elite 600 Siyah|M|A|360|165|240,280,360|A|2|1|g
+ASUS ROG Hyperion GR701 Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Hyte Y70 Touch|M|E|400|170|240,280,360|A|2|1|g
+Lian Li O11 Dynamic Mini V2 Flow Siyah 850W 80+Gold (PSU dahil)|M|A|360|165|240,280,360|A|2|1|m
+Cooler Master Qube 540 Stardust Iron|M|E|400|170|240,280,360|A|0|1|g
+Antec AX67|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Pano 130R PZ Beyaz|M|A|360|165|240,280,360|A|3|1|g
+NZXT H6 Compact RGB Plus Siyah|M|A|360|165|240,280,360|A|1|1|g
+Rampage Ares V2 Beyaz|M|A|360|165|240,280,360|A|2|1|g
+ASUS ROG Cronox|M|E|400|170|240,280,360|A|3|1|g
+NZXT H5 Flow 2024|M|A|360|165|240,280,360|A|3|1|m
+MSI MAG Forge M100R|U|M|330|160|240,280|A|3|1|g
+NZXT H7 Flow 2024|M|E|400|170|240,280,360|A|3|1|m
+MSI MEG Maestro 700L PZ|M|E|400|170|240,280,360|A|0|1|g
+ASUS TUF Gaming GT301|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG FORGE 140A B65 650W 80+ Bronze Tempered Glass Auto RGB Siyah (PSU dahil)|M|A|360|165|240,280,360|A|2|1|g
+Aerocool CS-107 3 FRGB|I|I|315|150|240|AS|3|1|g
+Rampage Castle|M|A|360|165|240,280,360|A|3|1|g
+Lian Li O11 Vision-M Digital Beyaz|U|M|330|160|240,280|A|3|1|g
+ASUS TUF Gaming GT302|M|E|400|170|240,280,360|A|3|1|g
+ASUS TUF Gaming GT302 Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Lian Li V100R Siyah 1000W 80+Gold (PSU dahil)|M|A|360|165|240,280,360|A|2|1|g
+Havn HS 420 Doom The Dark Ages Limited Edition|M|E|400|170|240,280,360|A|0|1|g
+DeepCool CH260 Wood|U|M|330|160|240,280|A|0|1|w
+Frisby 300 W (PSU dahil)|I|I|315|150|240|AS|0|1|g
+Rampage Ares V2 Siyah|M|A|360|165|240,280,360|A|2|1|g
+Lian Li Dan Case A3 Siyah|U|M|330|160|240,280|A|0|1|g
+Cooler Master HAF II 500|M|E|400|170|240,280,360|A|0|1|g
+Next Gaming Alpha Neon Siyah|M|A|360|165|240,280,360|A|3|1|g
+Lian Li O11 Vision-M Digital Siyah|U|M|330|160|240,280|A|3|1|g
+Frisby FC-2715B 300 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+NZXT H6 Compact RGB Plus Beyaz|M|A|360|165|240,280,360|A|1|1|g
+Lian Li B4 Mesh Siyah|U|M|330|160|240,280|A|0|1|m
+Game Master GM-X1 Siyah|U|M|330|160|240,280|A|1|1|g
+Lian Li Lancool 217 Siyah|M|E|400|170|240,280,360|A|0|1|g
+ASUS A21 Plus Siyah|U|M|330|160|240,280|A|3|1|g
+Lian Li Lancool 207RW Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Next Gaming Orion Cube 5X Beyaz|U|M|330|160|240,280|A|5|1|g
+Hyte Y70 Beyaz|M|E|400|170|240,280,360|A|0|1|g
+Zeiron Montreai 4 Mesh|M|A|360|165|240,280,360|A|4|1|m
+Lian Li Lancool 217 INF Beyaz|M|E|400|170|240,280,360|A|0|1|g
+Gigabyte C500 Panoramic Stealth Ice ST Beyaz|M|A|360|165|240,280,360|A|3|1|g
+SilverStone Retro Inspired HTPC|M|A|360|165|240,280,360|A|2|1|g
+Antec C8 Wood|M|E|400|170|240,280,360|A|0|1|w
+ASUS TUF Gaming GT502 Horizon Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Power Boost Rainbow 600 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Antec CX500M Beyaz|U|M|330|160|240,280|A|3|1|g
+XPG Invader X BTF INVADERXBTFMT-BKCWW|M|A|360|165|240,280,360|A|3|1|g
+Lian Li Vector V100 Mini|U|M|330|160|240,280|A|0|1|g
+Bugatek BGYRGB|U|M|330|160|240,280|A|0|1|g
+Zoko Smile Siyah|M|A|360|165|240,280,360|A|3|1|g
+ASUS A21 Plus|U|M|330|160|240,280|A|3|1|g
+Gigabyte GB-C201P Panoramic Siyah|U|M|330|160|240,280|A|3|1|g
+Corsair Frame 4000D RS|M|E|400|170|240,280,360|A|3|1|m
+Corsair 480T RGB Airflow|M|E|400|170|240,280,360|A|3|1|m
+NZXT H5 Flow 2024 Siyah|M|E|400|170|240,280,360|A|1|1|m
+Izoly U200 Siyah 300 W (PSU dahil)|U|M|330|160|240,280|A|2|1|g
+Gametech Vision V2 LCD Ekran Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Thermalright Vision TL-M10 Beyaz|U|M|330|160|240,280|A|0|1|g
+Havn HS 420 VGPU Beyaz|M|E|400|170|240,280,360|A|0|1|g
+Next Gaming Orion Neon Beyaz|U|M|330|160|240,280|A|3|1|g
+ASUS Prime AP303 Temperli Beyaz|M|A|360|165|240,280,360|A|3|1|g
+ASUS A21 Beyaz|U|M|330|160|240,280|A|0|1|g
+Lian Li Vector V150 INF|U|M|330|160|240,280|A|0|1|g
+Rampage Nova V2 Beyaz|M|A|360|165|240,280,360|A|2|1|g
+Next Gaming Alpha Neon Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Lian Li O11 Dynamic Mini V2 Beyaz|M|A|360|165|240,280,360|A|0|1|g
+Dragos Ocean Curved Pro V2 Beyaz 750 W (PSU dahil)|M|E|400|170|240,280,360|A|2|1|g
+Xaser MG3158 RGB|M|A|360|165|240,280,360|A|2|1|g
+MSI PAG PANO M110A|U|M|330|160|240,280|A|3|1|g
+NZXT H7 Flow 2024 Beyaz|M|E|400|170|240,280,360|A|1|1|m
+Cooler Master Elite 600 Siyah 850 W (PSU dahil)|M|A|360|165|240,280,360|A|1|1|g
+Next Gaming Orion Cube 5X Siyah|U|M|330|160|240,280|A|5|1|g
+Lian Li Lancool 207RX Siyah|M|A|360|165|240,280,360|A|3|1|g
+SilverStone Sugo Series SG13|I|I|315|150|240|AS|2|1|g
+Zoko Smile|M|A|360|165|240,280,360|A|3|1|g
+ASUS GX601S ROG Strix Helios II Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Gametech Prime V2 Siyah|M|A|360|165|240,280,360|A|2|1|g
+Next Gaming Orion Cube 3X|U|M|330|160|240,280|A|3|1|g
+Cooler Master Cosmos Alpha|M|E|400|170|240,280,360|A|0|1|g
+GameBooster Siyah|M|A|360|165|240,280,360|A|3|1|g
+Antec CX700|M|A|360|165|240,280,360|A|3|1|g
+Rampage Mega V1 Siyah 850 W (PSU dahil)|M|A|360|165|240,280,360|A|1|1|g
+Lian Li Dan Case A3 Beyaz-Ahşap|U|M|330|160|240,280|A|0|1|w
+Bugatek AY-BUKE|U|M|330|160|240,280|A|0|1|g
+XPG Valor Air Nano VALORAIRNANOMAA|U|M|330|160|240,280|A|3|1|m
+ASUS GX601S ROG Strix Helios II Siyah|M|E|400|170|240,280,360|A|3|1|g
+Lian Li B4 Mesh Beyaz|U|M|330|160|240,280|A|0|1|m
+Next Gaming Alpha Neon 750 W Beyaz (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Next Gaming Alpha Neon|M|A|360|165|240,280,360|A|3|1|g
+Antec C5 Siyah|M|A|360|165|240,280,360|A|5|1|g
+DeepCool CG530 4F|M|A|360|165|240,280,360|A|3|1|g
+Cooler Master MasterBox TD500 V2 Siyah|M|E|400|170|240,280,360|A|0|1|g
+Vento VG15FE|M|A|360|165|240,280,360|A|3|1|g
+Corsair Frame 4000D RS Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Fazeon F15 F15A750BBQ 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Everest X-RACER PEAK RGB 4 600 W (PSU dahil)|M|A|360|165|240,280,360|A|4|1|g
+ASUS TUF Gaming GT502 Siyah|M|A|360|165|240,280,360|A|0|1|g
+Lian Li O11 Dynamic Flow Mini V2 Siyah 650W 80+ Gold (PSU dahil)|M|A|360|165|240,280,360|A|2|1|m
+Next Gaming Orion Elite 4X Beyaz|U|M|330|160|240,280|A|4|1|g
+Cooler Master Ncore 100 Max Gri 850 W (PSU dahil)|I|I|315|150|240|AS|0|1|g
+Next Alpha Elite Beyaz|M|A|360|165|240,280,360|A|3|1|g
+ASUS ProArt PA602 Walnut Wood Edition Temperli|M|E|400|170|240,280,360|A|3|1|w
+Fazeon F3 F3A750BBQ Siyah 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS ProArt PA401 Wood Edition Metal|M|A|360|165|240,280,360|A|3|1|w
+MSI Mag Forge 320R Airflow Beyaz|M|A|360|165|240,280,360|A|3|1|m
+NZXT H6 Compact RGB Plus|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge M100R Siyah|U|M|330|160|240,280|A|3|1|g
+GameBooster GB-T005M|M|A|360|165|240,280,360|A|3|1|g
+NZXT H7 Flow 2022|M|A|360|165|240,280,360|A|3|1|m
+Thermaltake Level 10 GT VN10001W2N LED|M|E|400|170|240,280,360|A|3|1|g
+GameBooster Rainbow Beyaz 600 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+ASUS Prime AP303 Temperli Siyah|M|A|360|165|240,280,360|A|3|1|g
+Gameforce Rainy ARGB 4|M|E|400|170|240,280,360|A|4|1|g
+Game Master F-7 Lite Siyah|M|A|360|165|240,280,360|A|3|1|g
+Power Boost Rainbow 500 W Beyaz (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+ASUS ProArt PA401 Wood Edition Mesh|M|A|360|165|240,280,360|A|3|1|m
+Frisby FC-2750B 350 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Next Gaming Orion Elite 4X Siyah|U|M|330|160|240,280|A|4|1|g
+Next Gaming Orion Cube XL 6X 750 W Beyaz (PSU dahil)|U|M|330|160|240,280|A|6|1|g
+ASUS Prime AP303 Temperli|M|A|360|165|240,280,360|A|3|1|g
+Fazeon F1 F1M650BBM 650 W Siyah (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+NZXT H9 Flow RGB Large|M|E|400|170|240,280,360|A|3|1|m
+Fazeon F4 F4E650BBM 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+BitFenix Portal Beyaz|I|I|315|150|240|AS|3|1|g
+XPG Valor Air Nano VALORAIRNANOMAA-WHCWW Beyaz|U|M|330|160|240,280|A|3|1|m
+Next Gaming Orion Cube XL 6X Siyah|U|M|330|160|240,280|A|6|1|g
+Fazeon F7 F7A650BBM 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Enermax K1A AIR Mesh Temperli Cam USB 3.2 EB750-C 750W 80+ Bronze Mid Tower (PSU dahil)|M|A|360|165|240,280,360|A|2|1|m
+ASUS Prime AP202 Siyah|U|M|330|160|240,280|A|3|1|g
+Gameforce Bree ARGB 9|M|E|400|170|240,280,360|A|9|1|g
+Rampage Plaid V1|M|A|360|165|240,280,360|A|1|1|g
+Power Boost VK-1651 500 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Antec C5 Beyaz|M|A|360|165|240,280,360|A|5|1|g
+Cooler Master Elite 600|M|A|360|165|240,280,360|A|3|1|g
+Zoko Amiral DK431 Siyah|M|E|400|170|240,280,360|A|3|1|g
+Lian Li Dan Case A3 Beyaz|U|M|330|160|240,280|A|0|1|g
+Lian Li O11 Dynamic Evo XL Siyah|M|E|400|170|240,280,360|A|0|1|g
+Vento VG4202FL 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+XPG Valor Mesh Nano|U|M|330|160|240,280|A|3|1|m
+Zoko Smile Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Game Master GM-X1|U|M|330|160|240,280|A|1|1|g
+Cooler Master Elite 600 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Havit CF925 Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Antec FLUX PRO Beyaz|M|E|400|170|240,280,360|A|3|1|g
+MSI Mag Forge 320R Airflow Siyah|M|A|360|165|240,280,360|A|3|1|m
+Zoko Emperor|M|E|400|170|240,280,360|A|3|1|g
+Rampage Nova Beyaz LCD Ekran|M|A|360|165|240,280,360|A|3|1|g
+Antec AX65|M|A|360|165|240,280,360|A|3|1|g
+Havn HS 420 VGPU Siyah|M|E|400|170|240,280,360|A|0|1|g
+NZXT H9 Flow Large Beyaz|M|E|400|170|240,280,360|A|1|1|m
+Corsair iCUE 5000X|M|E|400|170|240,280,360|A|3|1|m
+ASUS ProArt PA602 Wood Edition Metal|M|E|400|170|240,280,360|A|3|1|w
+GameBooster Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Power Boost Rainbow 500 W Siyah (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Rampage Lyron|M|A|360|165|240,280,360|A|3|1|g
+BitFenix Grafi FRGB|M|A|360|165|240,280,360|A|3|1|g
+ASUS ProArt PA602 Wood Edition Temperli|M|E|400|170|240,280,360|A|3|1|w
+Hyte Y70 Siyah-Beyaz|M|E|400|170|240,280,360|A|0|1|g
+Deep Cool MATREXX 30|U|M|330|160|240,280|A|3|1|g
+Vento VG10F 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS Prime AP304 Siyah|U|M|330|160|240,280|A|3|1|g
+Gametech Vision V2 LCD Ekran|M|A|360|165|240,280,360|A|3|1|g
+Hyte Revolt 3 Siyah|I|I|315|150|240|AS|0|1|g
+MSI Velox 300R Airflow PZ Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Next Gaming Orion Elite 4X|U|M|330|160|240,280|A|4|1|g
+Thermaltake The Tower 600|M|A|360|165|240,280,360|A|3|1|g
+Cougar MX220 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+NZXT H9 Elite Beyaz|M|A|360|165|240,280,360|A|1|1|g
+Rampage Nova V2|M|A|360|165|240,280,360|A|2|1|g
+Ocypus Iota C70 Curve Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Havn BF 360 Flow Siyah|M|E|400|170|240,280,360|A|3|1|m
+Frisby FC-9370G 600 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Gamepower Warcry Pulse ARGB 4|M|A|360|165|240,280,360|A|4|1|g
+MSI MPG Gungnir 300R Airflow Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Cooler Master MasterFrame 400 Mesh Gümüş|U|M|330|160|240,280|A|0|1|m
+Antec CX705|M|A|360|165|240,280,360|A|3|1|g
+ASUS A32 Plus|M|A|360|165|240,280,360|A|3|1|g
+Gametech Vision V2 LCD Ekran Siyah|M|A|360|165|240,280,360|A|3|1|g
+Rampage Sealite|M|A|360|165|240,280,360|A|3|1|g
+Fazeon F25 A850B 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+XPG Invader X Mini|M|A|360|165|240,280,360|A|3|1|g
+GameBooster E8501B 850 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+Thermaltake View 380XL Siyah|M|A|360|165|240,280,360|A|0|1|g
+MSI MAG Forge 321R Airflow|M|A|360|165|240,280,360|A|3|1|m
+Gigabyte Panoramic Ice Beyaz|U|M|330|160|240,280|A|3|1|g
+Gametech Prime V2|M|A|360|165|240,280,360|A|2|1|g
+BitFenix C20 FRGB 600 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge M120A Airflow 650 W (PSU dahil)|U|M|330|160|240,280|A|3|1|m
+Cooler Master MasterBox 600 Siyah|M|E|400|170|240,280,360|A|0|1|g
+Gametech Prime V2 Beyaz|M|A|360|165|240,280,360|A|2|1|g
+Game Master F-7 Edge Siyah|M|A|360|165|240,280,360|A|3|1|g
+Zoko Tank Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Gigabyte C500 Panoramic Stealth|M|A|360|165|240,280,360|A|3|1|g
+ASUS Prime AP201 Temperli|U|M|330|160|240,280|A|3|1|g
+Next Gaming Sirius Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Phanteks Eclipse P200A Performance|I|I|315|150|240|AS|2|1|g
+Phanteks XT V5 DRGB|M|A|360|165|240,280,360|A|3|1|g
+Antec C5|M|A|360|165|240,280,360|A|5|1|g
+Fazeon F17 F17A750BWQ Beyaz 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS TUF Gaming GT501 Siyah|M|E|400|170|240,280,360|A|3|1|g
+Compusa Element SSD FC-EM02A|M|A|360|165|240,280,360|A|2|1|g
+Cooler Master MasterBox MB320L|U|M|330|160|240,280|A|2|1|g
+Zoko Queen Special Edition|M|A|360|165|240,280,360|A|3|1|g
+Gigabyte C201 Panoramic|U|M|330|160|240,280|A|3|1|g
+ASUS ProArt PA401 Wood Edition Temperli|M|A|360|165|240,280,360|A|3|1|w
+ASUS A21 Plus Beyaz|U|M|330|160|240,280|A|3|1|g
+ASUS TUF Gaming GT502 Plus Beyaz|M|A|360|165|240,280,360|A|3|1|g
+VENTO FSP VG4302FA 1000W Gen5 ATX3.1 80+ Gold 4x120mm ARGB Fan Temperli Cam USB 3.0 Mesh (PSU dahil)|M|A|360|165|240,280,360|A|2|1|m
+MSI MAG Shield M301 LED|U|M|330|160|240,280|A|3|1|g
+XPG Invader X Mini INVADERXMINIMT-BKCWW Siyah|M|A|360|165|240,280,360|A|3|1|g
+Power Boost PB-M5001 Rainbow 500 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+ASUS Prime AP202 ARGB|U|M|330|160|240,280|A|0|1|g
+Next Gaming Orion Cube 5X|U|M|330|160|240,280|A|5|1|g
+Dragos Ocean Curved Pro V2 Siyah 750 W (PSU dahil)|M|E|400|170|240,280,360|A|2|1|g
+Hyte Y60 3|M|E|400|170|240,280,360|A|3|1|g
+Rampage Voyager Siyah 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Thermaltake Vision 330 CR|M|A|360|165|240,280,360|A|0|1|g
+Rampage Lumid 750 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Antec CX60M Beyaz|U|M|330|160|240,280|A|3|1|g
+Game Master F-7 Edge Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Gameforce Cold 6|M|A|360|165|240,280,360|A|6|1|g
+NZXT H9 Flow RGB Plus Large Beyaz|M|E|400|170|240,280,360|A|1|1|m
+Green Striker|M|A|360|165|240,280,360|A|3|1|g
+Thermaltake View 51|M|E|400|170|240,280,360|A|3|1|g
+NZXT H5 Flow 2024 Beyaz|M|E|400|170|240,280,360|A|1|1|m
+ASUS TUF Gaming GT502 Plus Siyah|M|A|360|165|240,280,360|A|3|1|g
+XPG Invader X Mini 5xARGB Fan Siyah 850W 80+Gold (PSU dahil)|M|A|360|165|240,280,360|A|2|1|g
+Lian Li B4 Mesh|U|M|330|160|240,280|A|3|1|m
+Aerstone Trion 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Rush RCA818 Trio|M|A|360|165|240,280,360|A|2|1|g
+Hyte X50 Pembe|M|A|360|165|240,280,360|A|0|1|g
+ASUS A23 Plus Beyaz|U|M|330|160|240,280|A|3|1|g
+Fazeon F9 F9E650 650 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+DeepCool CG530 4F WH Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Power Boost VK-B001S 300 W (PSU dahil)|M|A|360|165|240,280,360|A|0|1|g
+Game Master Wjcoolman Robin2 Beyaz|M|A|360|165|240,280,360|A|2|1|g
+ASUS Prime AP201 Mesh Beyaz|U|M|330|160|240,280|A|3|1|m
+FSP M220-BA|M|A|360|165|240,280,360|A|3|1|g
+Hyte Revolt 3 Beyaz|I|I|315|150|240|AS|0|1|g
+Corsair Frame 4000D LCD RS Siyah|M|E|400|170|240,280,360|A|3|1|m
+Corsair Air 5400 RS-R Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Corsair Air 5400 RS-R Siyah|M|E|400|170|240,280,360|A|3|1|m
+ASUS Prime AP202 ARGB Beyaz|U|M|330|160|240,280|A|0|1|g
+Cooler Master HAF 700 EVO|M|E|400|170|240,280,360|A|3|1|g
+ASUS Prime AP201 Mesh|U|M|330|160|240,280|A|3|1|m
+Zoko King|M|A|360|165|240,280,360|A|3|1|g
+Corsair iCUE LINK 6500X RGB Beyaz|M|E|400|170|240,280,360|A|3|1|m
+MSI MPG Velox 100R Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Segotep U502 Siyah 550W 80+ Midi Tower (PSU dahil)|U|M|330|160|240,280|A|2|1|g
+Everest Bumpy|M|A|360|165|240,280,360|A|3|1|g
+MSI Velox 300R Airflow PZ|M|E|400|170|240,280,360|A|3|1|m
+Zalman T8|M|A|360|165|240,280,360|A|8|1|g
+Zoko Queen Special Edition Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Gametech Vision LCD Ekran Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Antec AX1000|M|E|400|170|240,280,360|A|3|1|g
+Corsair Frame 4000D LCD RS Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Corsair Air 5400 RS-R|M|E|400|170|240,280,360|A|3|1|m
+Lian Li Dan Case A3 Glass Edition Beyaz|U|M|330|160|240,280|A|0|1|g
+ASUS A23 Plus Siyah|U|M|330|160|240,280|A|3|1|g
+Vento VG4200S|M|E|400|170|240,280,360|A|3|1|g
+Vento VG4200S 750 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+Power Boost VK-A002S 250 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Antec Striker|I|I|315|150|240|AS|0|1|g
+Phanteks XT View D- Siyah|M|E|400|170|240,280,360|A|3|1|g
+Rampage Voyager Beyaz 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Lian Li Lancool III Siyah|M|E|400|170|240,280,360|A|3|1|g
+1St Player RT6|U|M|330|160|240,280|A|6|1|g
+Zoko King Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Next Gaming Orion Neon|U|M|330|160|240,280|A|3|1|g
+Vento VG4206FSA|M|E|400|170|240,280,360|A|3|1|g
+Revenge Terranova|U|M|330|160|240,280|A|3|1|g
+Gameforce Cold 4|M|A|360|165|240,280,360|A|4|1|g
+Power Boost Eclipse PB-A100B Siyah|M|A|360|165|240,280,360|A|3|1|g
+Corsair 480T RGB Airflow 750 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|m
+Lian Li SUP01W Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Game Master Beyaz 4|U|M|330|160|240,280|A|4|1|g
+Power Boost|M|A|360|165|240,280,360|A|3|1|g
+ASUS Prime AP304 Beyaz|U|M|330|160|240,280|A|3|1|g
+DeepCool CG330 3F|U|M|330|160|240,280|A|3|1|g
+Quantum Sirius QT4000 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Rampage Hydra V5 Siyah 750 W (PSU dahil)|M|A|360|165|240,280,360|A|5|1|g
+XPG Valor Air Plus VALORAIRPLUSMTA-BKCWW Siyah|M|A|360|165|240,280,360|A|3|1|m
+Hyte Revolt 3|I|I|315|150|240|AS|0|1|g
+Antec FLUX|M|E|400|170|240,280,360|A|3|1|g
+Antec CX700 Siyah|M|A|360|165|240,280,360|A|3|1|g
+Everest TFX01 200W Siyah (PSU dahil)|I|I|315|150|240|AS|2|1|g
+Rampage Hydra V4 Beyaz 750 W (PSU dahil)|M|A|360|165|240,280,360|A|4|1|g
+NZXT H9 Flow RGB Plus Large Siyah|M|E|400|170|240,280,360|A|1|1|m
+NZXT H9 Flow RGB Large Siyah|M|E|400|170|240,280,360|A|1|1|m
+Frisby FC-2730B 300 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+NZXT H7 Flow 2024 Siyah|M|E|400|170|240,280,360|A|1|1|m
+Cooler Master MasterCase H500|M|E|400|170|240,280,360|A|1|1|g
+Thermaltake S200 TG 550 W (PSU dahil)|M|A|360|165|240,280,360|A|0|1|g
+Thermaltake View 380 TG|M|A|360|165|240,280,360|A|3|1|g
+BitFenix Portal|I|I|315|150|240|AS|3|1|g
+Lian Li O11 Vision-M Digital|U|M|330|160|240,280|A|3|1|g
+Game Master F-7 Lite Beyaz|M|A|360|165|240,280,360|A|3|1|g
+XPG Valor Air Nano VALORAIRNANOMAA-BKCWW Siyah|U|M|330|160|240,280|A|3|1|m
+MSI MPG Velox 100P Airflow|M|E|400|170|240,280,360|A|3|1|m
+Power Boost Beyaz 650 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+Zoko Tank Siyah|M|A|360|165|240,280,360|A|3|1|g
+NZXT H9 Flow RGB Large Beyaz|M|E|400|170|240,280,360|A|1|1|m
+Cooler Master Cosmos Infinity 30TH Anniversary Edition|M|E|400|170|240,280,360|A|3|1|g
+GameBooster GB-M206B|M|A|360|165|240,280,360|A|3|1|g
+Power Boost A700B Rainbow 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+MSI MAG Forge M120A Airflow|U|M|330|160|240,280|A|3|1|m
+Rampage Castrum 420 W Led (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+ASUS Prime AP304|U|M|330|160|240,280|A|3|1|g
+Thermaltake V290 TG 650 W (PSU dahil)|M|A|360|165|240,280,360|A|0|1|g
+Antec CX Mirror Siyah|M|A|360|165|240,280,360|A|3|1|g
+Thermalright Vision TL-M10|U|M|330|160|240,280|A|0|1|g
+Rampage Hydra V5 850 W (PSU dahil)|M|A|360|165|240,280,360|A|5|1|g
+Next Gaming Orion Neon Siyah|U|M|330|160|240,280|A|3|1|g
+XPG Valor Air Plus|M|A|360|165|240,280,360|A|3|1|m
+Next Gaming Orion Cube XL 6X Beyaz|U|M|330|160|240,280|A|6|1|g
+James Donkey Stark S800 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+MSI MPG Gungnir 110R|M|A|360|165|240,280,360|A|3|1|g
+Frisby FC-2735B 300 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Thermaltake The Tower 600 Siyah|M|A|360|165|240,280,360|A|0|1|g
+Phanteks Eclipse P300A|M|A|360|165|240,280,360|A|3|1|g
+Snt VICTORY PLUS ARGB 7 Beyaz|M|A|360|165|240,280,360|A|7|1|g
+FSP CMT391M 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Cooler Master MasterBox TD500 V2 700 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+Frisby FC-2720B 300 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Lian Li B4 Wood Siyah|U|M|330|160|240,280|A|0|1|w
+Power Boost 750 W Siyah (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+GameBooster 600 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Fazeon F25 A850BBQW Siyah 850 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Fazeon F11 F11A750BWM Beyaz 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Antec CX300|M|A|360|165|240,280,360|A|3|1|g
+James Donkey Stark S800 Siyah 750 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Next Gaming Orion Cube XL 6X|U|M|330|160|240,280|A|6|1|g
+Antec C3|M|A|360|165|240,280,360|A|3|1|g
+Lian Li Lancool 217 INF|M|E|400|170|240,280,360|A|3|1|g
+Frisby FC-9550G 850 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Zoko Tank|M|A|360|165|240,280,360|A|3|1|g
+NZXT H9 Elite|M|A|360|165|240,280,360|A|3|1|g
+Havit CF925 Siyah|M|E|400|170|240,280,360|A|3|1|g
+Gameforce Liquid Beyaz 7x120|M|A|360|165|240,280,360|A|3|1|g
+Power Boost PB-A400B 400 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Antec C7|M|E|400|170|240,280,360|A|7|1|g
+Antec CX60M|U|M|330|160|240,280|A|3|1|g
+Cooler Master MasterBox TD500 V2 Siyah 850 W (PSU dahil)|M|E|400|170|240,280,360|A|3|1|g
+SilverStone ALTA F2 3|M|E|400|170|240,280,360|A|3|1|g
+Hyte X50 Kirmizi|M|A|360|165|240,280,360|A|0|1|g
+MSI Velox 300R Airflow PZ Siyah|M|E|400|170|240,280,360|A|3|1|m
+Zalman P40 DS Beyaz|M|A|360|165|240,280,360|A|3|1|g
+Lian Li Dan Case A3 Glass Edition Siyah|U|M|330|160|240,280|A|0|1|g
+Thermaltake View 380 TG Beyaz|M|A|360|165|240,280,360|A|0|1|g
+Corsair iCUE 5000X RGB Beyaz|M|E|400|170|240,280,360|A|3|1|m
+Gamepower Aura 4 550 W (PSU dahil)|M|A|360|165|240,280,360|A|4|1|g
+Vento VG3400S 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+Power Boost X-12B Siyah|M|A|360|165|240,280,360|A|3|1|g
+Zeiron Z-Master X100 RGB 4|M|A|360|165|240,280,360|A|4|1|g
+Dragos Diamond 600 W (PSU dahil)|U|M|330|160|240,280|A|3|1|g
+Frisby Phoenix FC-9505G|U|M|330|160|240,280|A|3|1|g
+Razer Tomahawk M1|I|I|315|150|240|AS|2|1|g
+Antec FLUX Beyaz|M|E|400|170|240,280,360|A|3|1|g
+Rampage Vega V2 650 W (PSU dahil)|U|M|330|160|240,280|A|2|1|g
+James Donkey Stark S801 650 W (PSU dahil)|M|A|360|165|240,280,360|A|3|1|g
+`;
