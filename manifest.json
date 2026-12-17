@@ -1,13 +1,15 @@
 {
-"ver": "202612171935",
+"ver": "202612171947",
 "notes": [
-"Dizüstü: sağ panel artık kendi bilgisayarının parçaları ve FPS değerleriyle doluyor",
-"Sürüm numarası başlıkta: v1.2"
+"Kendi bilgisayarın: adına tıkla sağ panele yüklensin, bir daha tıkla kapansın",
+"Dizüstünde Genel, Öneriler ve FPS sekmeleri de kendi parçalarınla doluyor; parçaya tıklayınca ayrıntısı açılıyor",
+"Bilgisayarını kod olarak paylaş",
+"Aynı bilgisayar iki kez eklenmiyor"
 ],
 "files": {
 "app.js": [
-"e29dae91c92b9ea27c84f702e331d7a7cae0cb4547a64274e99a5ba898acaad4",
-172070
+"4f01d6a2158a1e4e22a7cfa757d32086aa852807eae98383d2f92f68f4673c99",
+182557
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -290,7 +292,7 @@
 9932
 ],
 "index.html": [
-"701288c524dd75cf5d856cc3ceda46535699b243d8222c0312ec50b3047ccf9a",
+"98aa0f61a23c0b4cc4f4165ace76592634ff8fca0058cc2e9e52319721bd20d6",
 29129
 ],
 "orbit.js": [
