@@ -1,17 +1,12 @@
 {
-"ver": "202612172108",
+"ver": "202612172210",
 "notes": [
-"Kendi bilgisayarında basamak basamak yükseltme: fiyat, fark, +FPS",
-"Hangi oyunu hangi ayarda oynarım tablosu",
-"Arkadaşlar: kodla ekle, puana göre sırala, oyun oyun karşılaştır",
-"Paylaşım kartı (kod resmin içinde)",
-"Dizüstü için bugünkü değer",
-"Market sekmesi"
+"Fiyatlar artık baştan TL olarak gösteriliyor; istersen Diğer ayarlar'dan yalnızca seviyeye çevir"
 ],
 "files": {
 "app.js": [
-"aabfaaf90ee715ce5bb9b9c3f63a141e8c2e530d892e89121502c369142548f9",
-218631
+"da62514e519b4745e5c6005cc1b60497a68fe90c1cbc5b11f0d933e529e63bcb",
+218725
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -298,7 +293,7 @@
 9932
 ],
 "index.html": [
-"388b196ea005c34d431bb99d1ef7fe178f9730f510a6a839b0f4386144f5be88",
+"d5040b04d5df5255cdb655d65de6660c1e2a8583288f1f742ab55494746a87c3",
 29858
 ],
 "orbit.js": [

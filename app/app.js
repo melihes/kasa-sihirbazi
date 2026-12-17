@@ -28,7 +28,7 @@
     sto: 'Oyunlar için NVMe SSD yeterlidir; Gen3 ile Gen4 arasında yükleme farkı hissedilmez.',
     psu: 'Önerilen güç: (işlemci azami gücü + ekran kartı + 75 W) × 1,2 ve kart üreticisinin önerisinden az olamaz.'
   };
-  const S = { step: 0, goal: { res: 1440, hz: 144, games: ['cp2077', 'cs2', 'wukong', 'gowr'], preset: 'ultra', rt: false, up: 'off', fg: 0, target: 0, uses: [], showTL: false, budget: 0, bmin: 0, upb: 0, view: 'grid', purpose: 'oyun', prio: 'denge', saleOnly: true }, cmpSel: {}, cmpOpen: null, smart: null, sel: {}, chip: null, q: '', f: {}, hide: false, realOnly: false, limit: 48, allGames: false, cmp: null, detail: null, saved: [] };
+  const S = { step: 0, goal: { res: 1440, hz: 144, games: ['cp2077', 'cs2', 'wukong', 'gowr'], preset: 'ultra', rt: false, up: 'off', fg: 0, target: 0, uses: [], showTL: true, tlDef: 1, budget: 0, bmin: 0, upb: 0, view: 'grid', purpose: 'oyun', prio: 'denge', saleOnly: true }, cmpSel: {}, cmpOpen: null, smart: null, sel: {}, chip: null, q: '', f: {}, hide: false, realOnly: false, limit: 48, allGames: false, cmp: null, detail: null, saved: [] };
   const SKEY = 'kasa-sistemler-v1';
   try { S.saved = JSON.parse(localStorage.getItem(SKEY) || '[]') || []; } catch (e) { }
   const saveList = () => { try { localStorage.setItem(SKEY, JSON.stringify(S.saved)); } catch (e) { } };
@@ -37,7 +37,7 @@
   const KEY = 'kasa-sihirbazi-v1';
   try {
     const d = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (d) { Object.assign(S.goal, d.goal || {}); S.step = d.step || 0; for (const c of CATS) if (d.sel && d.sel[c] && DB[c + 'By'][d.sel[c]]) S.sel[c] = DB[c + 'By'][d.sel[c]]; S.goal.games = S.goal.games.filter(g => DB.gameBy[g]); }
+    if (d) { Object.assign(S.goal, d.goal || {}); if (!S.goal.tlDef) { S.goal.showTL = true; S.goal.tlDef = 1; } S.step = d.step || 0; for (const c of CATS) if (d.sel && d.sel[c] && DB[c + 'By'][d.sel[c]]) S.sel[c] = DB[c + 'By'][d.sel[c]]; S.goal.games = S.goal.games.filter(g => DB.gameBy[g]); }
   } catch (e) { }
   const save = () => { try { const sel = {}; for (const c of CATS) if (S.sel[c]) sel[c] = S.sel[c].id; localStorage.setItem(KEY, JSON.stringify({ goal: S.goal, sel, step: S.step })); } catch (e) { } };
 
@@ -197,7 +197,7 @@
     <details class="blk fold" data-ui="adv" ${UI.adv ? 'open' : ''}><summary>Diğer ayarlar (kullanım amacı, ışın izleme, DLSS, fiyat gösterimi)</summary>
     <div class="opts wide"><div><span>Ne için?</span>${seg('purpose', Object.entries(PURP), g.purpose)}<p class="ex">${PT[g.purpose] || ''}</p></div><div><span>Öncelik</span>${seg('prio', Object.entries(PRIO), g.prio)}<p class="ex">“Ekran kartı güçlü olsun” dersen bütçenin daha büyük kısmı karta gider; yanına yine o karta yakışan anakart, bellek ve güç kaynağı konur.</p></div></div>
     <div style="margin-top:18px">${optsBlock(true, ['rt', 'up', 'fg'])}</div>
-    <div class="opts wide" style="margin-top:18px"><div><span>Fiyat gösterimi</span>${seg('showTL', [['0', 'Yalnızca seviye'], ['1', 'TL olarak göster']], g.showTL ? '1' : '0')}<p class="ex">Kapalıyken yalnızca ₺ seviyesi ve yüzde farklar görünür.</p></div>
+    <div class="opts wide" style="margin-top:18px"><div><span>Fiyat gösterimi</span>${seg('showTL', [['1', 'TL olarak göster'], ['0', 'Yalnızca seviye']], g.showTL ? '1' : '0')}<p class="ex">“Yalnızca seviye” seçilince TL yerine ₺ seviyesi ve yüzde farklar görünür.</p></div>
     <div><span>Oyun dışı kullanım</span><div class="seg" data-uses>${Object.entries(USES).map(([k, v]) => `<button type="button" data-v="${k}" aria-pressed="${g.uses.includes(k)}">${v}</button>`).join('')}</div><p class="ex">Özet sayfasında sistemin bu işlere uygunluğu değerlendirilir.</p></div>
     <div><span>Fiyat seviyesine göre hazır sistem</span><div class="seg">${[1, 2, 3, 4, 5].map(t => `<button type="button" data-auto="${t}">${TL(t)} ${['Giriş', 'Uygun', 'Orta', 'Üst', 'En üst'][t - 1]}</button>`).join('')}</div><p class="ex">Seçtiğin çözünürlüğe göre birbiriyle uyumlu bir sistem kurar; mevcut seçimlerinin yerine geçer.</p></div></div></details>`;
   }
