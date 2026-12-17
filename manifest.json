@@ -1,8 +1,7 @@
 {
-"ver": "202612171923",
+"ver": "202612171930",
 "notes": [
-"Yeni uygulama simgesi (pencere ve görev çubuğu)",
-"Kendi bilgisayarın kasa gibi açılıyor; yükseltirsen kaç FPS kazanırsın tablosu"
+"Test güncellemesi: başlığın yanında sürüm numarası (v1.1) görünüyor"
 ],
 "files": {
 "app.js": [
@@ -290,8 +289,8 @@
 9932
 ],
 "index.html": [
-"fbc68fc680c51d6ec2c7d200b2ad4867e305cbef5d5d6f95397c9217d2498fe2",
-29023
+"c344f945a931a07b73490ee16174a9147d2e09e114f2cbaf3542bfbda072b3fa",
+29129
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
