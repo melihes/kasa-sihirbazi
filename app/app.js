@@ -404,6 +404,7 @@
     <div class="meter"><div class="top"><b>Güç</b><em>${pw.has ? pw.load + ' W' : '—'}</em></div><div class="fbar" style="margin-top:6px"><u data-w="${pw.has ? Math.min(100, pw.load / (psu ? psu.watt : pw.rec) * 100) : 0}"></u></div><p>${pw.has ? `Önerilen en az ${pw.rec} W${psu ? ' · seçilen ' + psu.watt + ' W' : ''}` : 'İşlemci veya ekran kartı seçince hesaplanır.'}</p></div>
     <div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bnBlock(false)}</div></div>
     <div class="meter"><div class="top"><b>Tahmini FPS</b><span class="fine">${{ 1080: '1080p', 1440: '1440p', 2160: '4K' }[S.goal.res]} · ${PRESET[S.goal.preset].n}</span></div>${S.goal.games.length ? fpsRows(S.goal.games.slice(0, 6), true) : '<p>Hedef adımından oyun seç.</p>'}</div>`;
+    { const LP = lapPanel(); if (LP) $('#panel').innerHTML = LP; }
     const b = bottleneck(S.sel, S.goal);
     const tt = total(S.sel), ovb = S.goal.budget && tt.t > S.goal.budget;
     $('#hstat').innerHTML = `<span><b>${n}</b>/8 parça</span>${(S.goal.showTL || S.goal.budget) && tt.n ? `<span class="${ovb ? 'bad' : ''}"><b>${totTxt(S.sel)}</b>${S.goal.budget ? ' / ' + fmtTL(S.goal.budget) : ''}</span>` : ''}${pw.has ? `<span><b>${pw.load}</b> W</span>` : ''}<span class="${nE ? 'bad' : nW ? 'wrn' : n ? 'ok' : ''}">${nE ? nE + ' uyumsuzluk' : nW ? nW + ' uyarı' : n ? 'Uyumlu' : 'Başla'}</span>`;
@@ -830,6 +831,20 @@
   function pcOpen() { const o = PCS[PI] && pcToSel(PCS[PI]); if (!o) return false; UI.prevSel = S.sel; UI.pcNote = { nm: pcName(PCS[PI], PI), exact: o.exact, guess: o.guess, miss: o.miss }; S.sel = o.sel; S.smart = null; return true; }
   function pcBack() { if (UI.prevSel) { S.sel = UI.prevSel; S.smart = null; } UI.prevSel = null; UI.pcNote = null; }
   const pcNoteBlock = () => { const n = UI.pcNote; if (!n) return ''; return `<div class="blk adv"><h3>${esc(n.nm)} kasa olarak açıldı</h3><p>Artık tüm sekmeler (FPS, uyumluluk, 3B, öneriler) bu bilgisayarı gösteriyor. Parçaları adımlardan düzeltebilirsin.</p><table class="parts">${n.exact.length ? `<tr><td>Birebir bulundu</td><td>${esc(n.exact.join(', '))}</td></tr>` : ''}${n.guess.length ? `<tr><td>Benzeri seçildi</td><td>${esc(n.guess.join(' · '))}</td></tr>` : ''}<tr><td>Sen seç</td><td>${esc(n.miss.join(', '))} <span class="fine">Windows bunları bildirmez.</span></td></tr></table><div class="navrow" style="justify-content:flex-start;margin-top:10px"><button type="button" class="btn sec" id="pcback">${UI.prevSel && Object.keys(UI.prevSel).length ? 'Önceki kasaya dön' : 'Kasayı boşalt'}</button></div></div>`; };
+
+  // dizüstü: sağ paneli kayıtlı bilgisayarın parçalarıyla doldur (yeni kasada hiç parça yokken)
+  function lapPanel() {
+    const pc = PCS[PI]; if (!pc || CATS.some(c => S.sel[c])) return '';
+    const A = pcSel(pc); if (!A || !A.gpu || !A.cpu || !(A.gpu.laptop || A.cpu.laptop)) return '';
+    const ch = A.gpu.chip, disks = String(pc.disk || '').split(';').map(x => x.trim()).filter(Boolean);
+    const rows = [['Ekran kartı', A.gpu.name + (ch.vramReal ? ' · ' + ch.vramReal + ' GB' : '')], ['İşlemci', A.cpu.name], ['Bellek', `${A.ram.total} GB ${A.ram.type} · ${A.ram.n === 1 ? 'tek çubuk' : 'çift kanal'}${pc.s ? ' · ' + pc.s + ' MHz' : ''}`]].concat(pc.board ? [['Anakart', pc.board]] : [], disks.map((d, i) => ['Depolama' + (disks.length > 1 ? ' ' + (i + 1) : ''), d]));
+    const sv = S.sel; let bn = '', fr = '';
+    try { S.sel = A; bn = bnBlock(false); fr = S.goal.games.length ? fpsRows(S.goal.games.slice(0, 6), true) : '<p>Hedef adımından oyun seç.</p>'; } catch (e) { console.warn('panel:', e); } finally { S.sel = sv; }
+    return `<h2>Şu anki bilgisayarın</h2><p class="fine keep" style="margin:0 0 8px">${esc(pcName(pc, PI))}</p>${rows.map(r => `<div class="slot" style="cursor:default"><svg viewBox="0 0 34 26" aria-hidden="true"><rect x="5" y="3" width="24" height="20" rx="4" fill="#1d2636" stroke="#3a475e"/></svg><div><small>${r[0]}</small><span>${esc(r[1])}</span></div></div>`).join('')}
+    <div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bn}</div></div>
+    <div class="meter"><div class="top"><b>Tahmini FPS</b><span class="fine">${{ 1080: '1080p', 1440: '1440p', 2160: '4K' }[S.goal.res]} · ${PRESET[S.goal.preset].n}</span></div>${fr}</div>
+    <p class="fine keep">Dizüstünün parçaları. Yeni kasa için parça seçmeye başlayınca burası yeni kasayı gösterir.</p>`;
+  }
 
   function pcBlock() {
     if (!PCS.length || UI.pcEdit != null) { const ei = Number.isInteger(UI.pcEdit) && UI.pcEdit >= 0 && PCS[UI.pcEdit]; return pcForm(ei ? PCS[UI.pcEdit] : null, !ei); }

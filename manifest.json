@@ -1,12 +1,13 @@
 {
-"ver": "202612171930",
+"ver": "202612171935",
 "notes": [
-"Test güncellemesi: başlığın yanında sürüm numarası (v1.1) görünüyor"
+"Dizüstü: sağ panel artık kendi bilgisayarının parçaları ve FPS değerleriyle doluyor",
+"Sürüm numarası başlıkta: v1.2"
 ],
 "files": {
 "app.js": [
-"880c3a8b74d4ce0d77af3065694711e648fa0abec9cb34d2f57238aaafdb0e14",
-170127
+"e29dae91c92b9ea27c84f702e331d7a7cae0cb4547a64274e99a5ba898acaad4",
+172070
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -289,7 +290,7 @@
 9932
 ],
 "index.html": [
-"c344f945a931a07b73490ee16174a9147d2e09e114f2cbaf3542bfbda072b3fa",
+"701288c524dd75cf5d856cc3ceda46535699b243d8222c0312ec50b3047ccf9a",
 29129
 ],
 "orbit.js": [
