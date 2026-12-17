@@ -377,7 +377,7 @@
     const il = ['err', 'warn', 'note'].flatMap(l => is.filter(i => i.lvl === l)).map(i => `<li class="${i.lvl}"><b>${LV[i.lvl]} · ${CN[i.a]}${i.b !== i.a ? ' + ' + CN[i.b] : ''}</b>${esc(i.msg)}</li>`).join('');
     const games = S.allGames ? DB.game.map(g => g.id) : S.goal.games;
     const nb = is.filter(x => x.lvl === 'err' || x.lvl === 'warn').length;
-    const TABS = [['genel', 'Genel'], ['oneri', 'Öneriler'], ['fps', 'FPS'], ['3b', '3B görünüm'], ['uyum', 'Uyumluluk' + (nb ? ` <i class="nb">${nb}</i>` : '')], ['pc', 'Benim PC\'m'], ['kayit', 'Kaydet · Paylaş']], tab = TABS.some(x => x[0] === UI.tab) ? UI.tab : 'genel';
+    const TABS = [['genel', 'Genel'], ['oneri', 'Öneriler'], ['fps', 'FPS'], ['3b', '3B görünüm'], ['uyum', 'Uyumluluk' + (nb ? ` <i class="nb">${nb}</i>` : '')], ['pc', 'Benim PC\'m'], ['ark', 'Arkadaşlar'], ['market', 'Market'], ['kayit', 'Kaydet · Paylaş']], tab = TABS.some(x => x[0] === UI.tab) ? UI.tab : 'genel';
     const P = {
       genel: () => `${S.smart ? `<div class="blk adv"><h3>Akıllı kasa · ${esc(S.smart.purpose)}</h3><p><b>${esc(S.smart.msg)}</b></p>${altBlock()}<p>${S.smart.game ? `Seçtiğin oyunlarda (${esc(S.smart.names)}) ortalama ≈ <b>${Math.round(S.smart.a)} FPS</b>, en ağır oyunda${S.smart.hard ? ' (' + esc(S.smart.hard) + ')' : ''} ≈ <b>${Math.round(S.smart.f)} FPS</b>. ` : ''}Toplam <b>${S.smart.t}</b>.</p><p class="ex">${S.smart.nogpu ? 'Bu amaç için ayrı ekran kartı gerekmediğinden işlemcinin dahili grafiği kullanıldı; istersen Ekran kartı adımından ekleyebilirsin.' : ['Giriş sınıfı bir kart olduğu için yanındaki parçalar da en uygun fiyatlılardan seçildi.', 'Orta sınıf karta uygun, PCIe 4.0 destekli anakart ve yeterli bellek seçildi.', 'Güçlü karta yakışır biçimde B/X/Z sınıfı anakart, DDR5 bellek, 80+ Gold güç kaynağı ve paylı soğutucu seçildi.', 'En üst sınıf kart için güçlü VRM\'li anakart, DDR5 bellek, 80+ Gold ATX 3 güç kaynağı ve 3 fanlı mesh kasa seçildi.'][S.smart.cls]} Beğenmediğin parçayı adımlardan değiştirebilirsin.</p></div>` : ''}
     ${pcQuick()}${tiles()}
@@ -393,11 +393,13 @@
       pc: () => pcBlock(),
       uyum: () => `<div class="blk"><h3>Uyumluluk</h3><ul class="iss">${il || (miss.length === CATS.length ? '' : '<li class="ok"><b>Sorun yok</b>Seçilen parçalar birbiriyle uyumlu.</li>')}${miss.length ? `<li><b>Eksik</b>${miss.map(c => CN[c]).join(', ')} seçilmedi.</li>` : ''}</ul></div>
     <div class="two"><div class="blk"><h3>Güç</h3>${pw.has ? `<div class="meter" style="margin:0"><div class="top"><b>Tam yükte tahmini çekiş</b><em>${pw.load} W</em></div><div class="fbar" style="margin-top:6px"><u data-w="${Math.min(100, pw.load / (psu ? psu.watt : pw.rec) * 100)}"></u></div><p>İşlemci ${pw.cpuW} W + ekran kartı ${pw.gpuW} W + diğer 75 W. Önerilen güç kaynağı en az <b>${pw.rec} W</b>${psu ? `; seçilen ${psu.watt} W.` : '.'}</p></div>` : '<p class="fine">İşlemci veya ekran kartı seçince hesaplanır.</p>'}</div><div class="blk"><h3>Soğutma tahmini</h3>${thermal()}</div></div>`,
+      ark: () => friendsBlock(),
+      market: () => marketBlock(),
       kayit: () => `<div class="blk"><h3>Kayıtlı sistemlerim</h3><div class="tools" style="margin-bottom:10px"><input type="search" id="sname" placeholder="Sistem adı (ör. Bütçe sistemim)" aria-label="Sistem adı"><button type="button" class="btn sec" id="ssave">Kaydet</button></div>${S.saved.length ? `<ul class="iss">${S.saved.map((b, i) => `<li><b>${esc(b.name)}</b>${CATS.filter(c => b.sel[c]).length}/8 parça<div class="seg" style="margin-top:6px"><button type="button" data-sload="${i}">Yükle</button><button type="button" data-scmp="${i}" aria-pressed="${S.cmp === i}">Karşılaştır</button><button type="button" data-sdel="${i}">Sil</button></div></li>`).join('')}</ul>` : '<p class="fine">Henüz kayıtlı sistem yok. Bu sistemi kaydedip başka bir sistemle yan yana karşılaştırabilirsin.</p>'}</div>
     ${S.cmp != null && S.saved[S.cmp] ? cmpBlock() : ''}
     ${shareBlock()}`
     };
-    return `<div class="head"><h2>Özet</h2></div><div class="tabs" role="tablist">${TABS.map(x => `<button type="button" role="tab" data-tab="${x[0]}" aria-selected="${x[0] === tab}">${x[1]}</button>`).join('')}</div>${(() => { if (!lapActive()) return P[tab](); if (tab === 'fps') { const sv = S.sel; try { S.sel = pcSel(PCS[PI]); return P.fps(); } catch (x) { console.warn('fps:', x); return pcDiag(PCS[PI]).diag; } finally { S.sel = sv; } } return lapTab(tab) || P[tab](); })()}`;
+    return `<div class="head"><h2>Özet</h2></div><div class="tabs" role="tablist">${TABS.map(x => `<button type="button" role="tab" data-tab="${x[0]}" aria-selected="${x[0] === tab}">${x[1]}</button>`).join('')}</div>${(() => { if (!lapActive()) return P[tab]() + (tab === 'fps' && S.sel.gpu && S.sel.cpu ? settingsBlock(S.sel, !!UI.pcNote) : ''); if (tab === 'fps') { const sv = S.sel; try { S.sel = pcSel(PCS[PI]); return P.fps() + settingsBlock(S.sel, true); } catch (x) { console.warn('fps:', x); return pcDiag(PCS[PI]).diag; } finally { S.sel = sv; } } return lapTab(tab) || P[tab](); })()}`;
   }
 
   /* ---------- panel ---------- */
@@ -411,7 +413,7 @@
     <div class="meter"><div class="top"><b>Güç</b><em>${pw.has ? pw.load + ' W' : '—'}</em></div><div class="fbar" style="margin-top:6px"><u data-w="${pw.has ? Math.min(100, pw.load / (psu ? psu.watt : pw.rec) * 100) : 0}"></u></div><p>${pw.has ? `Önerilen en az ${pw.rec} W${psu ? ' · seçilen ' + psu.watt + ' W' : ''}` : 'İşlemci veya ekran kartı seçince hesaplanır.'}</p></div>
     <div class="meter"><div class="top"><b>Darboğaz</b></div><div style="margin-top:6px">${bnBlock(false)}</div></div>
     <div class="meter"><div class="top"><b>Tahmini FPS</b><span class="fine">${{ 1080: '1080p', 1440: '1440p', 2160: '4K' }[S.goal.res]} · ${PRESET[S.goal.preset].n}</span></div>${S.goal.games.length ? fpsRows(S.goal.games.slice(0, 6), true) : '<p>Hedef adımından oyun seç.</p>'}</div>`;
-    { const LP = lapPanel(); if (LP) $('#panel').innerHTML = LP; let ov = $('#lapov'); if (!ov) { ov = document.createElement('div'); ov.id = 'lapov'; document.body.appendChild(ov); } ov.innerHTML = lapInfoHtml(); }
+    { const LP = lapPanel(); if (LP) $('#panel').innerHTML = LP; let ov = $('#lapov'); if (!ov) { ov = document.createElement('div'); ov.id = 'lapov'; document.body.appendChild(ov); } ov.innerHTML = lapInfoHtml() + cardHtml(); cardDraw(); }
     const b = bottleneck(S.sel, S.goal);
     const tt = total(S.sel), ovb = S.goal.budget && tt.t > S.goal.budget;
     $('#hstat').innerHTML = `<span><b>${n}</b>/8 parça</span>${(S.goal.showTL || S.goal.budget) && tt.n ? `<span class="${ovb ? 'bad' : ''}"><b>${totTxt(S.sel)}</b>${S.goal.budget ? ' / ' + fmtTL(S.goal.budget) : ''}</span>` : ''}${pw.has ? `<span><b>${pw.load}</b> W</span>` : ''}<span class="${nE ? 'bad' : nW ? 'wrn' : n ? 'ok' : ''}">${nE ? nE + ' uyumsuzluk' : nW ? nW + ' uyarı' : n ? 'Uyumlu' : 'Başla'}</span>`;
@@ -840,6 +842,147 @@
   function pcBack() { if (UI.prevSel) { S.sel = UI.prevSel; S.smart = null; } UI.prevSel = null; UI.pcNote = null; }
   const pcNoteBlock = () => { const n = UI.pcNote; if (!n) return ''; return `<div class="blk adv"><h3>${esc(n.nm)} kasa olarak açıldı</h3><p>Artık tüm sekmeler (FPS, uyumluluk, 3B, öneriler) bu bilgisayarı gösteriyor. Parçaları adımlardan düzeltebilirsin.</p><table class="parts">${n.exact.length ? `<tr><td>Birebir bulundu</td><td>${esc(n.exact.join(', '))}</td></tr>` : ''}${n.guess.length ? `<tr><td>Benzeri seçildi</td><td>${esc(n.guess.join(' · '))}</td></tr>` : ''}<tr><td>Sen seç</td><td>${esc(n.miss.join(', '))} <span class="fine">Windows bunları bildirmez.</span></td></tr></table><div class="navrow" style="justify-content:flex-start;margin-top:10px"><button type="button" class="btn sec" id="pcback">${UI.prevSel && Object.keys(UI.prevSel).length ? 'Önceki kasaya dön' : 'Kasayı boşalt'}</button></div></div>`; };
 
+  /* ================= v1.5: basamaklar, ayar önerisi, arkadaşlar, kart, market ================= */
+  const R3x = { 1080: '1080p', 1440: '1440p', 2160: '4K' };
+  // ---- yükseltme basamakları ----
+  function ladder(sel, cat) {
+    const base = avgFps(sel), out = [], res = S.goal.res;
+    if (cat === 'gpu') { for (const c of DB.chip) { if (c.f[res] <= sel.gpu.chip.f[res] * 1.08) continue; const v = cheapest(c.variants.filter(v => onSale(v) && price(v))); if (!v) continue; const s2 = Object.assign({}, sel, { gpu: v }); out.push({ it: v, nm: c.name, full: v.name, cost: price(v), f: avgFps(s2), s2 }); } }
+    else { for (const c of DB.cpu) { if (!onSale(c) || !price(c) || c.idx <= sel.cpu.idx * 1.05) continue; if (sel.mobo ? evalItem('cpu', c, sel).st === 'err' : c.socket !== sel.cpu.socket) continue; const s2 = Object.assign({}, sel, { cpu: c }); out.push({ it: c, nm: c.name, full: c.name, cost: price(c), f: avgFps(s2), s2 }); } }
+    out.sort((a, b) => a.cost - b.cost); const list = []; let best = base * 1.03;
+    for (const o of out) if (o.f > best * 1.02) { list.push(o); best = o.f; }
+    return { base, list };
+  }
+  function ladderBlock(sel, cat, title) {
+    const L = ladder(sel, cat); if (!L.list.length) return `<details data-ui="ld${cat}"><summary>${title}</summary><p class="fine keep">${cat === 'cpu' ? 'Bu anakarta takılabilen, satışta olan daha hızlı işlemci yok ya da kazancı %3\'ün altında.' : 'Bu ayarda anlamlı kazanç sağlayan kart yok.'}</p></details>`;
+    const gs = selGames(), vmax = Math.max(...L.list.map(o => (o.f - L.base) / o.cost));
+    return `<details data-ui="ld${cat}" ${UI['ld' + cat] ? 'open' : ''}><summary>${title} · ${L.list.length} basamak</summary><div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>${cat === 'gpu' ? 'Kart' : 'İşlemci'}</b></td><td><b>Fiyat</b></td><td><b>Bir alttakinden</b></td><td><b>Ortalama FPS</b></td><td><b>Kazanç</b></td><td><b>1.000 TL başına</b></td></tr>
+    ${L.list.map((o, i) => { const lim = gs.map(g => fps(o.s2, S.goal, g)).filter(r => !r.na), nc = lim.filter(r => r.limiter === 'cpu').length, bv = (o.f - L.base) / o.cost === vmax; return `<tr><td><b>${esc(o.nm)}</b>${bv ? ' <span class="b pr p1">en kârlı</span>' : ''}<br><span class="fine">${esc(o.full)}${cat === 'gpu' ? ` · güç kaynağı en az ${power(o.s2).rec} W` : ''}${cat === 'gpu' && nc * 2 > lim.length ? ' · işlemcin bu kartı tutar' : ''}</span></td><td>≈ ${fmtTL(o.cost)}</td><td>${i ? '+' + fmtTL(o.cost - L.list[i - 1].cost) : '—'}</td><td>≈ ${Math.round(L.base)} → <b>${Math.round(o.f)}</b></td><td><b style="color:var(--ok)">+${Math.round(o.f - L.base)} FPS</b> <span class="fine">+%${Math.round((o.f / L.base - 1) * 100)}</span></td><td>+${((o.f - L.base) / o.cost * 1000).toFixed(1)} FPS</td></tr>`; }).join('')}</table></div><p class="fine">Her satır bir üst basamaktır: daha pahalı ama daha yavaş ya da aynı hızdaki modeller listeden çıkarıldı. Fiyat, o kartın satıştaki en uygun modelinindir.</p></details>`;
+  }
+  // ---- bu oyunu hangi ayarda oynarım ----
+  const SETORD = [['ultra', 'off'], ['ultra', 'quality'], ['high', 'off'], ['high', 'quality'], ['medium', 'off'], ['high', 'balanced'], ['medium', 'quality'], ['low', 'off'], ['medium', 'balanced'], ['low', 'quality'], ['low', 'balanced'], ['low', 'performance']];
+  const UPN = { off: '', quality: ' + ölçekleme (kalite)', balanced: ' + ölçekleme (dengeli)', performance: ' + ölçekleme (performans)' };
+  function bestSetting(sel, g, target) {
+    let last = null;
+    for (const [p, u] of SETORD) { const r = fps(sel, Object.assign({}, S.goal, { preset: p, up: u, rt: false, fg: 0, target: 0 }), g); if (r.na) return { na: r.na }; if (u !== 'off' && !r.upOn) continue; last = { p, u, f: r.fps }; if (r.fps >= target) return last; }
+    return last ? Object.assign(last, { miss: 1 }) : { na: '—' };
+  }
+  function settingsBlock(sel, own) {
+    const gs = selGames(), hz = S.goal.hz, T = hz > 60 ? [60, hz] : [60];
+    const cell = r => r.na ? `<td>${esc(r.na)}</td>` : `<td>${r.miss ? `<span class="gw">tutmuyor</span> en düşük ayarda ≈ ${Math.round(r.f)} FPS` : `<b>${PRESET[r.p].n}</b>${UPN[r.u]} <span class="fine">≈ ${Math.round(r.f)} FPS</span>`}</td>`;
+    return `<div class="blk"><h3>Hangi oyunu hangi ayarda oynarım?</h3><p class="ex">${own ? 'Bu bilgisayarda' : 'Bu kasada'} ${R3x[S.goal.res]} çözünürlükte, hedefi tutturan en yüksek grafik ayarı. Işın izleme ve kare üretimi kapalı sayılır.</p><div style="overflow-x:auto"><table class="parts cmp big pcx"><tr><td><b>Oyun</b></td>${T.map(t => `<td><b>${t} FPS için</b></td>`).join('')}</tr>${gs.map(g => `<tr><td>${esc(g.name)}</td>${T.map(t => cell(bestSetting(sel, g, t))).join('')}</tr>`).join('')}</table></div><p class="fine">Oyun listesini ve monitörünü Hedef adımından değiştirebilirsin.</p></div>`;
+  }
+  // ---- arkadaşlar ----
+  const FRKEY = 'kasa-friends-v1'; let FR = []; try { FR = JSON.parse(localStorage.getItem(FRKEY) || '[]') || []; } catch (e) { FR = []; }
+  const frSave = () => { try { localStorage.setItem(FRKEY, JSON.stringify(FR)); } catch (e) { } };
+  function codeSel(code) {
+    const t = String(code || '').trim();
+    if (/KSPC:/.test(t)) { const o = readPcCode(t); if (!o || !o.g || !o.c) return null; const s = pcSel(o); return s && s.gpu && s.cpu ? { kind: 'Bilgisayar', sel: s, sys: o.name || '' } : null; }
+    if (/KS1:/.test(t)) { const s = readCode(t); return s && s.gpu && s.cpu ? { kind: 'Kasa', sel: s, sys: '' } : null; }
+    return null;
+  }
+  const onlyCode = t => { const m = String(t || '').match(/(KSPC|KS1):[A-Za-z0-9+/=]+/); return m ? m[0] : ''; };
+  function frRows() {
+    const rows = [];
+    PCS.forEach((pc, i) => { const s = pcSel(pc); if (s && s.gpu && s.cpu) rows.push({ id: 'me' + i, nm: 'Ben · ' + pcName(pc, i), kind: 'Bilgisayar', sel: s, me: 1 }); });
+    if (S.sel.gpu && S.sel.cpu && !UI.pcNote) rows.push({ id: 'build', nm: 'Ben · topladığım kasa', kind: 'Kasa', sel: S.sel, me: 1 });
+    FR.forEach((f, i) => { const r = codeSel(f.code); if (r) rows.push({ id: 'f' + i, fi: i, nm: f.name, kind: r.kind, sel: r.sel }); });
+    rows.forEach(r => { r.sc = (sysScore(r.sel) || {}).v || 0; r.f = avgFps(r.sel); });
+    return rows.sort((a, b) => b.sc - a.sc || b.f - a.f);
+  }
+  function friendsBlock() {
+    const rows = frRows(), selIds = (UI.frsel = (UI.frsel || []).filter(id => rows.some(r => r.id === id))), cols = rows.filter(r => selIds.includes(r.id)), gs = selGames();
+    const myPc = PCS[PI] ? pcCode(PCS[PI]) : '', myB = S.sel.gpu && S.sel.cpu ? buildCode() : '';
+    let cmp = '';
+    if (cols.length >= 2) { const F = cols.map(c => gs.map(g => fps(c.sel, S.goal, g))), mx = k => Math.max(...F.map(f => f[k].na ? 0 : Math.round(f[k].fps)));
+      const top = (vals, i) => vals[i] === Math.max(...vals) && vals.filter(v => v === vals[i]).length === 1 ? 'bst' : vals[i] < Math.max(...vals) ? 'dim' : '';
+      const sc = cols.map(c => c.sc), av = cols.map(c => Math.round(c.f));
+      cmp = `<div class="blk"><h3>Karşılaştırma</h3><div style="overflow-x:auto"><table class="parts cmp big pcx"><tr><td></td>${cols.map(c => `<td><b>${esc(c.nm)}</b></td>`).join('')}</tr>
+      <tr><td>Ekran kartı</td>${cols.map(c => `<td>${esc(c.sel.gpu.chip.name)}</td>`).join('')}</tr><tr><td>İşlemci</td>${cols.map(c => `<td>${esc(c.sel.cpu.name)}</td>`).join('')}</tr><tr><td>Bellek</td>${cols.map(c => `<td>${c.sel.ram ? c.sel.ram.total + ' GB ' + c.sel.ram.type : '—'}</td>`).join('')}</tr>
+      <tr><td>Sistem puanı</td>${cols.map((c, i) => `<td class="${top(sc, i)}">${c.sc} / 100</td>`).join('')}</tr><tr><td>Ortalama FPS</td>${cols.map((c, i) => `<td class="${top(av, i)}">≈ ${av[i]}</td>`).join('')}</tr>
+      ${gs.map((g, k) => `<tr><td>${esc(g.name)}</td>${cols.map((c, i) => { const r = F[i][k]; return `<td class="${r.na ? '' : Math.round(r.fps) === mx(k) ? 'bst' : 'dim'}">${r.na ? esc(r.na) : '≈ ' + Math.round(r.fps)}</td>`; }).join('')}</tr>`).join('')}</table></div><p class="fine">${R3x[S.goal.res]} ${PRESET[S.goal.preset].n} ayarında. Parlak yazılan o satırın en iyisidir.</p></div>`; }
+    return `<div class="blk"><h3>Arkadaşlar ve sıralama</h3><p class="ex">Arkadaşının bilgisayar ya da kasa kodunu ekle; sistem puanına göre sıralanır. İki ya da daha fazla satırı işaretlersen oyun oyun karşılaştırılır. Liste yalnızca bu cihazda saklanır.</p>
+    ${rows.length ? `<div style="overflow-x:auto"><table class="parts cmp big"><tr><td></td><td><b>#</b></td><td><b>Kim</b></td><td><b>Sistem</b></td><td><b>Puan</b></td><td><b>Ort. FPS</b></td><td></td></tr>${rows.map((r, i) => `<tr><td><input type="checkbox" data-frsel="${r.id}" ${selIds.includes(r.id) ? 'checked' : ''} aria-label="Karşılaştırmaya ekle"></td><td>${i + 1}</td><td><b>${esc(r.nm)}</b><br><span class="fine">${r.kind}</span></td><td>${esc(r.sel.gpu.chip.name)}<br><span class="fine">${esc(r.sel.cpu.name)}</span></td><td><b>${r.sc}</b></td><td>≈ ${Math.round(r.f)}</td><td>${r.me ? '' : `<button type="button" class="lnk" data-frdel="${r.fi}">sil</button>`}</td></tr>`).join('')}</table></div>` : '<p class="fine keep">Henüz kimse yok. Kendi bilgisayarını “Benim PC\'m”den ekle, arkadaşlarının kodunu aşağıya yapıştır.</p>'}
+    <div class="opts wide" style="margin-top:14px"><div><span>Arkadaş ekle</span><div class="tools" style="margin:0"><input type="text" id="frname" maxlength="24" placeholder="Adı" style="max-width:150px" aria-label="Arkadaşın adı"><input type="search" id="frcode" placeholder="KSPC: ya da KS1: ile başlayan kod" style="flex:1;min-width:180px" aria-label="Arkadaş kodu"><button type="button" class="btn sec" id="fradd">Ekle</button></div><div class="tools" style="margin:8px 0 0"><label class="btn sec" style="cursor:pointer">Kart resminden ekle<input type="file" id="frfile" accept="image/png" hidden></label><span class="fine keep" id="frmsg"></span></div></div>
+    <div><span>Benim kodlarım</span><div class="tools" style="margin:0">${myPc ? `<button type="button" class="btn sec" data-copy="${esc(myPc)}">Bilgisayar kodumu kopyala</button>` : ''}${myB ? `<button type="button" class="btn sec" data-copy="${esc(myB)}">Kasa kodumu kopyala</button>` : ''}${!myPc && !myB ? '<span class="fine">Önce bilgisayarını ekle ya da kasa topla.</span>' : ''}</div><div class="tools" style="margin:8px 0 0">${myPc ? '<button type="button" class="btn sec" data-card="pc">Bilgisayarımın kartı</button>' : ''}${myB ? '<button type="button" class="btn sec" data-card="kasa">Kasamın kartı</button>' : ''}</div></div></div></div>${cmp}`;
+  }
+  // ---- paylaşım kartı (PNG; kod dosyanın içine de yazılır) ----
+  function cardData(kind) {
+    const gs = selGames().slice(0, 6); let sel, title, sub, code, parts;
+    if (kind === 'pc') { const pc = PCS[PI]; if (!pc) return null; sel = pcSel(pc); if (!sel || !sel.gpu || !sel.cpu) return null; title = pcName(pc, PI); sub = 'Bilgisayarım'; code = pcCode(pc);
+      parts = [['Ekran kartı', sel.gpu.name], ['İşlemci', sel.cpu.name], ['Bellek', `${sel.ram.total} GB ${sel.ram.type}`]].concat(pc.board ? [['Anakart', pc.board]] : [], String(pc.disk || '').split(';').filter(Boolean).slice(0, 2).map(d => ['Depolama', d.replace(/ SCSI Disk Device| ATA Device/i, '')])); }
+    else { sel = S.sel; if (!sel.gpu || !sel.cpu) return null; title = 'Topladığım kasa'; const t = total(sel); sub = t && t.t ? '≈ ' + fmtTL(t.t) : 'Kasa'; code = buildCode(); parts = CATS.filter(c => sel[c]).map(c => [CN[c], sel[c].name]); }
+    const sc = sysScore(sel), F = gs.map(g => [g.name, fps(sel, S.goal, g)]).filter(x => !x[1].na).map(x => [x[0], Math.round(x[1].fps)]);
+    return { title, sub, code, parts, sc, F, set: `${R3x[S.goal.res]} · ${PRESET[S.goal.preset].n}` };
+  }
+  function cardCanvas(d) {
+    const W = 1200, H = 675, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'), FF = '"Segoe UI", system-ui, -apple-system, Arial, sans-serif';
+    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#0d121c'); g.addColorStop(1, '#18202f'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    x.fillStyle = 'rgba(255,138,61,.10)'; x.beginPath(); x.arc(W - 120, 90, 320, 0, 7); x.fill();
+    const rr = (a, b, w, h, r, col) => { x.fillStyle = col; x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.fill(); };
+    const fit = (t, w) => { t = String(t); if (x.measureText(t).width <= w) return t; while (t.length > 3 && x.measureText(t + '…').width > w) t = t.slice(0, -1); return t + '…'; };
+    rr(48, 62, 9, 18, 3, 'rgba(255,138,61,.55)'); rr(62, 40, 9, 40, 3, '#ff8a3d'); rr(76, 53, 9, 27, 3, '#56c7f2');
+    x.textBaseline = 'alphabetic'; x.font = '700 24px ' + FF; x.fillStyle = '#e8edf5'; x.fillText('KASA', 100, 78); x.fillStyle = '#ff8a3d'; x.fillText('SİHİRBAZI', 100 + x.measureText('KASA ').width, 78);
+    x.font = '700 46px ' + FF; x.fillStyle = '#fff'; x.fillText(fit(d.title, 800), 48, 158); x.font = '400 22px ' + FF; x.fillStyle = '#93a0b8'; x.fillText(d.sub, 48, 192);
+    if (d.sc) { x.lineWidth = 12; x.strokeStyle = '#232c3d'; x.beginPath(); x.arc(W - 130, 128, 64, 0, 7); x.stroke(); x.strokeStyle = '#ff8a3d'; x.lineCap = 'round'; x.beginPath(); x.arc(W - 130, 128, 64, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * d.sc.v / 100); x.stroke();
+      x.textAlign = 'center'; x.font = '700 44px ' + FF; x.fillStyle = '#fff'; x.fillText(d.sc.v, W - 130, 142); x.font = '400 15px ' + FF; x.fillStyle = '#93a0b8'; x.fillText('sistem puanı', W - 130, 222); x.fillText(d.sc.t, W - 130, 164); x.textAlign = 'left'; }
+    rr(48, 236, 620, 340, 18, 'rgba(255,255,255,.04)'); rr(692, 236, 460, 340, 18, 'rgba(255,255,255,.04)');
+    x.font = '600 15px ' + FF; x.fillStyle = '#93a0b8'; x.fillText('PARÇALAR', 72, 272); x.fillText('TAHMİNİ FPS · ' + d.set, 716, 272);
+    const ps = d.parts.slice(0, 8), ph = Math.min(38, 280 / Math.max(1, ps.length));
+    ps.forEach((p, i) => { const y = 306 + i * ph; x.font = '600 14px ' + FF; x.fillStyle = '#7f8ba3'; x.fillText(p[0].toUpperCase(), 72, y); x.font = '500 19px ' + FF; x.fillStyle = '#e8edf5'; x.fillText(fit(p[1], 430), 214, y); });
+    const mx = Math.max(60, ...d.F.map(f => f[1])), fh = Math.min(48, 290 / Math.max(1, d.F.length));
+    d.F.forEach((f, i) => { const y = 300 + i * fh; x.font = '500 18px ' + FF; x.fillStyle = '#e8edf5'; x.fillText(fit(f[0], 300), 716, y); x.textAlign = 'right'; x.font = '700 22px ' + FF; x.fillStyle = '#fff'; x.fillText('≈ ' + f[1], 1128, y); x.textAlign = 'left'; rr(716, y + 9, 412, 6, 3, '#232c3d'); rr(716, y + 9, Math.max(6, 412 * f[1] / mx), 6, 3, f[1] >= 60 ? '#7bd88f' : f[1] >= 30 ? '#ffc857' : '#ff6b6b'); });
+    x.font = '400 15px ' + FF; x.fillStyle = '#93a0b8'; x.fillText('Kod bu resmin içinde: Kasa Sihirbazı → Arkadaşlar → “Kart resminden ekle”. Resim sıkıştırılırsa kodu elle yapıştır:', 48, 612);
+    x.font = '400 13px Consolas, "Courier New", monospace'; x.fillStyle = '#6b7890'; const cd = d.code; for (let i = 0, y = 634; i < cd.length && y < H - 8; i += 150, y += 17) x.fillText(cd.slice(i, i + 150), 48, y);
+    return c;
+  }
+  const CRCT = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = b => { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRCT[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  function pngWithText(u8, key, val) { // IHDR'den hemen sonra tEXt parçası ekler
+    const data = new TextEncoder().encode(key + '\0' + val), ch = new Uint8Array(12 + data.length), dv = new DataView(ch.buffer); dv.setUint32(0, data.length); ch.set([116, 69, 88, 116], 4); ch.set(data, 8); dv.setUint32(8 + data.length, crc32(ch.subarray(4, 8 + data.length)));
+    const out = new Uint8Array(u8.length + ch.length); out.set(u8.subarray(0, 33)); out.set(ch, 33); out.set(u8.subarray(33), 33 + ch.length); return out;
+  }
+  function pngText(u8, key) { let p = 8; const dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength); while (p + 12 <= u8.length) { const n = dv.getUint32(p), t = String.fromCharCode(u8[p + 4], u8[p + 5], u8[p + 6], u8[p + 7]); if (t === 'tEXt') { const s = new TextDecoder().decode(u8.subarray(p + 8, p + 8 + n)), i = s.indexOf('\0'); if (s.slice(0, i) === key) return s.slice(i + 1); } if (t === 'IEND') break; p += 12 + n; } return ''; }
+  function cardHtml() {
+    if (!UI.card) return ''; const d = cardData(UI.card); if (!d) return '';
+    return `<div class="ovbg" data-cardclose="1"><div class="ov wide" role="dialog" aria-label="Paylaşım kartı"><h3>Paylaşım kartı</h3><div id="cardbox" style="border-radius:12px;overflow:hidden;border:1px solid var(--line)"></div><p class="fine keep" style="margin-top:10px">Resmi indirip arkadaşına gönder. Discord gibi resmi bozmadan gönderen yerlerde arkadaşın kartı “Arkadaşlar → Kart resminden ekle” ile açar; WhatsApp resmi sıkıştırdığı için orada kodu ayrıca gönder.</p><div class="navrow"><button type="button" class="btn sec" data-cardclose="1">Kapat</button><button type="button" class="btn sec" data-copy="${esc(d.code)}">Kodu kopyala</button><button type="button" class="btn" id="carddl">Kartı indir (PNG)</button></div></div></div>`;
+  }
+  function cardDraw() { const b = document.getElementById('cardbox'); if (!b || !UI.card) return; const d = cardData(UI.card); if (!d) return; try { const c = cardCanvas(d); c.style.cssText = 'width:100%;height:auto;display:block'; b.innerHTML = ''; b.appendChild(c); } catch (e) { b.textContent = 'Kart çizilemedi.'; console.warn('kart:', e); } }
+  function cardDownload() { const d = cardData(UI.card); if (!d) return; const c = cardCanvas(d); c.toBlob(bl => { if (!bl) return; bl.arrayBuffer().then(ab => { const out = pngWithText(new Uint8Array(ab), 'kasa-kodu', d.code), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([out], { type: 'image/png' })); a.download = 'kasa-sihirbazi-kart.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }); }, 'image/png'); }
+  // ---- market ----
+  const MCAT = { gpu: 'Ekran kartı', cpu: 'İşlemci', mobo: 'Anakart', ram: 'Bellek', sto: 'Depolama', psu: 'Güç kaynağı', cool: 'Soğutucu', case: 'Kasa' };
+  function marketBlock() {
+    const cat = UI.mcat || 'gpu', PV = SPR.pv || null, res = S.goal.res, mv = [];
+    if (PV) for (const c of Object.keys(MCAT)) for (const it of DB[c]) { const now = PX(it.id), old = PV[it.id]; if (!now || !old || !onSale(it)) continue; const d = now[0] / old - 1; if (Math.abs(d) >= 0.02) mv.push({ c, it, now: now[0] * 10, old: old * 10, d }); }
+    const mvc = mv.filter(m => m.c === cat), dn = mvc.filter(m => m.d < 0).sort((a, b) => a.d - b.d).slice(0, 15), up = mvc.filter(m => m.d > 0).sort((a, b) => b.d - a.d).slice(0, 10);
+    const mrow = m => `<tr><td><button type="button" class="lnk" data-det="${m.c}:${m.it.id}">${esc(m.it.name)}</button></td><td>${fmtTL(m.old)}</td><td><b>${fmtTL(m.now)}</b></td><td><b style="color:var(--${m.d < 0 ? 'ok' : 'bad'})">${m.d < 0 ? '−' : '+'}%${Math.abs(Math.round(m.d * 100))}</b> <span class="fine">${m.d < 0 ? '−' : '+'}${fmtTL(Math.abs(m.now - m.old))}</span></td></tr>`;
+    const deals = []; for (const ch of DB.chip) { const vs = ch.variants.filter(v => onSale(v) && price(v)).sort((a, b) => price(a) - price(b)); if (vs.length < 3 || price(vs[0]) < 9000) continue; const med = price(vs[Math.floor(vs.length / 2)]), lo = price(vs[0]); if (lo < med * 0.93) deals.push({ ch, v: vs[0], lo, med, d: 1 - lo / med, n: vs.length }); }
+    deals.sort((a, b) => b.d - a.d);
+    const val = DB.chip.map(ch => { const v = cheapest(ch.variants.filter(v => onSale(v) && price(v))); return v && ch.f[res] ? { ch, v, p: price(v), k: price(v) / ch.f[res] } : null; }).filter(Boolean).sort((a, b) => a.k - b.k).slice(0, 12);
+    return `<div class="blk"><h3>Market · fiyat hareketleri</h3><div class="seg" data-mcat style="margin-bottom:12px">${Object.entries(MCAT).map(([k, v]) => `<button type="button" data-v="${k}" aria-pressed="${k === cat}">${v}</button>`).join('')}</div>
+    ${PV ? `<p class="fine keep">${esc(SPR.pvd || 'Önceki fiyat çekimi')} → ${esc(SPR.pxd || 'bugün')} arasındaki değişim. %2'nin altındaki oynamalar gösterilmez.</p>${dn.length ? `<h4>Fiyatı düşenler</h4><div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>Ürün</b></td><td><b>Önceki</b></td><td><b>Şimdi</b></td><td><b>Değişim</b></td></tr>${dn.map(mrow).join('')}</table></div>` : '<p class="fine keep">Bu kategoride fiyatı düşen ürün yok.</p>'}${up.length ? `<h4 style="margin-top:14px">Fiyatı yükselenler</h4><div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>Ürün</b></td><td><b>Önceki</b></td><td><b>Şimdi</b></td><td><b>Değişim</b></td></tr>${up.map(mrow).join('')}</table></div>` : ''}` : '<p class="fine keep">Fiyat takibi 17 Aralık 2026\'da başladı. “Geçen haftaya göre düştü / yükseldi” listesi bir sonraki fiyat güncellemesinden sonra burada görünür.</p>'}</div>
+    <div class="blk"><h3>Aynı kartın en ucuz modeli</h3><p class="ex">Aynı ekran kartı çipinin satıştaki modelleri arasında, ortanca fiyatın belirgin altında kalanlar. Performans aynıdır; fark soğutma, ses ve markadadır.</p>${deals.length ? `<div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>Model</b></td><td><b>Fiyatı</b></td><td><b>Aynı kartın ortancası</b></td><td><b>Fark</b></td></tr>${deals.slice(0, 15).map(o => `<tr><td><button type="button" class="lnk" data-det="gpu:${o.v.id}">${esc(o.v.name)}</button><br><span class="fine">${o.n} model arasında en ucuzu</span></td><td><b>${fmtTL(o.lo)}</b></td><td>${fmtTL(o.med)}</td><td><b style="color:var(--ok)">−%${Math.round(o.d * 100)}</b></td></tr>`).join('')}</table></div>` : '<p class="fine keep">Şu an belirgin fark yok.</p>'}</div>
+    <div class="blk"><h3>FPS başına en ucuz kartlar · ${R3x[res]}</h3><div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>Kart</b></td><td><b>En uygun modeli</b></td><td><b>Ortalama güç</b></td><td><b>1 FPS'in maliyeti</b></td></tr>${val.map(o => `<tr><td><b>${esc(o.ch.name)}</b><br><span class="fine"><button type="button" class="lnk" data-det="gpu:${o.v.id}">${esc(o.v.name)}</button></span></td><td>${fmtTL(o.p)}</td><td>≈ ${Math.round(o.ch.f[res])} FPS</td><td><b>${fmtTL(Math.round(o.k / 10) * 10)}</b></td></tr>`).join('')}</table></div><p class="fine">Ortalama güç, test oyunlarında ${R3x[res]} Ultra ortalamasıdır. Fiyatlar ${esc(SPR.pxd || '17 Aralık 2026')} tarihlidir.</p></div>`;
+  }
+  // ---- tıklama / değişim ----
+  function plusClick(e) {
+    const t = e.target, id = t.id;
+    const cp = t.closest('[data-copy]'); if (cp) { const v = cp.dataset.copy, old = cp.textContent; (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => { cp.textContent = 'Kopyalandı'; setTimeout(() => { cp.textContent = old; }, 1500); }, () => { window.prompt('Kopyala:', v); }); return true; }
+    const cd = t.closest('[data-card]'); if (cd) { UI.card = cd.dataset.card; render(true); return true; }
+    const cc = t.closest('[data-cardclose]'); if (cc && t === cc) { UI.card = null; render(true); return true; }
+    if (id === 'carddl') { cardDownload(); return true; }
+    if (id === 'fradd') { const code = onlyCode(document.getElementById('frcode').value), nm = (document.getElementById('frname').value || '').trim().slice(0, 24), msg = document.getElementById('frmsg'); if (!code || !codeSel(code)) { msg.textContent = 'Kod okunamadı. KSPC: ya da KS1: ile başlayan kodun tamamını yapıştır.'; return true; } if (FR.some(f => f.code === code)) { msg.textContent = 'Bu kod zaten listede.'; return true; } if (FR.length >= 30) FR.shift(); FR.push({ name: nm || 'Arkadaş ' + (FR.length + 1), code }); frSave(); render(true); return true; }
+    const fd = t.closest('[data-frdel]'); if (fd) { FR.splice(+fd.dataset.frdel, 1); frSave(); UI.frsel = []; render(true); return true; }
+    const mc = t.closest('[data-mcat]'); if (mc && t.dataset.v) { UI.mcat = t.dataset.v; render(true); return true; }
+    return false;
+  }
+  function plusChange(e) {
+    const t = e.target;
+    if (t.dataset && t.dataset.frsel) { const s = new Set(UI.frsel || []); t.checked ? s.add(t.dataset.frsel) : s.delete(t.dataset.frsel); UI.frsel = [...s].slice(-4); render(true); return true; }
+    if (t.id === 'frfile' && t.files && t.files[0]) { const f = t.files[0], msg = document.getElementById('frmsg'); f.arrayBuffer().then(ab => { const code = onlyCode(pngText(new Uint8Array(ab), 'kasa-kodu')); if (!code || !codeSel(code)) { if (msg) msg.textContent = 'Bu resimde kod bulunamadı (resim sıkıştırılmış olabilir). Kodu elle yapıştır.'; return; } if (!FR.some(x => x.code === code)) { FR.push({ name: (document.getElementById('frname').value || '').trim().slice(0, 24) || f.name.replace(/\.png$/i, '').slice(0, 24) || 'Arkadaş', code }); frSave(); } render(true); }); return true; }
+    return false;
+  }
+
   // dizüstü: kayıtlı bilgisayar "sistem" olarak gösterilir (sağ panel + Genel/Öneriler/FPS sekmeleri)
   const isLap = pc => { const A = pc && pcSel(pc); return !!(A && A.gpu && A.cpu && (A.gpu.laptop || A.cpu.laptop)); };
   const selN = () => CATS.filter(c => S.sel[c]).length;
@@ -878,6 +1021,17 @@
     const parts = lapParts(PCS[PI]);
     return UI.lapInfo != null && parts[UI.lapInfo] ? (x => `<div class="ovbg" data-lapclose="1"><div class="ov" role="dialog" aria-label="Parça ayrıntısı"><div class="ovart" style="display:flex;justify-content:center"><div style="width:120px">${pico(x.k)}</div></div><h3>${esc(x.n)}</h3><table class="parts">${x.info.map(r => `<tr><td>${r[0]}</td><td>${esc(String(r[1]))}</td></tr>`).join('')}</table><div class="navrow"><button type="button" class="btn sec" data-lapclose="1">Kapat</button></div></div></div>`)(parts[UI.lapInfo]) : '';
   }
+  // dizüstü değeri: aynı ekran kartlı (varsa aynı işlemcili) dizüstülerin bugünkü sıfır fiyatı
+  function lapValue(pc) {
+    const D = window.D_LAPPX; if (!D || !isLap(pc)) return null; const A = pcSel(pc), gn = A.gpu.name;
+    const m = gn.match(/(RTX|GTX)\s?(\d{4})\s?(Ti)?/i) || gn.match(/(RX)\s?(\d{4}[MS])\s?(XT)?/i) || gn.match(/(Arc)\s?(A\d{3}M)()/i); if (!m) return null;
+    const e = D.g[(m[1] + m[2] + (m[3] || '')).toLowerCase()]; if (!e) return null;
+    const cn = A.cpu.name.toLowerCase().replace(/^core (i\d)/, '$1').replace(/^core ultra/, 'ultra').replace(/\s+/g, ' ').trim(), v = A.gpu.chip.vramReal;
+    const c = e.c && e.c[cn], vv = v && e.v && e.v[String(v)];
+    const r = c || vv || e.a; return { lo: r[0], med: r[1], hi: r[2], n: r[3], by: c ? 'aynı işlemci ve ekran kartlı' : vv ? `aynı ekran kartlı (${v} GB)` : 'aynı ekran kartlı', d: D.d };
+  }
+  const lapValueBlock = pc => { const v = lapValue(pc); return v ? `<div class="blk"><h3>Bugünkü değeri</h3><p>Satışta olan <b>${v.by}</b> ${v.n} dizüstünün sıfır fiyatı: ortanca <b>≈ ${fmtTL(v.med)}</b>, çoğu <b>${fmtTL(v.lo)} – ${fmtTL(v.hi)}</b> arasında.</p><p class="fine">Bu, yenisini bugün almanın maliyetidir; ikinci el satış değeri değildir (kullanılmış cihaz genelde belirgin daha ucuza gider). ${esc(v.d)} tarihli Akakçe fiyatları.</p></div>` : (isLap(pc) ? '<div class="blk"><h3>Bugünkü değeri</h3><p class="fine keep">Bu ekran kartıyla satışta yeterli sayıda dizüstü bulunamadığı için değer hesaplanamadı.</p></div>' : ''); };
+
   // dizüstü etkinken özet sekmeleri
   function lapTab(tab) {
     if (!lapActive() || tab === 'pc' || tab === 'kayit') return '';
@@ -885,8 +1039,9 @@
     const T = (k, v, s) => `<div class="tile"><small>${k}</small><b>${v}</b><span>${s}</span></div>`;
     if (tab === 'genel') return `<div class="blk adv"><h3>${esc(pcName(pc, PI))}</h3><p>Şu an kendi bilgisayarına bakıyorsun. Yeni kasa toplamak için <button type="button" class="lnk" id="lapoff">yeni kasaya dön</button>.</p></div>
       <div class="tiles">${T('Ortalama FPS', avg == null ? '—' : '≈ ' + avg, live.length ? `${live.length} oyun · ${R3[S.goal.res]} ${PRESET[S.goal.preset].n}` : 'oyun seç')}${(sc => T('Sistem puanı', sc ? sc.v + ' / 100' : '—', sc ? sc.t : ''))(sysScore(A))}${T('Darboğaz', b ? ['Yok', 'Hafif', 'Orta', 'Ciddi'][b.lvl] : '—', b ? esc(b.name) : '')}${T('Ekran belleği', ch.vramReal ? ch.vramReal + ' GB' : 'paylaşımlı', ch.rtHw ? 'ışın izleme var' : 'ışın izleme yok')}${T('Bellek', A.ram.total + ' GB', A.ram.type + ' · ' + (A.ram.n === 1 ? 'tek çubuk' : 'çift kanal'))}</div>
-      <div class="blk"><h3>Parçalar</h3><table class="parts pimg">${parts.map((r, i) => `<tr><td>${r.t}</td><td class="pth"><button type="button" data-lapinfo="${i}" style="all:unset;cursor:pointer;display:block;width:46px">${pico(r.k)}</button></td><td><b>${esc(r.n)}</b><br><span class="fine">${esc(r.s)}</span></td></tr>`).join('')}</table><p class="fine">Dizüstü parçaları tek tek satılmadığı için fiyat ve toplam değer hesaplanamaz. Parçaya tıklayınca ayrıntısı açılır.</p></div>${pcShareBlock(pc)}`;
+      <div class="blk"><h3>Parçalar</h3><table class="parts pimg">${parts.map((r, i) => `<tr><td>${r.t}</td><td class="pth"><button type="button" data-lapinfo="${i}" style="all:unset;cursor:pointer;display:block;width:46px">${pico(r.k)}</button></td><td><b>${esc(r.n)}</b><br><span class="fine">${esc(r.s)}</span></td></tr>`).join('')}</table><p class="fine">Parçaya tıklayınca ayrıntısı açılır.</p></div>${lapValueBlock(pc)}${pcShareBlock(pc)}`;
     if (tab === 'oneri') return pcDiag(pc).diag;
+    if (tab === 'ark' || tab === 'market') return '';
     if (tab === '3b' || tab === 'uyum') return `<div class="blk"><h3>${tab === '3b' ? '3B görünüm' : 'Uyumluluk'}</h3><p class="fine keep">Bu sekme toplanan kasalar içindir; dizüstünde parçalar fabrikada takılı gelir. Yeni kasa için <button type="button" class="lnk" id="lapoff">yeni kasaya dön</button>.</p></div>`;
     return '';
   }
@@ -897,7 +1052,7 @@
     const o = { c: A.cpu.name, g: gn, v: gn + '=' + (A.gpu.chip.vramReal || A.gpu.chip.vram || 0), r: A.ram.total, n: A.ram.n, s: pc.s || 0, y: A.ram.type === 'DDR5' ? 34 : 26, b: pc.board || '', p: pc.label || pc.name || '', d: pc.disk || '' };
     return 'KSPC:' + btoa(unescape(encodeURIComponent(JSON.stringify(o))));
   }
-  const pcShareBlock = pc => { const c = pcCode(pc); return c ? `<div class="blk"><h3>Bu bilgisayarı paylaş</h3><p class="fine keep">Kodu arkadaşına gönder; o da “Benim PC'm → Bilgisayar ekle → Windows'tan otomatik al” kutusuna yapıştırıp “Yükle”ye bassın. Senin bilgisayarın onun ekranında aynen açılır.</p><div class="tools"><button type="button" class="btn sec" id="pccopy">Bilgisayar kodunu kopyala</button></div><textarea readonly rows="2" id="pccodeout" style="width:100%;margin-top:8px;font:12px monospace;background:var(--panel2);color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:8px" aria-label="Bilgisayar kodu">${esc(c)}</textarea></div>` : ''; };
+  const pcShareBlock = pc => { const c = pcCode(pc); return c ? `<div class="blk"><h3>Bu bilgisayarı paylaş</h3><p class="fine keep">Kodu arkadaşına gönder; o da “Benim PC'm → Bilgisayar ekle → Windows'tan otomatik al” kutusuna yapıştırıp “Yükle”ye bassın. Senin bilgisayarın onun ekranında aynen açılır.</p><div class="tools"><button type="button" class="btn sec" id="pccopy">Bilgisayar kodunu kopyala</button><button type="button" class="btn sec" data-card="pc">Paylaşım kartı oluştur</button></div><textarea readonly rows="2" id="pccodeout" style="width:100%;margin-top:8px;font:12px monospace;background:var(--panel2);color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:8px" aria-label="Bilgisayar kodu">${esc(c)}</textarea></div>` : ''; };
 
   // kayıtlı bilgisayarın durum kutusu (zayıf halka, yükseltme, oyun oyun)
   function pcDiag(pc) {
@@ -931,13 +1086,14 @@
       if (!lap) { const o = pcToSel(pc), u = o && upgrades(0, o.sel);
         if (u && u.list.length) upg = `<h4 style="margin:14px 0 6px">Yükseltirsen ne kazanırsın</h4><div style="overflow-x:auto"><table class="parts cmp big"><tr><td><b>Değişiklik</b></td><td><b>Ortalama FPS</b></td><td><b>Kazanç</b></td><td><b>Tutar</b></td></tr>${u.list.slice(0, 6).map(x => `<tr><td>${esc(x.t)}<br><span class="fine">${esc(x.d)}${!o.sel.psu && /^Ekran/.test(x.t) ? ` Güç kaynağın en az ${power(x.s2).rec} W olmalı.` : ''}</span></td><td>≈ ${Math.round(u.f0)} → <b>${Math.round(u.f0 * (1 + x.g))}</b></td><td><b style="color:var(--ok)">+${Math.round(u.f0 * x.g)} FPS</b> <span class="fine">+%${Math.round(x.g * 100)}</span></td><td>≈ ${fmtTL(x.cost)}</td></tr>`).join('')}</table></div><p class="fine">Paraya en çok FPS kazandıran başta. Fiyatlar bugünkü satış fiyatlarıdır; ${o.guess.some(g => /^Anakart/.test(g)) ? 'anakartın katalogda bulunamadığı için aynı soketli benzer bir modele göre hesaplandı.' : 'anakartına takılabilen parçalar hesaba katıldı.'}</p>`;
         else if (u) upg = '<p class="fine keep">Bu ayarda anlamlı kazanç sağlayan bir parça değişikliği bulunamadı.</p>';
+        if (o) upg += ladderBlock(o.sel, 'gpu', 'Ekran kartı basamakları') + ladderBlock(o.sel, 'cpu', 'İşlemci basamakları');
         if (o) upg += `<div class="navrow" style="justify-content:flex-start;margin-top:10px"><button type="button" class="btn" id="pcopen">Bu bilgisayarı kasa olarak aç</button></div><p class="fine">Tüm ayrıntıları (uyumluluk, güç, 3B görünüm, tüm öneriler) görmek için. Şu anki kasa seçimin yerine geçer; geri dönebilirsin.</p>`; }
       const col = { 'yükselt': 'var(--bad)', 'ilk değişecek': 'var(--bad)', 'değişmez': 'var(--mute)' };
       return `<div class="blk"><h3>Bu bilgisayarın durumu</h3><p><b>Zayıf halka: ${weak}.</b> Seçili ayarda (${{ 1080: '1080p', 1440: '1440p', 2160: '4K' }[res]} ${P.n}) ortalama ≈ ${Math.round(avg)} FPS; ${live.length} oyunun ${low} tanesi 60 FPS altında.</p>
       <table class="parts">${U.map(u => `<tr><td>${u[0]}</td><td><b style="color:${col[u[1]] || 'var(--ok)'}">${u[1]}</b> <span class="fine">${esc(u[2])}</span></td></tr>`).join('')}</table>
       ${upg}<details data-ui="pcd" ${UI.pcd ? 'open' : ''}><summary>Oyun oyun bu bilgisayar</summary><div style="overflow-x:auto"><table class="parts pcx">${live.map(x => `<tr><td>${esc(x[1].name)}</td><td>≈ ${Math.round(x[0].fps)} <span class="fine">${LIMT[x[0].limiter]}</span>${notes(me, x[1], x[0])}</td></tr>`).join('')}</table></div></details></div>`;
     })();
-    return { diag, LIMT, need, notes };
+    return { diag: diag + (diag ? settingsBlock(A, true) : ''), LIMT, need, notes };
   }
 
   /* ---- sistem puanı: en güçlü sisteme göre 0-100 (ekran kartı %70, işlemci %30; 1440p) ---- */
@@ -969,9 +1125,10 @@
     const head = `<div class="blk"><h3>Bilgisayarlarım</h3>${bar}<table class="parts"><tr><td>Ekran kartı</td><td><b>${A.gpu ? esc(A.gpu.name) : 'seçilmedi'}</b>${A.gpu && A.gpu.laptop && A.gpu.chip.vramReal ? ` <span class="fine">${A.gpu.chip.vramReal} GB</span>` : ''}</td></tr><tr><td>İşlemci</td><td><b>${A.cpu ? esc(A.cpu.name) : 'seçilmedi'}</b>${A.cpu && A.cpu.laptop ? ' <span class="fine">≈ tahmini endeks</span>' : ''}</td></tr><tr><td>Bellek</td><td><b>${A.ram.total} GB ${A.ram.type}</b> <span class="fine">${A.ram.n === 1 ? 'tek çubuk' : 'çift kanal'}${pc.s ? ' · ' + pc.s + ' MHz' : ''}</span></td></tr>${pc.board ? `<tr><td>Anakart</td><td>${esc(pc.board)}</td></tr>` : ''}${pc.disk ? `<tr><td>Disk</td><td>${esc(pc.disk)}</td></tr>` : ''}</table>${pc.auto && (!pc.g || !pc.c) ? `<p class="fine keep">Eşleşmeyen: ${!pc.c ? esc(pc.raw.c) : ''} ${!pc.g ? esc(pc.raw.g) : ''}. “Düzenle” ile listeden seç.</p>` : ''}<div class="navrow" style="margin-top:12px;justify-content:flex-start"><button type="button" class="btn sec" id="pcedit">Düzenle</button><button type="button" class="btn sec" id="pcdel">Sil</button></div></div>`;
     if (!A.gpu || !A.cpu) return head + '<div class="blk"><p class="fine keep">Karşılaştırma için bu bilgisayarın ekran kartı ve işlemcisi seçili olmalı.</p></div>';
     const { diag, LIMT, need, notes } = pcDiag(pc);
+    const lv = isLap(pc) ? lapValueBlock(pc) : '';
     const tip = `<p class="fine keep" style="margin:-6px 0 12px">${pcIsOn() ? '● Bu bilgisayar şu an sağ panelde ve diğer sekmelerde gösteriliyor. Adına bir daha tıklarsan kapanır, yeni kasaya dönersin.' : 'Adına tıklarsan bu bilgisayar sağ panele ve diğer sekmelere yüklenir.'}</p>`, shr = pcShareBlock(pc);
     if (UI.pcNote) return head + tip + pcNoteBlock() + diag + shr;
-    if (!B.gpu || !B.cpu || pcIsOn()) return head + tip + diag + shr + (pcIsOn() ? '' : '<div class="blk"><p class="fine keep">Karşılaştırmak için yeni kasada işlemci ve ekran kartı seç (ya da Hedef adımından kasayı toplat).</p></div>');
+    if (!B.gpu || !B.cpu || pcIsOn()) return head + tip + lv + diag + shr + (pcIsOn() ? '' : '<div class="blk"><p class="fine keep">Karşılaştırmak için yeni kasada işlemci ve ekran kartı seç (ya da Hedef adımından kasayı toplat).</p></div>');
     if (false) return head + diag + '<div class="blk"><p class="fine keep">Karşılaştırmak için yeni kasada işlemci ve ekran kartı seç (ya da Hedef adımından kasayı toplat).</p></div>';
     const cols = PCS.map((x, i) => ({ nm: pcName(x, i), s: pcSel(x), act: i === PI })).filter(x => x.s.gpu && x.s.cpu).concat([{ nm: 'Yeni kasa', s: B, nw: true }]);
     const F = cols.map(c => gs.map(g => fps(c.s, S.goal, g))), ok = gs.map((g, k) => F.every(f => !f[k].na));
@@ -1024,6 +1181,7 @@
     return `<div class="blk"><h3>Kasayı paylaş</h3>
     <div class="shr"><div><b>1 · Arkadaşına yazı olarak gönder</b><p class="fine keep">Parçaların adını, Akakçe bağlantılarını ve FPS tahminlerini düz yazı olarak kopyalar. WhatsApp'a ya da herhangi bir yere yapıştırırsın; karşı tarafın uygulamayı açmasına gerek yok.</p><button type="button" class="btn sec" id="copy" ${n ? '' : 'disabled'}>Listeyi kopyala</button>
     <details data-ui="shp" ${UI.shp ? 'open' : ''}><summary>Kopyalanacak yazıyı gör</summary><pre class="shpre">${esc(shareText())}</pre></details></div>
+    <div><b>Paylaşım kartı</b><p class="fine keep">Kasanın parçaları, sistem puanı ve oyunlardaki FPS tek resimde; kod resmin içinde.</p><div class="tools" style="margin:0"><button type="button" class="btn sec" data-card="kasa">Kasamın kartını oluştur</button></div></div>
     <div><b>2 · Kasayı kod olarak gönder</b><p class="fine keep">Kasa kodu, seçtiğin parçaların kısa bir şifresidir. Arkadaşın bu uygulamayı açıp kodu aşağıdaki “Kodla yükle” kutusuna yapıştırınca senin kasan onda da aynen açılır.</p><div class="tools" style="margin:0"><input type="text" readonly value="${n ? esc(buildCode()) : ''}" placeholder="Önce parça seç" aria-label="Kasa kodun" style="flex:1;min-width:160px;font:12px monospace"><button type="button" class="btn sec" id="copycode" ${n ? '' : 'disabled'}>Kodu kopyala</button></div></div>
     <div><b>3 · Sana gönderilen kodu aç</b><p class="fine keep">Biri sana kasa kodu gönderdiyse buraya yapıştır. Şu anki seçimlerinin yerine geçer.</p><div class="tools" style="margin:0"><input type="search" id="codein" placeholder="Kasa kodu yapıştır (KS1:…)" aria-label="Kasa kodu" style="flex:1;min-width:160px"><button type="button" class="btn sec" id="codeload">Kodla yükle</button></div><p class="fine keep" id="codemsg" style="margin:8px 0 0"></p></div></div></div>`;
   }
@@ -1032,6 +1190,7 @@
   /* ---------- olaylar ---------- */
   let imgFor = null;
   document.addEventListener('click', e => {
+    if (plusClick(e)) return;
     const ai = e.target.closest('[data-img]');
     if (ai) {
       e.preventDefault(); const id = ai.dataset.img;
@@ -1126,6 +1285,7 @@
     if (e.target.id === 'q') { S.q = e.target.value; S.limit = 48; const p = e.target.selectionStart; render(true); const q = $('#q'); q.focus(); q.setSelectionRange(p, p); }
   });
   document.addEventListener('change', e => {
+    if (plusChange(e)) return;
     const t = e.target, cat = STEPS[S.step][0];
     if (t.id === 'imgfile') {
       const file = t.files && t.files[0]; if (!file || !imgFor) return;

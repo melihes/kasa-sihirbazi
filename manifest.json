@@ -1,14 +1,17 @@
 {
-"ver": "202612172037",
+"ver": "202612172108",
 "notes": [
-"Hedef ekranı yenilendi: tek cümlelik özet, bütçe / FPS / en güçlü seçimi, monitör ayrı bölüm",
-"Tek tık tarama: yeni programda bilgisayarın ve monitörün kendiliğinden tanınıyor",
-"Sistem puanı (0-100) ve kendi bilgisayarınla hızlı kıyas"
+"Kendi bilgisayarında basamak basamak yükseltme: fiyat, fark, +FPS",
+"Hangi oyunu hangi ayarda oynarım tablosu",
+"Arkadaşlar: kodla ekle, puana göre sırala, oyun oyun karşılaştır",
+"Paylaşım kartı (kod resmin içinde)",
+"Dizüstü için bugünkü değer",
+"Market sekmesi"
 ],
 "files": {
 "app.js": [
-"44207d96905611686d233c6addbe712a9b8fdbdbab875c4a4303dc292dee82a9",
-190782
+"aabfaaf90ee715ce5bb9b9c3f63a141e8c2e530d892e89121502c369142548f9",
+218631
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -29,6 +32,10 @@
 "data-gpu2.js": [
 "70d6111aae87bf8718a8de3c43c4a6a4ba9051693b01894c57da0f6e4c8e5427",
 1074
+],
+"data-lapfiyat.js": [
+"4c175e14698217e01bdcdac5afd6561445796cd16abce80ea12508aefc59051b",
+2621
 ],
 "data-laptop.js": [
 "b23b515c1e96f2761a6273a3e61777694d57368b34094129e22e0ceb82c22f89",
@@ -291,8 +298,8 @@
 9932
 ],
 "index.html": [
-"5b90bc484c9f4874a47c326b8b6ff4840b34923114fd2b199a00e98a7ce31d70",
-29818
+"388b196ea005c34d431bb99d1ef7fe178f9730f510a6a839b0f4386144f5be88",
+29858
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
