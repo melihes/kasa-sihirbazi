@@ -1,5 +1,5 @@
 {
-"ver": "202612180744",
+"ver": "202612180748",
 "notes": [
 "Program artık hemen açılıyor; donanım taraması pencere açıldıktan sonra arkada yapılıyor"
 ],
@@ -458,8 +458,8 @@
 ]
 },
 "exe": {
-"ver": "202612180744",
-"sha": "de77eec5bfdb5bdcbba460347568642eaaa0c2b7296899e3884b3518d742fc1d",
-"file": "surum/cekirdek-202612180744.exe"
+"ver": "202612180748",
+"sha": "399303a3c23f9f01e17ee8066196f0b76d0bb27853b551d6ef68bc5c463a2154",
+"file": "surum/cekirdek-202612180748.exe"
 }
 }
