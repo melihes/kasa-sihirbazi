@@ -1,13 +1,13 @@
 {
-"ver": "202612181808",
+"ver": "202612181854",
 "notes": [
-"Yeni tasarım (v2.0): açık ve sade görünüm, yeni yazı tipi, yuvarlak düğmeler",
-"Koyu tema: sağ üstteki ay simgesiyle aç/kapat"
+"Sağ üstte ? düğmesi: kullanım kılavuzu ve kurallar",
+"Arkadaş ekleme ve sohbet altyapısı hazır (sunucu kurulunca açılacak)"
 ],
 "files": {
 "app.js": [
-"c588ac76fbd3edb47c39266286482759f8e8cf282f6484cc8a6069af289316e2",
-219241
+"5bfca0ae8b02a6e304fb134223fece834a3d1bbc066bc15670fae84bcb8c9f63",
+236815
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -302,8 +302,8 @@
 9932
 ],
 "index.html": [
-"e60076c33cdcfd1c3363cfc32be72f46235cb442766e396bd91680fb8337f134",
-31016
+"c436d067b9d784a3177f65b32cb599bf2a0dda35681619d6d56debab05a9fcf6",
+33128
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
