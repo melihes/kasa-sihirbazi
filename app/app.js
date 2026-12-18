@@ -1322,5 +1322,5 @@
   }
   window.KS_hwApply = hwApply;
   go(S.step);
-  if (location.protocol === 'file:' && /KasaSihirbazi/i.test(decodeURIComponent(location.pathname))) { const sc = document.createElement('script'); sc.src = 'donanim.js?' + Date.now(); sc.onload = () => { if (hwApply(false)) render(true); }; sc.onerror = () => { }; document.head.appendChild(sc); }
+  if (location.protocol === 'file:' && /KasaSihirbazi/i.test(decodeURIComponent(location.pathname))) { let tries = 0; const ld = () => { const sc = document.createElement('script'); sc.src = 'donanim.js?' + Date.now(); sc.onload = () => { if (hwApply(false)) render(true); }; sc.onerror = () => { sc.remove(); if (++tries < 6) setTimeout(ld, 2500 * tries); }; document.head.appendChild(sc); }; ld(); }
 })();

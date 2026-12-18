@@ -1,14 +1,12 @@
 {
-"ver": "202612180211",
+"ver": "202612180737",
 "notes": [
-"Market: 17 → 18 Aralık fiyat değişimleri (düşenler ve yükselenler)",
-"Fiyatlar yenilendi; bundan sonra her hafta kendiliğinden güncellenecek",
-"Program artık kendini de güncelliyor: yeni dosya indirmek gerekmeyecek"
+"Program artık hemen açılıyor; donanım taraması pencere açıldıktan sonra arkada yapılıyor"
 ],
 "files": {
 "app.js": [
-"bc9f302748ef995e8aa013d4fb27d9c69d1b7feb9947dad084dbfdbc666706c9",
-219138
+"c588ac76fbd3edb47c39266286482759f8e8cf282f6484cc8a6069af289316e2",
+219241
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -295,7 +293,7 @@
 9932
 ],
 "index.html": [
-"ab8fc7079f570cd69ff67691021fca0a02fe8501bf568488a6b061f21a06a2e1",
+"ad700df6a744f126040697637cfd378d78028374ab98d63ec1a882af6a96b114",
 29858
 ],
 "orbit.js": [
@@ -460,8 +458,8 @@
 ]
 },
 "exe": {
-"ver": "202612180211",
-"sha": "cc8a4c1c50218222a823524b03d80d3e3b8aae19daf3279a5c7cf658cb71c9ce",
-"file": "surum/cekirdek-202612180211.exe"
+"ver": "202612180737",
+"sha": "0603cc0582d71be6dd3125331ea17109915168b20bd7c6e1ddf704b6e9877a1e",
+"file": "surum/cekirdek-202612180737.exe"
 }
 }
