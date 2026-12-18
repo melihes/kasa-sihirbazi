@@ -1,8 +1,8 @@
 {
-"ver": "202612180751",
+"ver": "202612181807",
 "notes": [
-"Fiyatlar güncellendi (18 Aralık 2026)",
-"97 ürünün fiyatı düştü, 68 ürünün fiyatı yükseldi"
+"Yeni tasarım (v2.0): açık ve sade görünüm, yeni yazı tipi, yuvarlak düğmeler",
+"Koyu tema: sağ üstteki ay simgesiyle aç/kapat"
 ],
 "files": {
 "app.js": [
@@ -60,6 +60,14 @@
 "favicon.png": [
 "6916a6e841488e4ec6357d67005fcf9a1cfe63c4797ba28b336356189f31db1b",
 10249
+],
+"font/manrope-latin-ext-wght-normal.woff2": [
+"2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
+15160
+],
+"font/manrope-latin-wght-normal.woff2": [
+"8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+24532
 ],
 "images.js": [
 "004ea018b33664ae6eb5a43954f6553916c95807693357342125828fcb2cacc2",
@@ -294,8 +302,8 @@
 9932
 ],
 "index.html": [
-"ad700df6a744f126040697637cfd378d78028374ab98d63ec1a882af6a96b114",
-29858
+"e60076c33cdcfd1c3363cfc32be72f46235cb442766e396bd91680fb8337f134",
+31016
 ],
 "orbit.js": [
 "b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4",
@@ -438,8 +446,12 @@
 634716
 ],
 "sprites.js": [
-"4a2910aa416fa6413c8a3a227843adde6557e428196970c7e9488d2cf2968af8",
-611869
+"95d0a51b030627ed1ec2aa6523dff3642cb2e2a4e567d3ec3a573b7acecadbc1",
+611903
+],
+"tema.css": [
+"19dc2472254d093fdbfafa3484cb0b04bb43b5d7990ac4e93a4bfe1f6c4f7466",
+8021
 ],
 "three-extras.js": [
 "8f267dfb79a68f4c567f995be84d5bbfdae1d73a267eb2e171953181db46d0ea",
