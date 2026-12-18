@@ -1,7 +1,8 @@
 {
-"ver": "202612180748",
+"ver": "202612180751",
 "notes": [
-"Program artık hemen açılıyor; donanım taraması pencere açıldıktan sonra arkada yapılıyor"
+"Fiyatlar güncellendi (18 Aralık 2026)",
+"97 ürünün fiyatı düştü, 68 ürünün fiyatı yükseldi"
 ],
 "files": {
 "app.js": [
@@ -437,8 +438,8 @@
 634716
 ],
 "sprites.js": [
-"95d0a51b030627ed1ec2aa6523dff3642cb2e2a4e567d3ec3a573b7acecadbc1",
-611903
+"4a2910aa416fa6413c8a3a227843adde6557e428196970c7e9488d2cf2968af8",
+611869
 ],
 "three-extras.js": [
 "8f267dfb79a68f4c567f995be84d5bbfdae1d73a267eb2e171953181db46d0ea",
