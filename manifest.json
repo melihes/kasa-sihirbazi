@@ -1,12 +1,14 @@
 {
-"ver": "202612172210",
+"ver": "202612180211",
 "notes": [
-"Fiyatlar artık baştan TL olarak gösteriliyor; istersen Diğer ayarlar'dan yalnızca seviyeye çevir"
+"Market: 17 → 18 Aralık fiyat değişimleri (düşenler ve yükselenler)",
+"Fiyatlar yenilendi; bundan sonra her hafta kendiliğinden güncellenecek",
+"Program artık kendini de güncelliyor: yeni dosya indirmek gerekmeyecek"
 ],
 "files": {
 "app.js": [
-"da62514e519b4745e5c6005cc1b60497a68fe90c1cbc5b11f0d933e529e63bcb",
-218725
+"bc9f302748ef995e8aa013d4fb27d9c69d1b7feb9947dad084dbfdbc666706c9",
+219138
 ],
 "data-cpu.js": [
 "7f556ff17375e118538036466017ad97cbeb37b0af258b90f1ef146e2445e87c",
@@ -293,7 +295,7 @@
 9932
 ],
 "index.html": [
-"d5040b04d5df5255cdb655d65de6660c1e2a8583288f1f742ab55494746a87c3",
+"ab8fc7079f570cd69ff67691021fca0a02fe8501bf568488a6b061f21a06a2e1",
 29858
 ],
 "orbit.js": [
@@ -437,8 +439,8 @@
 634716
 ],
 "sprites.js": [
-"8aae6794fc3fb06ff5d75919562e920a6ecd02e00ff88616973216a40648403c",
-563473
+"95d0a51b030627ed1ec2aa6523dff3642cb2e2a4e567d3ec3a573b7acecadbc1",
+611903
 ],
 "three-extras.js": [
 "8f267dfb79a68f4c567f995be84d5bbfdae1d73a267eb2e171953181db46d0ea",
@@ -456,5 +458,10 @@
 "2682892fcc79904ff29a03489510adf2b99d197d8b62da145ead54b19376c75e",
 15785
 ]
+},
+"exe": {
+"ver": "202612180211",
+"sha": "cc8a4c1c50218222a823524b03d80d3e3b8aae19daf3279a5c7cf658cb71c9ce",
+"file": "surum/cekirdek-202612180211.exe"
 }
 }
