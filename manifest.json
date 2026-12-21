@@ -1,8 +1,8 @@
 {
-"ver": "202612181854",
+"ver": "202612210235",
 "notes": [
-"Sağ üstte ? düğmesi: kullanım kılavuzu ve kurallar",
-"Arkadaş ekleme ve sohbet altyapısı hazır (sunucu kurulunca açılacak)"
+"Fiyatlar güncellendi (21 Aralık 2026)",
+"207 ürünün fiyatı düştü, 139 ürünün fiyatı yükseldi"
 ],
 "files": {
 "app.js": [
@@ -446,8 +446,8 @@
 634716
 ],
 "sprites.js": [
-"4a2910aa416fa6413c8a3a227843adde6557e428196970c7e9488d2cf2968af8",
-611869
+"7bbfcaaab8c0af399edfedc1e7aac1a3d55e08b475f7407547a8adeb17a02fe5",
+610688
 ],
 "tema.css": [
 "19dc2472254d093fdbfafa3484cb0b04bb43b5d7990ac4e93a4bfe1f6c4f7466",
